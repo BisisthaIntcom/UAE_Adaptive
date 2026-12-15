@@ -1,0 +1,98 @@
+{
+  "CBSE": {
+    "Mathematics": {
+      "prerequisites": {
+        "Linear Equations": ["Rational Numbers"],
+        "Quadratic Equations": ["Linear Equations"],
+        "Polynomials": ["Rational Numbers"],
+        "Coordinate Geometry": ["Number System"],
+        "Trigonometry": ["Coordinate Geometry"],
+        "Statistics": ["Data Handling"],
+        "Probability": ["Statistics"],
+        "Arithmetic Progressions": ["Linear Equations"],
+        "Similar Triangles": ["Triangles"],
+        "Circles": ["Triangles"],
+        "Surface Areas and Volumes": ["Mensuration"],
+        "Mensuration": ["Perimeter and Area"]
+      }
+    },
+    "Science": {
+      "prerequisites": {
+        "Chemical Reactions": ["Atoms and Molecules"],
+        "Acids Bases and Salts": ["Chemical Reactions"],
+        "Metals and Non-metals": ["Atoms and Molecules"],
+        "Carbon Compounds": ["Metals and Non-metals"],
+        "Electricity": ["Force and Laws of Motion"],
+        "Magnetic Effects": ["Electricity"],
+        "Evolution": ["Heredity"],
+        "Heredity": ["Cell: Structure and Function"],
+        "Life Processes": ["Cell: Structure and Function"],
+        "Control and Coordination": ["Life Processes"]
+      }
+    },
+    "Social Science": {
+      "prerequisites": {
+        "Nationalism": ["French Revolution"],
+        "Imperialism": ["Nationalism"],
+        "World War and After": ["Imperialism"]
+      }
+    }
+  },
+  "ICSE": {
+    "Mathematics": {
+      "prerequisites": {
+        "Quadratic Equations": ["Linear Equations in Two Variables"],
+        "Coordinate Geometry": ["Rational and Irrational Numbers"],
+        "Trigonometry": ["Coordinate Geometry"],
+        "Statistics": ["Data Analysis"],
+        "Probability": ["Statistics"]
+      }
+    },
+    "Science": {
+      "prerequisites": {
+        "Chemical Bonding": ["Atomic Structure"],
+        "Electrolysis": ["Chemical Bonding"],
+        "Mole Concept": ["Atomic Structure"],
+        "Electromagnetic Induction": ["Magnetism"],
+        "Genetics": ["Cell Division"]
+      }
+    }
+  },
+  "IB": {
+    "Mathematics": {
+      "prerequisites": {
+        "Algebra": ["Number and Algebra"],
+        "Functions": ["Algebra"],
+        "Calculus": ["Functions"],
+        "Statistics and Probability": ["Number and Algebra"],
+        "Geometry and Trigonometry": ["Algebra"]
+      }
+    },
+    "Science": {
+      "prerequisites": {
+        "Chemical Bonding": ["Atomic Structure"],
+        "Energetics": ["Chemical Bonding"],
+        "Mechanics": ["Measurement and Uncertainties"],
+        "Electricity and Magnetism": ["Mechanics"],
+        "Genetics": ["Cell Biology"]
+      }
+    }
+  },
+  "MOE UAE": {
+    "Mathematics": {
+      "prerequisites": {
+        "Linear Equations": ["Number Theory"],
+        "Geometry": ["Number Theory"],
+        "Statistics": ["Number Theory"],
+        "Trigonometry": ["Geometry"]
+      }
+    },
+    "Science": {
+      "prerequisites": {
+        "Chemical Reactions": ["Matter and Its Properties"],
+        "Energy Forms": ["Forces and Motion"],
+        "Ecosystems": ["Living Things"]
+      }
+    }
+  }
+}
