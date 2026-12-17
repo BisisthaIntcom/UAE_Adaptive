@@ -25,12 +25,13 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+from utils.region import get_region
 from utils.ui import setup_page
 setup_page("Parent Hub", "Follow your child's progress and weak topics.")
 
 # ── Auto-login with hard-coded demo parent ─────────────────────
 st.session_state.setdefault("role", "parent")
-st.session_state.setdefault("user_name", "Demo Parent")
+st.session_state.setdefault("user_name", get_region()["parent"])
 
 parent_name = st.session_state.get("user_name", "Parent")
 

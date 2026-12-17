@@ -11,8 +11,9 @@ html, body, [class*="css"], .stMarkdown, button, input, textarea, select { font-
 #MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"] { visibility:hidden; height:0; }
 [data-testid="stSidebarNav"], [data-testid="stSidebarNavItems"] { display:none !important; }
 [data-testid="stAppViewContainer"] { background:var(--bg) !important; }
-[data-testid="stHeader"] { background:transparent; }
-.block-container { padding-top:1.2rem !important; max-width:1240px; }
+[data-testid="stHeader"] { background:transparent; pointer-events:none; }
+[data-testid="stHeader"] button, [data-testid="stHeader"] a { pointer-events:auto; }
+.block-container { padding-top:2.6rem !important; max-width:1240px; }
 
 /* sidebar: light, quiet */
 [data-testid="stSidebar"] { background:#FFFFFF !important; border-right:1px solid var(--line); }
@@ -28,7 +29,7 @@ p, li { color:#334155; }
 /* top navigation */
 .nav-brand { font-weight:800; font-size:18px; letter-spacing:-0.02em; color:var(--ink); padding:6px 0; }
 .nav-brand span { color:var(--brand); }
-div[data-testid="stPageLink"] a { border-radius:8px; padding:6px 12px; font-size:14px; font-weight:500; color:#475569 !important; border:1px solid transparent; }
+div[data-testid="stPageLink"] a { border-radius:8px; padding:6px 10px; font-size:12.5px; font-weight:600; letter-spacing:.06em; color:#475569 !important; border:1px solid transparent; }
 div[data-testid="stPageLink"] a:hover { background:#EEF2FF; color:var(--brand) !important; }
 div[data-testid="stPageLink"] a[aria-current="page"] { background:#EEF2FF; color:var(--brand) !important; font-weight:600; border-color:#C7D2FE; }
 .nav-rule { border:0; border-top:1px solid var(--line); margin:6px 0 18px; }
@@ -70,29 +71,39 @@ div[data-testid="stPageLink"] a[aria-current="page"] { background:#EEF2FF; color
 """
 
 _LINKS = [
-    ("app.py", "Home"),
-    ("pages/1_Teacher_Hub.py", "Teacher"),
-    ("pages/5_Advanced_Features.py", "Advanced"),
+    ("pages/0_Home.py", "Home"),
     ("pages/2_Student_Hub.py", "Student"),
+    ("pages/1_Teacher_Hub.py", "Teacher"),
     ("pages/3_Parent_Hub.py", "Parent"),
     ("pages/4_Admin_Hub.py", "Admin"),
+    ("pages/5_Advanced_Features.py", "Advanced"),
 ]
 
 
-def setup_page(title: str, subtitle: str = "", show_hero: bool = True):
-    """Inject theme, render the top nav and (optionally) a page header."""
+def setup_page(title: str, subtitle: str = "", show_hero: bool = True, nav: bool = True):
+    """Inject theme, enforce an edition choice, render the top nav and an optional page header."""
+    from utils.region import has_region, get_region
     st.markdown(_CSS, unsafe_allow_html=True)
-    cols = st.columns([1.5] + [1] * len(_LINKS) + [1.2])
+    if nav and not has_region():
+        st.switch_page("app.py")
+        st.stop()
+    if not nav:
+        return
+    reg = get_region()
+    cols = st.columns([1.5] + [1] * len(_LINKS) + [1.9])
     with cols[0]:
         st.markdown("<div class='nav-brand'>Edu<span>Ready</span></div>", unsafe_allow_html=True)
     for col, (path, label) in zip(cols[1:-1], _LINKS):
         with col:
-            st.page_link(path, label=label)
+            st.page_link(path, label=label.upper())
     with cols[-1]:
         from utils.llm import is_available
         on = is_available()
-        st.markdown(f"<div style='text-align:right;padding-top:8px'><span class='pill {'ok' if on else 'off'}'>"
-                    f"{'Gemini connected' if on else 'AI offline'}</span></div>", unsafe_allow_html=True)
+        st.markdown(f"<div style='text-align:right;padding-top:8px'><span class='pill'>{reg['name']}</span> "
+                    f"<span class='pill {'ok' if on else 'off'}'>{'Gemini on' if on else 'AI offline'}</span></div>",
+                    unsafe_allow_html=True)
+    with st.sidebar:
+        st.page_link("app.py", label="Switch edition")
     st.markdown("<hr class='nav-rule'>", unsafe_allow_html=True)
     if show_hero and title:
         st.markdown(f"<div class='page-hero'><h1>{title}</h1>"

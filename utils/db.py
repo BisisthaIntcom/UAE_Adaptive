@@ -3,11 +3,13 @@ import json
 import os
 from datetime import datetime
 
-DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "eduready.db")
+from utils.region import db_path, current_key
+
+DB_PATH = db_path("uae")  # legacy constant (UAE edition database)
 
 
 def get_conn():
-    return sqlite3.connect(DB_PATH)
+    return sqlite3.connect(db_path(), timeout=15)
 
 
 def init_db():
@@ -108,7 +110,7 @@ def init_db():
     conn.commit()
     try:
         from utils.demo_data import ensure_demo_data
-        ensure_demo_data(conn)
+        ensure_demo_data(conn, current_key())
     except Exception as e:  # demo data must never break the app
         print("demo data skipped:", e)
     conn.close()

@@ -44,6 +44,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+from utils.region import get_region
 from utils.ui import setup_page
 setup_page("Teacher Hub", "Plan, teach, assess and report from one workspace.")
 
@@ -52,7 +53,7 @@ curriculum = get_curriculum()
 # ── Auto-login with hard-coded demo teacher ───────────────────
 if "role" not in st.session_state or st.session_state.get("role") != "teacher":
     st.session_state.role = "teacher"
-    st.session_state.user_name = "Ms. Sharma"
+    st.session_state.user_name = get_region()["teacher"]
     st.rerun()
 
 teacher_name = st.session_state.get("user_name", "Teacher")

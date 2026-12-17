@@ -8,22 +8,25 @@ import os
 import random
 from datetime import datetime, timedelta
 
-_MARK = "demo_seed_v2"
 _CUR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data", "curriculum.json")
 
 # name, board, grade, strength profile (0-1), streak, tests
-_STUDENTS = [
-    ("Aryan Sharma", "CBSE", 8, 0.62, 6, 14),
-    ("Priya Mehta", "CBSE", 9, 0.82, 12, 16),
-    ("Leo D'Souza", "ICSE", 9, 0.70, 4, 12),
-    ("Sara Ali", "CBSE", 10, 0.74, 9, 12),
-    ("Fatima Al Mansoori", "MOE UAE", 9, 0.88, 15, 14),
-    ("Omar Khalid", "IB", 8, 0.55, 2, 9),
-    ("Ananya Iyer", "ICSE", 9, 0.78, 7, 11),
-    ("Rashid Al Ketbi", "MOE UAE", 7, 0.48, 1, 8),
-    ("Meera Nair", "CBSE", 7, 0.66, 5, 10),
-    ("Yusuf Hassan", "IB", 9, 0.41, 0, 7),
-]
+_STUDENTS_BY_REGION = {
+    "uae": [
+        ("Aryan Sharma", "CBSE", 8, 0.62, 6, 14), ("Priya Mehta", "CBSE", 9, 0.82, 12, 16),
+        ("Leo D'Souza", "ICSE", 9, 0.70, 4, 12), ("Sara Ali", "CBSE", 10, 0.74, 9, 12),
+        ("Fatima Al Mansoori", "MOE UAE", 9, 0.88, 15, 14), ("Omar Khalid", "IB", 8, 0.55, 2, 9),
+        ("Ananya Iyer", "ICSE", 9, 0.78, 7, 11), ("Rashid Al Ketbi", "MOE UAE", 7, 0.48, 1, 8),
+        ("Meera Nair", "CBSE", 7, 0.66, 5, 10), ("Yusuf Hassan", "IB", 9, 0.41, 0, 7),
+    ],
+    "india": [
+        ("Aarav Gupta", "CBSE", 8, 0.62, 6, 14), ("Diya Patel", "CBSE", 9, 0.84, 14, 16),
+        ("Kabir Singh", "ICSE", 9, 0.70, 4, 12), ("Ishita Reddy", "CBSE", 10, 0.76, 9, 12),
+        ("Saanvi Joshi", "ICSE", 8, 0.88, 15, 14), ("Vihaan Nair", "IB", 8, 0.55, 2, 9),
+        ("Ananya Iyer", "ICSE", 9, 0.78, 7, 11), ("Rohan Mehta", "CBSE", 7, 0.46, 1, 8),
+        ("Meera Krishnan", "CBSE", 7, 0.66, 5, 10), ("Arjun Verma", "IB", 9, 0.40, 0, 7),
+    ],
+}
 _BADGES = [("First Step", "target"), ("Perfect Score", "star"), ("Scholar", "book"), ("Consistent", "flame"),
            ("Math Pro", "calc"), ("Science Ace", "flask"), ("High Scorer", "trophy")]
 _LEVELS = [(1500, "Master"), (700, "Expert"), (300, "Scholar"), (100, "Learner"), (0, "Beginner")]
@@ -33,7 +36,12 @@ def _level(xp):
     return next(n for t, n in _LEVELS if xp >= t)
 
 
-def ensure_demo_data(conn):
+def ensure_demo_data(conn, region: str = "uae"):
+    from utils.region import REGIONS
+    cfg = REGIONS[region]
+    _STUDENTS = _STUDENTS_BY_REGION[region]
+    teacher, hero = cfg["teacher"], cfg["student"]
+    _MARK = "demo_seed_v2" if region == "uae" else f"demo_seed_v2_{region}"
     conn.execute("CREATE TABLE IF NOT EXISTS demo_meta (k TEXT PRIMARY KEY)")
     if conn.execute("SELECT 1 FROM demo_meta WHERE k=?", (_MARK,)).fetchone():
         return
@@ -89,30 +97,31 @@ def ensure_demo_data(conn):
         for i, tp in enumerate(tl):
             st_ = "covered" if i < done else "teaching" if i < done + doing else "pending"
             conn.execute("""INSERT OR REPLACE INTO syllabus_progress (teacher_name,board,grade,subject,topic,status,updated_at)
-                            VALUES ('Ms. Sharma',?,?,?,?,?,?)""", (board, grade, subj, tp, st_, now.isoformat()))
-    if conn.execute("SELECT COUNT(*) FROM generated_assessments WHERE teacher_name='Ms. Sharma'").fetchone()[0] < 4:
+                            VALUES (?,?,?,?,?,?,?)""", (teacher, board, grade, subj, tp, st_, now.isoformat()))
+    if conn.execute("SELECT COUNT(*) FROM generated_assessments WHERE teacher_name=?", (teacher,)).fetchone()[0] < 4:
         qs = json.load(open(os.path.join(os.path.dirname(_CUR), "questions.json"), encoding="utf-8"))
         for board, grade, subj in [("CBSE", 8, "Mathematics"), ("CBSE", 8, "Science"), ("CBSE", 9, "Mathematics"), ("ICSE", 9, "English")]:
             ids = [q["id"] for q in qs if q["board"] == board and q["grade"] == grade and q["subject"] == subj][:10]
             conn.execute("INSERT INTO generated_assessments (teacher_name,board,grade,subject,question_ids,created_at) VALUES (?,?,?,?,?,?)",
-                         ("Ms. Sharma", board, grade, subj, json.dumps(ids), (now - timedelta(days=rnd.randint(1, 20))).isoformat()))
+                         (teacher, board, grade, subj, json.dumps(ids), (now - timedelta(days=rnd.randint(1, 20))).isoformat()))
 
     # ---- assignments
     conn.execute("DELETE FROM assignments")
-    for stu, board, grade, subj, n, due, status in [
-            ("Aryan Sharma", "CBSE", 8, "Mathematics", 10, 3, "pending"), ("Aryan Sharma", "CBSE", 8, "Science", 8, 7, "pending"),
-            ("Omar Khalid", "IB", 8, "Mathematics", 10, 4, "pending"), ("Rashid Al Ketbi", "MOE UAE", 7, "English", 8, 5, "pending"),
-            ("Priya Mehta", "CBSE", 9, "Mathematics", 12, -2, "completed")]:
-        conn.execute("INSERT INTO assignments (teacher_name,student_name,board,grade,subject,n_questions,due_date,status) VALUES ('Ms. Sharma',?,?,?,?,?,?,?)",
-                     (stu, board, grade, subj, n, (now + timedelta(days=due)).date().isoformat(), status))
+    S = {i: _STUDENTS[i] for i in range(len(_STUDENTS))}
+    for si, subj, n, due, status in [(0, "Mathematics", 10, 3, "pending"), (0, "Science", 8, 7, "pending"),
+                                     (5, "Mathematics", 10, 4, "pending"), (7, "English", 8, 5, "pending"),
+                                     (1, "Mathematics", 12, -2, "completed")]:
+        stu, board, grade = S[si][0], S[si][1], S[si][2]
+        conn.execute("INSERT INTO assignments (teacher_name,student_name,board,grade,subject,n_questions,due_date,status) VALUES (?,?,?,?,?,?,?,?)",
+                     (teacher, stu, board, grade, subj, n, (now + timedelta(days=due)).date().isoformat(), status))
 
     # ---- sample tutor conversation
-    if not conn.execute("SELECT 1 FROM ai_chat WHERE student_name='Aryan Sharma' AND topic='Algebra' LIMIT 1").fetchone():
+    if not conn.execute("SELECT 1 FROM ai_chat WHERE student_name=? AND topic='Algebra' LIMIT 1", (hero,)).fetchone():
         for role, msg in [("user", "How do I solve 2x + 3 = 11?"),
                           ("assistant", "Good question. What do you think we should do first to get the term with x on its own?"),
                           ("user", "Subtract 3 from both sides?"),
                           ("assistant", "Exactly. What does the equation look like after you subtract 3, and what is the next step?")]:
-            conn.execute("INSERT INTO ai_chat (student_name,role,message,topic) VALUES ('Aryan Sharma',?,?,'Algebra')", (role, msg))
+            conn.execute("INSERT INTO ai_chat (student_name,role,message,topic) VALUES (?,?,?,'Algebra')", (hero, role, msg))
 
     conn.execute("INSERT INTO demo_meta (k) VALUES (?)", (_MARK,))
     conn.commit()

@@ -49,7 +49,7 @@ def _client():
 
 
 def generate(prompt, system: str = "", max_tokens: int = 800, json_mode: bool = False,
-             temperature: float = 0.7, images: list | None = None):
+             temperature: float = 0.7, images: list | None = None, schema: dict | None = None):
     """Return model text, or None if unavailable/failed.
 
     images: optional list of (bytes, mime_type) for vision prompts.
@@ -69,8 +69,10 @@ def generate(prompt, system: str = "", max_tokens: int = 800, json_mode: bool = 
     cfg = dict(max_output_tokens=max_tokens, temperature=temperature)
     if system:
         cfg["system_instruction"] = system
-    if json_mode:
+    if json_mode or schema:
         cfg["response_mime_type"] = "application/json"
+    if schema:
+        cfg["response_json_schema"] = schema
     config = types.GenerateContentConfig(**cfg)
 
     if isinstance(prompt, list):
@@ -105,7 +107,7 @@ def generate(prompt, system: str = "", max_tokens: int = 800, json_mode: bool = 
 
 def generate_json(prompt: str, **kw):
     """Return parsed JSON (dict/list) or None."""
-    text = generate(prompt, json_mode=True, **kw)
+    text = generate(prompt, json_mode=True, **kw)  # kw may include schema=
     if not text:
         return None
     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()

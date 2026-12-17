@@ -25,12 +25,13 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+from utils.region import get_region
 from utils.ui import setup_page
 setup_page("School Analytics", "Cohort performance, at-risk students and inspection evidence.")
 
 # ── Inline login ───────────────────────────────────────────────
 st.session_state.setdefault("role", "admin")
-st.session_state.setdefault("user_name", "Principal Ahmed")
+st.session_state.setdefault("user_name", get_region()["admin"])
 
 admin_name = st.session_state.get("user_name", "Admin")
 

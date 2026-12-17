@@ -112,7 +112,7 @@ def build_pptx():
     # Left — subtitle copy
     add_text(s1,
              "The only adaptive assessment platform built specifically for CBSE, ICSE, IB and MOE UAE — "
-             "serving teachers, students, parents and admins in one unified hub.",
+             "in dedicated UAE and India editions, powered by Google Gemini.",
              Inches(0.4), Inches(2.2), Inches(4.4), Inches(1.2),
              size=13, color=C_WHITE, wrap=True)
 
@@ -137,8 +137,8 @@ def build_pptx():
          "One click generates KHDA / ADEK / NEP 2020-formatted attainment reports for school inspections."),
         ("📡", "Low-Bandwidth Classroom Mode",
          "No student devices? Run quizzes on a single projector with hand-raise responses — real-time class analytics without Wi-Fi."),
-        ("🌍", "Trilingual Platform",
-         "Full UI and content in English, Hindi and Arabic — purpose-built for UAE expatriate and Indian school demographics."),
+        ("🌍", "Two Editions: UAE and India",
+         "Separate editions with their own boards, reporting standards and demo school — UAE (CBSE/ICSE/IB/MOE, KHDA/ADEK) and India (CBSE/ICSE/IB, NEP 2020)."),
         ("🤖", "AI Handwritten Grading",
          "Upload a photo of a student's answer sheet → step-by-step marking against your scheme, with uncertain items flagged for teacher review."),
     ]
@@ -190,7 +190,7 @@ def build_pptx():
         ("Closed-Loop Lesson\nSync",                 "✅ Unique",   "❌ No",          "❌ No",          "❌ No"),
         ("Cross-Board Bridge\nEngine",               "✅ Unique",   "❌ No",          "❌ No",          "❌ No"),
         ("Inspection Reports\n(KHDA/ADEK/NEP)",      "✅ Built-in", "❌ No",          "❌ No",          "❌ No"),
-        ("Trilingual\n(EN/HI/AR)",                   "✅ Native",   "⚠️ Via plugins", "⚠️ EN only",    "⚠️ Plugins"),
+        ("UAE and India\neditions",                  "✅ Both",     "⚠️ One region", "⚠️ One region", "⚠️ One region"),
         ("Low-Bandwidth\nClassroom Mode",             "✅ Built-in", "❌ No",          "❌ No",          "❌ No"),
         ("AI Handwritten\nGrading",                  "✅ Unique",   "❌ No",          "❌ No",          "❌ No"),
         ("Parent Dashboard\n+ Weak Topic Alerts",    "✅ Built-in", "⚠️ Limited",     "❌ No",          "⚠️ Plugins"),
@@ -423,7 +423,7 @@ def build_pdf():
 
     story.append(Paragraph(
         "The only adaptive assessment platform built for <b>CBSE · ICSE · IB · MOE UAE</b> — "
-        "serving teachers, students, parents and admins in a single multilingual hub (English / Hindi / Arabic).",
+        "serving teachers, students, parents and admins in one hub, with dedicated UAE and India editions, powered by Google Gemini.",
         body))
     story.append(Spacer(1, 0.1*inch))
 
@@ -439,7 +439,7 @@ def build_pdf():
         ("🤖", "AI Handwritten Grading",
          "Upload a photo of a student's answer sheet. EduReady marks step-by-step against your marking scheme, flags uncertain answers for teacher review, and calculates the final score."),
         ("🌍", "Purpose-Built for UAE & India",
-         "Curriculum coverage (CBSE/ICSE/IB/MOE), language (EN/HI/AR), regulatory compliance (KHDA/ADEK/NEP) and pricing all designed for schools in Dubai, Abu Dhabi and across India."),
+         "Two editions: UAE (CBSE/ICSE/IB/MOE, KHDA/ADEK/SPEA) and India (CBSE/ICSE/IB, NEP 2020), each with its own boards, standards and demo school."),
     ]
 
     rows = []
@@ -477,7 +477,7 @@ def build_pdf():
         ("Closed-Loop Lesson Sync",                  "✅ Unique",   "❌ No",          "❌ No",          "❌ No"),
         ("Cross-Board Bridge Engine",                "✅ Unique",   "❌ No",          "❌ No",          "❌ No"),
         ("Inspection Reports (KHDA/ADEK/NEP)",       "✅ Built-in", "❌ No",          "❌ No",          "❌ No"),
-        ("Trilingual (EN / HI / AR)",                "✅ Native",   "⚠️ Via plugins", "⚠️ EN only",    "⚠️ Plugins"),
+        ("UAE and India editions",                   "✅ Both",     "⚠️ One region", "⚠️ One region", "⚠️ One region"),
         ("Low-Bandwidth Classroom Mode",             "✅ Built-in", "❌ No",          "❌ No",          "❌ No"),
         ("AI Handwritten Grading",                   "✅ Unique",   "❌ No",          "❌ No",          "❌ No"),
         ("Parent Dashboard + Weak Topic Alerts",     "✅ Built-in", "⚠️ Limited",     "❌ No",          "⚠️ Plugins"),

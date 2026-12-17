@@ -28,6 +28,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+from utils.region import get_region
 from utils.ui import setup_page
 setup_page("Advanced Features", "AI-assisted grading, lesson sync, cross-board bridging and compliance.")
 
@@ -35,7 +36,7 @@ curriculum = get_curriculum()
 
 # ── Inline login ─────────────────────────────────────────────
 st.session_state.setdefault("role", "teacher")
-st.session_state.setdefault("user_name", "Ms. Sharma")
+st.session_state.setdefault("user_name", get_region()["teacher"])
 
 user = st.session_state.get("user_name", "User")
 
@@ -131,6 +132,17 @@ with tabs[0]:
                     for q in pool: st.markdown(f"- {q['question']}")
 
 
+HW_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "steps": {"type": "array", "items": {"type": "object", "properties": {
+            "expected": {"type": "string"}, "student_wrote": {"type": "string"},
+            "awarded": {"type": "boolean"}, "confidence": {"type": "integer"}, "comment": {"type": "string"}},
+            "required": ["expected", "student_wrote", "awarded", "confidence", "comment"]}},
+        "overall_feedback": {"type": "string"}},
+    "required": ["steps", "overall_feedback"],
+}
+
 # ── TAB 2: HANDWRITTEN GRADING ───────────────────────────────
 with tabs[1]:
     st.markdown("""
@@ -145,7 +157,7 @@ with tabs[1]:
 
     c1, c2 = st.columns(2)
     with c1:
-        hw_board   = st.selectbox("Board / Exam Type", ["CBSE","ICSE","IGCSE Cambridge","IB","MOE UAE"], key="hw_board")
+        hw_board   = st.selectbox("Board / Exam Type", get_region()["hw_boards"], key="hw_board")
         hw_subject = st.selectbox("Subject", ["Mathematics","Science","English","Social Science"], key="hw_subject")
         hw_student = st.text_input("Student Name", key="hw_student")
         hw_max     = st.number_input("Maximum marks", 1, 100, 10, key="hw_max")
@@ -180,10 +192,15 @@ with tabs[1]:
                 (f"\n\nSTUDENT ANSWER:\n{answer_text}" if answer_text else "") +
                 '\n\nReturn JSON: {"steps":[{"expected":"...","student_wrote":"...","awarded":true|false,'
                 '"confidence":0-100,"comment":"one short sentence"}],"overall_feedback":"2 sentences"}. '
-                "One entry per marking-scheme line, in order. Use \"(no answer)\" when the student wrote nothing for a step."
+                "One entry per marking-scheme line, in order. Use \"(no answer)\" when the student wrote nothing for a step. "
+                "GRADING RULES: be strict. Award a step only if the student's work reaches the exact result in that scheme line; "
+                "compare final values numerically (x = 3 does NOT match x = 4). Do the arithmetic yourself, do not assume the student is right. "
+                "Never award a mark for a step the student did not show or got wrong. Set confidence below 60 only if the handwriting is unclear."
             )
             with st.spinner("Gemini is grading..."):
-                ai_result = generate_json(prompt, images=images, max_tokens=3000, temperature=0.2)
+                ai_result = generate_json(prompt, images=images, max_tokens=3000, temperature=0.0, schema=HW_SCHEMA)
+        if isinstance(ai_result, list):  # model returned a bare list of steps
+            ai_result = {"steps": ai_result}
         st.session_state["hw_ai"] = isinstance(ai_result, dict) and bool(ai_result.get("steps"))
 
         awarded, details = 0, []
@@ -202,6 +219,8 @@ with tabs[1]:
         else:
             if _ai_on() and (answer_text or images):
                 st.error("Gemini could not grade this submission; showing a simulated result instead.")
+            elif _ai_on():
+                st.info("No answer was provided (upload a scan or type the answer). Showing a simulated example.")
             st.session_state["hw_feedback"] = ""
             student_steps = [l.strip() for l in (answer_text or sample).split("\n") if l.strip()]
             rnd = random.Random(len(answer_text) + len(scheme_lines))
@@ -247,7 +266,7 @@ with tabs[2]:
         <b>Cross-Board Bridge Engine</b><br>
         <small>Student transferring between curricula? Map exact syllabus gaps across boards and auto-generate a 4-week transition plan.</small>
     </div>""", unsafe_allow_html=True)
-    st.info("Built for UAE families who move between CBSE, British, IB and MOE schools — and school groups running multiple boards under one roof.")
+    st.info(get_region()["bridge_note"])
 
     c1, c2, c3 = st.columns(3)
     with c1:
@@ -315,16 +334,16 @@ with tabs[2]:
 
 # ── TAB 4: COMPLIANCE REPORTS ────────────────────────────────
 with tabs[3]:
-    st.markdown("""
+    st.markdown(f"""
     <div class='feat-banner' style='background:linear-gradient(135deg,#0F172A,#1E3A5F)'>
         <b>Zero-Admin Compliance & Inspection Reports</b><br>
-        <small>Every quiz graded and lesson taught silently builds live, inspection-ready attainment evidence for KHDA, ADEK and NEP 2020.</small>
+        <small>Every quiz graded and lesson taught silently builds live, inspection-ready attainment evidence for {get_region()['standards_short']}.</small>
     </div>""", unsafe_allow_html=True)
 
     c1, c2 = st.columns(2)
     with c1:
-        cr_std    = st.selectbox("Reporting Standard", ["KHDA (UAE — Dubai)","ADEK (UAE — Abu Dhabi)","SPEA (UAE — Sharjah)","NEP 2020 (India)","Generic School"], key="cr_std")
-        cr_school = st.text_input("School Name", value="EduReady Demo School", key="cr_school")
+        cr_std    = st.selectbox("Reporting Standard", get_region()["standards"], key="cr_std")
+        cr_school = st.text_input("School Name", value=get_region()["school"], key="cr_school")
         cr_teacher= st.text_input("Teacher Name", value=user, key="cr_teacher")
     with c2:
         cr_board  = st.selectbox("Board", list(curriculum.keys()), key="cr_board")

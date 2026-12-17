@@ -34,6 +34,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+from utils.region import get_region
 from utils.ui import setup_page
 setup_page("Student Hub", "Diagnose, practise and close learning gaps with an AI tutor.")
 
@@ -42,7 +43,7 @@ curriculum = get_curriculum()
 # ── Auto-login with hard-coded demo student ───────────────────
 if "role" not in st.session_state or st.session_state.get("role") != "student":
     st.session_state.role = "student"
-    st.session_state.user_name = "Aryan Sharma"
+    st.session_state.user_name = get_region()["student"]
     st.rerun()
 
 student_name = st.session_state.get("user_name", "Student")

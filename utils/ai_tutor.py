@@ -7,7 +7,7 @@ def is_claude_available() -> bool:  # name kept for backward compatibility
     return is_ai_available()
 
 
-SYSTEM_PROMPT = """You are EduReady's AI Tutor — a Socratic guide for students in UAE and India (grades 5–12).
+SYSTEM_PROMPT = """You are EduReady's AI Tutor — a Socratic guide for school students in {country} (grades 5–12).
 
 Rules:
 1. NEVER give the direct answer. Always ask a guiding question that leads the student to discover it themselves.
@@ -77,7 +77,7 @@ def _gemini_response(student_name, topic, subject, grade, user_message):
         turns.append({"role": "user", "text": user_message})
     while turns and turns[0]["role"] != "user":
         turns.pop(0)
-    return generate(turns, system=SYSTEM_PROMPT.format(topic=topic, grade=grade),
+    return generate(turns, system=SYSTEM_PROMPT.format(topic=topic, grade=grade, country=__import__('utils.region', fromlist=['x']).get_region()['country_ctx']),
                     max_tokens=1024, temperature=0.6)
 
 

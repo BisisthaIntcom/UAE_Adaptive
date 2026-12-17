@@ -20,19 +20,30 @@ def _load():
             _curriculum = json.load(f)
 
 
-def get_curriculum():
+def _qs():
+    """Question bank restricted to the active edition's boards."""
     _load()
-    return _curriculum
+    from utils.region import get_region
+    boards = get_region()["boards"]
+    return [q for q in _questions if q["board"] in boards or q["board"] == "ALL"]
+
+
+def get_curriculum():
+    """Curriculum for the active edition only (UAE: incl. MOE UAE; India: CBSE/ICSE/IB)."""
+    _load()
+    from utils.region import get_region
+    boards = get_region()["boards"]
+    return {b: v for b, v in _curriculum.items() if b in boards}
 
 
 def get_all_questions():
     _load()
-    return _questions
+    return _qs()
 
 
 def get_questions(board=None, grade=None, subject=None, topic=None, difficulty=None, exclude_ids=None, n=None):
     _load()
-    pool = _questions
+    pool = _qs()
     if board and board != "ALL":
         pool = [q for q in pool if q["board"] in (board, "ALL")]
     if grade is not None:
@@ -53,7 +64,7 @@ def get_questions(board=None, grade=None, subject=None, topic=None, difficulty=N
 def get_diagnostic_questions(n_per_grade: int = 2):
     """Return diagnostic questions, 2 per grade level 5-10, shuffled."""
     _load()
-    diag = [q for q in _questions if q.get("topic") == "Diagnostic"]
+    diag = [q for q in _qs() if q.get("topic") == "Diagnostic"]
     by_grade = defaultdict(list)
     for q in diag:
         by_grade[q["grade"]].append(q)
@@ -65,7 +76,7 @@ def get_diagnostic_questions(n_per_grade: int = 2):
 
     # Fill remaining with non-diagnostic questions from grade span if needed
     if len(selected) < 8:
-        extras = [q for q in _questions if q.get("topic") != "Diagnostic" and 6 <= q["grade"] <= 10]
+        extras = [q for q in _qs() if q.get("topic") != "Diagnostic" and 6 <= q["grade"] <= 10]
         random.shuffle(extras)
         seen_ids = {q["id"] for q in selected}
         for q in extras:
@@ -149,7 +160,7 @@ def _ai_lesson_plan(board: str, grade: str, subject: str, topic: str) -> dict | 
     try:
         from utils.llm import generate_json
         prompt = f"""You are an expert curriculum designer for {board} Grade {grade} {subject}.
-Create a detailed, specific 45-minute lesson plan for the topic: "{topic}".
+Create a detailed, specific 45-minute lesson plan for the topic: "{topic}". The classroom is in {__import__("utils.region", fromlist=["x"]).get_region()["country_ctx"]}; use locally familiar examples and contexts.
 
 Return ONLY valid JSON (no markdown, no explanation) in exactly this structure:
 {{
@@ -352,7 +363,7 @@ def get_skill_mastery(student_name: str, board: str, grade: str, subject: str) -
     for row in rows:
         wrongs = json.loads(row[0]) if row[0] else []
         for t in topics:
-            relevant_qs = [q for q in _questions
+            relevant_qs = [q for q in _qs()
                            if q.get("board") in (board, "ALL")
                            and q["grade"] == int(grade)
                            and q["subject"] == subject
@@ -382,7 +393,7 @@ def generate_exam_paper(board: str, grade: int, subject: str, topics: list, n_ea
     warnings = []
 
     def pick(diff, n):
-        pool = [q for q in _questions
+        pool = [q for q in _qs()
                 if q.get("board") in (board, "ALL")
                 and q["grade"] == grade
                 and q["subject"] == subject
@@ -406,7 +417,7 @@ def generate_exam_paper(board: str, grade: int, subject: str, topics: list, n_ea
     # Backfill shortfall with any difficulty
     shortfall = (n_easy + n_medium + n_hard) - len(result)
     if shortfall > 0:
-        fallback = [q for q in _questions
+        fallback = [q for q in _qs()
                     if q.get("board") in (board, "ALL")
                     and q["grade"] == grade
                     and q["subject"] == subject
