@@ -11,7 +11,7 @@ from utils.db import (init_db, save_diagnostic, save_test_result, get_student_te
 from utils.engine import (get_diagnostic_questions, score_diagnostic, get_questions,
                           score_test, get_curriculum, get_skill_mastery)
 from utils.gamification import award_test_xp, check_and_award_badges, level_display, xp_to_next_level
-from utils.ai_tutor import get_tutor_response, get_session_history
+from utils.ai_tutor import get_tutor_response, get_session_history, is_claude_available
 
 st.set_page_config(page_title="Student Hub — EduReady", page_icon="🎓", layout="wide")
 init_db()
@@ -36,24 +36,11 @@ st.markdown("""
 
 curriculum = get_curriculum()
 
-# ── Inline login ─────────────────────────────────────────────
+# ── Auto-login with hard-coded demo student ───────────────────
 if "role" not in st.session_state or st.session_state.get("role") != "student":
-    st.markdown("""
-    <div class='login-box'>
-        <div style='font-size:40px;text-align:center'>🎓</div>
-        <h2 style='text-align:center;color:#1E293B;margin:8px 0 4px'>Student Hub</h2>
-        <p style='text-align:center;color:#64748B;margin-bottom:20px'>Enter your name to begin</p>
-    </div>
-    """, unsafe_allow_html=True)
-    name = st.text_input("Your name", placeholder="e.g. Arjun Patel", key="sh_login_name")
-    if st.button("Enter Student Hub", type="primary", use_container_width=True, key="sh_login_btn"):
-        if name.strip():
-            st.session_state.role = "student"
-            st.session_state.user_name = name.strip()
-            st.rerun()
-        else:
-            st.error("Please enter your name.")
-    st.stop()
+    st.session_state.role = "student"
+    st.session_state.user_name = "Aryan Sharma"
+    st.rerun()
 
 student_name = st.session_state.get("user_name", "Student")
 
@@ -247,7 +234,10 @@ with tabs[1]:
             qs = get_questions(board=pt_board, grade=int(pt_grade), subject=pt_subject,
                                difficulty=diff_map[pt_diff], n=pt_n)
             if not qs:
-                st.warning("No questions found for this combination. Try CBSE, Grade 6–10, Mathematics or Science.")
+                if pt_diff != "Mixed":
+                    st.warning(f"No {pt_diff.lower()} questions available for Grade {pt_grade} {pt_subject}. Try 'Mixed' difficulty or a different grade.")
+                else:
+                    st.warning(f"No questions found for Grade {pt_grade} {pt_subject} ({pt_board}). Try a different board, grade, or subject.")
             else:
                 st.session_state.pt_questions  = qs
                 st.session_state.pt_answers    = {}
@@ -412,7 +402,10 @@ with tabs[3]:
             qs = get_questions(board=ep_board, grade=int(ep_grade), subject=ep_subject,
                                difficulty=diff_map[ep_diff])
             if not qs:
-                st.warning("No questions found. Try CBSE, Grade 6–10, Mathematics or Science.")
+                if ep_diff != "Mixed":
+                    st.warning(f"No {ep_diff.lower()} questions available for Grade {ep_grade} {ep_subject}. Try 'Mixed' difficulty or a different grade.")
+                else:
+                    st.warning(f"No questions found for Grade {ep_grade} {ep_subject} ({ep_board}). Try a different board or grade.")
             else:
                 random.shuffle(qs)
                 st.session_state.ep_pool     = qs
@@ -497,6 +490,14 @@ with tabs[4]:
     st.markdown("### 🤖 AI Tutor")
     st.caption("Your Socratic AI tutor guides you to answers — it asks questions rather than giving them. Pick a topic and start asking.")
 
+    if not is_claude_available():
+        st.warning(
+            "**Claude AI not configured.** The tutor is running in fallback mode (generic hints). "
+            "To enable real Socratic AI tutoring, set `ANTHROPIC_API_KEY` as an environment variable "
+            "or add it to `.streamlit/secrets.toml` as `ANTHROPIC_API_KEY = \"sk-ant-...\"` and restart the app.",
+            icon="⚠️",
+        )
+
     tc1, tc2, tc3 = st.columns(3)
     with tc1:
         at_board = st.selectbox("Board", list(curriculum.keys()), key="at_board")
@@ -508,6 +509,39 @@ with tabs[4]:
 
     at_topics = curriculum[at_board][at_grade].get(at_subject, ["General"])
     at_topic  = st.selectbox("Topic to study", at_topics, key="at_topic")
+
+    # Sample questions per subject to help students get started
+    _sample_qs = {
+        "Mathematics": [
+            f"How do I solve a problem involving {at_topic}?",
+            f"What formula do I need for {at_topic}?",
+            f"Can you give me a step-by-step example of {at_topic}?",
+            "What is the difference between LCM and HCF?",
+            "How do I multiply decimals?",
+        ],
+        "Science": [
+            f"What are the main concepts in {at_topic}?",
+            f"Can you explain how {at_topic} works with an example?",
+            "What is the difference between a mixture and a compound?",
+            "Why does ice float on water?",
+            "What is Newton's second law of motion?",
+        ],
+        "English": [
+            f"What are the key features of {at_topic}?",
+            "What is the difference between active and passive voice?",
+            "How do I identify a metaphor in a text?",
+            "Can you explain subject-verb agreement?",
+            "What makes a good paragraph?",
+        ],
+    }
+    sample_list = _sample_qs.get(at_subject, [
+        f"What do I need to know about {at_topic}?",
+        "Can you explain this topic step by step?",
+        "What is a common mistake students make on this topic?",
+    ])
+    with st.expander("💡 Sample questions you can ask", expanded=False):
+        for sq in sample_list:
+            st.markdown(f"- *{sq}*")
 
     chat_history = get_session_history(student_name, at_topic)
     for msg in chat_history:

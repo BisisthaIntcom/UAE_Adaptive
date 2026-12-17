@@ -2,6 +2,22 @@
 import os
 from utils.db import save_chat_message, get_chat_history
 
+
+def _get_api_key() -> str:
+    """Return ANTHROPIC_API_KEY from env or Streamlit secrets."""
+    key = os.environ.get("ANTHROPIC_API_KEY", "")
+    if key:
+        return key
+    try:
+        import streamlit as st
+        return st.secrets.get("ANTHROPIC_API_KEY", "")
+    except Exception:
+        return ""
+
+
+def is_claude_available() -> bool:
+    return bool(_get_api_key())
+
 SYSTEM_PROMPT = """You are EduReady's AI Tutor — a Socratic guide for students in UAE and India (grades 5–12).
 
 Rules:
@@ -51,11 +67,11 @@ def get_tutor_response(student_name: str, topic: str, subject: str, grade: str, 
     """
     save_chat_message(student_name, "user", user_message, topic)
 
-    api_key = os.environ.get("ANTHROPIC_API_KEY", "")
+    api_key = _get_api_key()
     if api_key:
         response = _claude_response(api_key, student_name, topic, subject, grade, user_message)
     else:
-        response = _fallback_response(subject, topic)
+        response = _fallback_response(subject, topic, user_message)
 
     save_chat_message(student_name, "assistant", response, topic)
     return response
@@ -65,23 +81,74 @@ def _claude_response(api_key: str, student_name: str, topic: str, subject: str, 
     try:
         import anthropic
         client = anthropic.Anthropic(api_key=api_key)
+        # get_chat_history already includes the user message saved before this call
         history = get_chat_history(student_name, topic, limit=10)
         messages = [{"role": m["role"], "content": m["content"]} for m in history]
-        messages.append({"role": "user", "content": user_message})
+        # Ensure the conversation alternates roles (Claude API requirement).
+        # Merge consecutive same-role messages so the API doesn't reject the request.
+        merged: list = []
+        for msg in messages:
+            if merged and merged[-1]["role"] == msg["role"]:
+                merged[-1]["content"] += "\n\n" + msg["content"]
+            else:
+                merged.append({"role": msg["role"], "content": msg["content"]})
+        if not merged or merged[-1]["role"] != "user":
+            merged.append({"role": "user", "content": user_message})
 
         response = client.messages.create(
             model="claude-haiku-4-5-20251001",
             max_tokens=300,
             system=SYSTEM_PROMPT.format(topic=topic, grade=grade),
-            messages=messages,
+            messages=merged,
         )
         return response.content[0].text
     except Exception as e:
-        return _fallback_response(subject, topic)
+        return _fallback_response(subject, topic, user_message)
 
 
-def _fallback_response(subject: str, topic: str) -> str:
-    import random
+def _fallback_response(subject: str, topic: str, user_message: str = "") -> str:
+    import random, re
+    msg = user_message.strip()
+
+    # Detect arithmetic expression (numbers + operators)
+    if subject == "Mathematics" and re.search(r"\d", msg):
+        # Try to identify the operation type
+        if re.search(r"[×*xX]|\btime[s]?\b|\bproduct\b|\bmultiply\b", msg, re.I):
+            return (
+                "This is a **multiplication** problem. Here's the method:\n\n"
+                "1. Split the number into its parts (e.g. 30000 + 0.32)\n"
+                "2. Multiply each part separately by your multiplier\n"
+                "3. Add the results together\n\n"
+                "Can you try step 1 — what do you get when you multiply by the whole-number part?"
+            )
+        if re.search(r"[÷/]|\bdivide\b|\bdivision\b|\bquotient\b", msg, re.I):
+            return (
+                "This is a **division** problem. Try this approach:\n\n"
+                "1. Estimate the answer first (round the numbers)\n"
+                "2. Use long division or break it into steps\n"
+                "3. Check: does your answer × divisor give back the original number?\n\n"
+                "What's your estimate first?"
+            )
+        if re.search(r"[+]|\badd\b|\bsum\b|\btotal\b", msg, re.I):
+            return (
+                "This is an **addition** problem. Line up the digits by place value and add column by column, right to left. "
+                "What do you get when you add the ones (units) place first?"
+            )
+        if re.search(r"[-−]|\bsubtract\b|\bdifference\b|\bminus\b", msg, re.I):
+            return (
+                "This is a **subtraction** problem. Start from the rightmost digit and subtract column by column. "
+                "If a digit is smaller than what you're subtracting, borrow from the next column. "
+                "What is the rightmost digit you need to subtract?"
+            )
+        # Generic math expression
+        return (
+            f"Let's work through this step by step.\n\n"
+            "1. Identify what operation (+ − × ÷) you need\n"
+            "2. Break any large or decimal numbers into simpler parts\n"
+            "3. Work through each part, then combine\n\n"
+            "What operation do you think you need here?"
+        )
+
     hints = FALLBACK_HINTS.get(subject, FALLBACK_HINTS["default"])
     base = random.choice(hints)
     return f"Good question about **{topic}**! {base}"

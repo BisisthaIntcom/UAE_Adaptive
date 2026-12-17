@@ -46,24 +46,11 @@ st.markdown("""
 
 curriculum = get_curriculum()
 
-# ── Inline login if not yet set ──────────────────────────────
+# ── Auto-login with hard-coded demo teacher ───────────────────
 if "role" not in st.session_state or st.session_state.get("role") != "teacher":
-    st.markdown("""
-    <div class='login-box'>
-        <div style='font-size:40px;text-align:center'>🏫</div>
-        <h2 style='text-align:center;color:#1E293B;margin:8px 0 4px'>Teacher Hub</h2>
-        <p style='text-align:center;color:#64748B;margin-bottom:20px'>Enter your name to access all teacher tools</p>
-    </div>
-    """, unsafe_allow_html=True)
-    name = st.text_input("Your name", placeholder="e.g. Ms. Sharma", key="th_login_name")
-    if st.button("Enter Teacher Hub", type="primary", use_container_width=True, key="th_login_btn"):
-        if name.strip():
-            st.session_state.role = "teacher"
-            st.session_state.user_name = name.strip()
-            st.rerun()
-        else:
-            st.error("Please enter your name.")
-    st.stop()
+    st.session_state.role = "teacher"
+    st.session_state.user_name = "Ms. Sharma"
+    st.rerun()
 
 teacher_name = st.session_state.get("user_name", "Teacher")
 
@@ -221,7 +208,10 @@ with tabs[1]:
         cp_topic  = st.selectbox("Topic", cp_topics or ["(none)"], key="cp_topic")
 
     if st.button("Generate Lesson Plan", type="primary", key="cp_gen"):
-        plan = get_lesson_plan(cp_board, cp_grade, cp_subject, cp_topic)
+        st.session_state["cp_plan"] = get_lesson_plan(cp_board, cp_grade, cp_subject, cp_topic)
+
+    if st.session_state.get("cp_plan"):
+        plan = st.session_state["cp_plan"]
         st.markdown(f"""
         <div style='background:#4F46E5;color:white;border-radius:12px;padding:20px 24px;margin-bottom:16px'>
             <h2 style='margin:0;color:white'>📖 {plan["topic"]}</h2>
@@ -325,17 +315,22 @@ with tabs[3]:
         ep_hard = st.number_input("Hard questions",   1, 10, 2, key="ep_hard")
 
     if st.button("Generate Exam Paper", type="primary", key="ep_gen"):
-        paper = generate_exam_paper(ep_board, int(ep_grade), ep_subject, ep_topics, ep_easy, ep_med, ep_hard)
+        paper, paper_warnings = generate_exam_paper(ep_board, int(ep_grade), ep_subject, ep_topics, ep_easy, ep_med, ep_hard)
         if not paper:
             st.warning("Not enough questions. Try CBSE, Grade 6–10.")
         else:
-            st.session_state["ep_paper"]     = paper
-            st.session_state["ep_title_val"] = ep_title
+            st.session_state["ep_paper"]        = paper
+            st.session_state["ep_title_val"]    = ep_title
+            st.session_state["ep_warnings"]     = paper_warnings
             st.success(f"Paper ready: {len(paper)} questions.")
+            for w in paper_warnings:
+                st.warning(f"Difficulty split adjusted: {w}")
 
     if st.session_state.get("ep_paper"):
         paper = st.session_state["ep_paper"]
         title = st.session_state.get("ep_title_val", "Mock Exam")
+        for w in st.session_state.get("ep_warnings", []):
+            st.warning(f"Difficulty split adjusted: {w}")
         st.markdown(f"""
         <div style='background:#1E293B;color:white;border-radius:10px;padding:20px;margin:12px 0'>
             <h3 style='color:white;margin:0'>{title}</h3>

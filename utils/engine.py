@@ -137,52 +137,171 @@ def score_test(answers: dict, questions: list) -> dict:
 
 
 def get_lesson_plan(board: str, grade: str, subject: str, topic: str) -> dict:
-    """Generate a structured lesson plan for a given topic."""
-    objectives_map = {
-        "Mathematics": [
-            f"Students will understand the core concepts of {topic}.",
-            f"Students will be able to solve problems involving {topic}.",
-            f"Students will apply {topic} to real-world scenarios."
-        ],
-        "Science": [
-            f"Students will explain the key principles of {topic}.",
-            f"Students will conduct or describe an experiment related to {topic}.",
-            f"Students will connect {topic} to everyday phenomena."
-        ],
-        "English": [
-            f"Students will identify and use {topic} correctly in context.",
-            f"Students will analyse examples of {topic} from texts.",
-            f"Students will produce written or oral work applying {topic}."
-        ],
-    }
-    subject_key = subject if subject in objectives_map else "Mathematics"
-    objectives = objectives_map[subject_key]
+    """Generate a structured lesson plan. Uses Claude API if key is set, else rule-based."""
+    api_key = os.environ.get("ANTHROPIC_API_KEY", "")
+    if api_key:
+        result = _claude_lesson_plan(api_key, board, grade, subject, topic)
+        if result:
+            return result
+    return _rule_based_lesson_plan(board, grade, subject, topic)
 
-    activities = [
-        {"phase": "Hook / Warm-Up (5 min)", "description": f"Present a real-world question or puzzle connected to {topic}. Ask students what they know."},
-        {"phase": "Direct Instruction (15 min)", "description": f"Explain {topic} with clear worked examples on the board. Use visual aids and step-by-step breakdown."},
-        {"phase": "Guided Practice (10 min)", "description": f"Students attempt 3–4 practice problems on {topic} together with the teacher. Circulate to check understanding."},
-        {"phase": "Independent Practice (10 min)", "description": f"Students work individually on 5–6 problems. Teacher identifies and supports struggling students."},
-        {"phase": "Closure (5 min)", "description": f"Exit ticket: one question on {topic} that every student answers on a slip of paper before leaving."},
-    ]
 
-    resources = [
-        f"Textbook Chapter: {topic}",
-        "Whiteboard / Smart board",
-        "Practice worksheet (printable)",
-        "Ruler, geometry tools (if applicable)",
-        "Student notebooks"
-    ]
+def _claude_lesson_plan(api_key: str, board: str, grade: str, subject: str, topic: str) -> dict | None:
+    """Call Claude to generate a topic-specific lesson plan, returned as the standard dict."""
+    try:
+        import anthropic
+        import json as _json
+        client = anthropic.Anthropic(api_key=api_key)
+        prompt = f"""You are an expert curriculum designer for {board} Grade {grade} {subject}.
+Create a detailed, specific 45-minute lesson plan for the topic: "{topic}".
 
-    homework = f"Complete 10 problems on {topic} from the textbook. Revise class notes and prepare one question you still have."
+Return ONLY valid JSON (no markdown, no explanation) in exactly this structure:
+{{
+  "objectives": ["<specific measurable objective 1>", "<specific measurable objective 2>", "<specific measurable objective 3>"],
+  "activities": [
+    {{"phase": "Hook / Warm-Up (5 min)", "description": "<specific engaging activity>"}},
+    {{"phase": "Direct Instruction (15 min)", "description": "<specific teaching approach with named techniques/examples>"}},
+    {{"phase": "Guided Practice (10 min)", "description": "<specific practice activity with named tasks>"}},
+    {{"phase": "Independent Practice (10 min)", "description": "<specific individual task>"}},
+    {{"phase": "Closure (5 min)", "description": "<specific exit activity>"}}
+  ],
+  "resources": ["<item 1>", "<item 2>", "<item 3>", "<item 4>", "<item 5>"],
+  "homework": "<specific homework task appropriate to this topic>",
+  "assessment": "<specific formative assessment approach for this topic>"
+}}
 
-    assessment = f"Exit ticket (formative). Class observation during guided practice. Homework review next session."
+Rules:
+- Objectives must name concrete skills for THIS topic (not generic phrases like "understand key principles").
+- Activities must name real tasks, examples, or experiments relevant to {topic} — not generic sentences.
+- Resources must list real materials needed (e.g., lab equipment for Science, graph paper for Maths, texts for English).
+- Homework must be appropriate to the subject — do NOT say "complete 10 problems" for a Science or English topic.
+- For Science: include investigation/experiment steps where relevant.
+- For English: include reading/writing tasks.
+- For Maths: include specific problem types with worked examples."""
+
+        response = client.messages.create(
+            model="claude-haiku-4-5-20251001",
+            max_tokens=800,
+            messages=[{"role": "user", "content": prompt}],
+        )
+        raw = response.content[0].text.strip()
+        # Strip markdown code fences if present
+        if raw.startswith("```"):
+            raw = raw.split("```")[1]
+            if raw.startswith("json"):
+                raw = raw[4:]
+        data = _json.loads(raw.strip())
+        return {
+            "topic": topic, "board": board, "grade": grade, "subject": subject,
+            "duration": "45 minutes",
+            "objectives": data["objectives"],
+            "activities": data["activities"],
+            "resources": data["resources"],
+            "homework": data["homework"],
+            "assessment": data["assessment"],
+        }
+    except Exception:
+        return None
+
+
+def _rule_based_lesson_plan(board: str, grade: str, subject: str, topic: str) -> dict:
+    """Rule-based lesson plan — subject-aware, avoids cross-subject nonsense."""
+    t = topic
+
+    if subject == "Mathematics":
+        objectives = [
+            f"Students will identify and state the definition and properties of {t}.",
+            f"Students will solve structured problems involving {t}, showing each step.",
+            f"Students will apply {t} to solve a real-world word problem.",
+        ]
+        activities = [
+            {"phase": "Hook / Warm-Up (5 min)", "description": f"Show a real-world scenario that requires {t} (e.g., a shopping bill, a building plan). Ask students where they see this in daily life."},
+            {"phase": "Direct Instruction (15 min)", "description": f"Introduce {t} with a worked example on the board. Break the method into numbered steps. Annotate each step — no skipping algebra."},
+            {"phase": "Guided Practice (10 min)", "description": f"Give students 3 graded problems on {t} (easy → medium → hard). Solve together: teacher writes, students direct."},
+            {"phase": "Independent Practice (10 min)", "description": f"Students independently attempt 4 problems on {t}. Teacher circulates, marks common errors on board without naming students."},
+            {"phase": "Closure (5 min)", "description": f"Exit ticket: one unseen {t} problem. Students submit before leaving. Teacher scans to identify who needs follow-up."},
+        ]
+        resources = [
+            f"{board} Grade {grade} Mathematics textbook — chapter on {t}",
+            "Whiteboard and coloured markers",
+            f"Printed worksheet: {t} — graded practice (easy / medium / hard)",
+            "Graph paper or squared paper (if applicable)",
+            "Student notebooks",
+        ]
+        homework = f"Complete the {t} worksheet: 5 structured problems with working shown. Mark your own answers using the answer key provided. Write down any step you found confusing."
+        assessment = "Exit ticket (formative — collected). Observation during guided practice. Homework marked and returned with written feedback."
+
+    elif subject == "Science":
+        objectives = [
+            f"Students will describe the key concepts and terminology of {t} in their own words.",
+            f"Students will explain a real-world phenomenon using principles of {t}.",
+            f"Students will design or evaluate a simple investigation related to {t}.",
+        ]
+        activities = [
+            {"phase": "Hook / Warm-Up (5 min)", "description": f"Display a photograph or short video clip showing {t} in nature or everyday life. Ask: 'What do you notice? What questions does this raise?'"},
+            {"phase": "Direct Instruction (15 min)", "description": f"Teach the core principles of {t} using labelled diagrams on the board. Introduce key vocabulary with definitions. Link to prior knowledge."},
+            {"phase": "Guided Practice (10 min)", "description": f"Students complete a partially-filled diagram or annotated diagram of {t} together with the teacher. Discuss as a class."},
+            {"phase": "Independent Practice (10 min)", "description": f"Students answer 4–5 short-answer questions about {t}: one recall, one explain, one apply, one evaluate. Teacher circulates and probes understanding."},
+            {"phase": "Closure (5 min)", "description": f"Exit ticket: 'Write one thing you learned about {t} and one question you still have.' Collect slips."},
+        ]
+        resources = [
+            f"{board} Grade {grade} Science textbook — chapter on {t}",
+            "Whiteboard / Smart board with diagrams",
+            f"Printed worksheet: {t} — labelled diagrams + short-answer questions",
+            "Lab equipment if applicable (specify per topic)",
+            "Student science notebooks",
+        ]
+        homework = f"Read the textbook section on {t}. Write a 5-sentence summary in your own words. Sketch and label one diagram from the chapter. Bring one real-life example of {t} to discuss next lesson."
+        assessment = "Exit ticket (collected). Diagram annotation checked during guided practice. Homework review and class discussion next session."
+
+    elif subject == "English":
+        objectives = [
+            f"Students will identify and explain the key features of {t} with examples from a text.",
+            f"Students will analyse how {t} is used by an author to create meaning or effect.",
+            f"Students will produce a short piece of writing that demonstrates {t}.",
+        ]
+        activities = [
+            {"phase": "Hook / Warm-Up (5 min)", "description": f"Display a short extract containing a clear example of {t}. Ask students to highlight what they notice — no explanation yet."},
+            {"phase": "Direct Instruction (15 min)", "description": f"Define and explain {t} with two or three annotated examples from published texts. Model how to identify and analyse it using sentence starters."},
+            {"phase": "Guided Practice (10 min)", "description": f"Give students a new short extract. Together, identify examples of {t}, discuss their effect, and write one analytical sentence about it as a class."},
+            {"phase": "Independent Practice (10 min)", "description": f"Students write a short paragraph (5–7 sentences) using or analysing {t}. Peer-mark using a simple checklist."},
+            {"phase": "Closure (5 min)", "description": f"Exit ticket: students write one sentence explaining the effect of {t} in their own words. Collect."},
+        ]
+        resources = [
+            f"{board} Grade {grade} English textbook — section on {t}",
+            "Printed extract for annotation",
+            f"Model answer exemplar showing {t} in use",
+            "Whiteboard for shared annotation",
+            "Student writing books",
+        ]
+        homework = f"Find one example of {t} in a book, article, or any text you read at home. Write 3–5 sentences: what is the example, what does it mean, and what effect does it create?"
+        assessment = "Exit ticket (collected). Peer-marked writing paragraph. Homework example reviewed next session."
+
+    else:
+        objectives = [
+            f"Students will explain the key ideas of {t} using subject-specific vocabulary.",
+            f"Students will analyse an example or case study related to {t}.",
+            f"Students will evaluate the significance or application of {t}.",
+        ]
+        activities = [
+            {"phase": "Hook / Warm-Up (5 min)", "description": f"Present a stimulus (image, quote, or question) connected to {t}. Students discuss in pairs what they already know."},
+            {"phase": "Direct Instruction (15 min)", "description": f"Teach the core content of {t} with structured notes on the board. Use examples and visual aids."},
+            {"phase": "Guided Practice (10 min)", "description": f"Students work through an analysis task on {t} with teacher guidance. Share responses with the class."},
+            {"phase": "Independent Practice (10 min)", "description": f"Students complete a short written response on {t} independently. Teacher circulates and gives targeted feedback."},
+            {"phase": "Closure (5 min)", "description": f"Exit ticket: one focused question on {t} written on a slip of paper. Collected before students leave."},
+        ]
+        resources = [
+            f"{board} Grade {grade} textbook — chapter on {t}",
+            "Whiteboard / Smart board",
+            f"Printed worksheet or case study on {t}",
+            "Student notebooks",
+            "Visual aids / diagrams if applicable",
+        ]
+        homework = f"Review your notes on {t}. Write a 5-sentence summary of the main ideas. Bring one question about {t} to the next lesson."
+        assessment = "Exit ticket (collected). Observation during guided practice. Homework reviewed and discussed next session."
 
     return {
-        "topic": topic,
-        "board": board,
-        "grade": grade,
-        "subject": subject,
+        "topic": topic, "board": board, "grade": grade, "subject": subject,
         "duration": "45 minutes",
         "objectives": objectives,
         "activities": activities,
@@ -262,11 +381,15 @@ def get_skill_mastery(student_name: str, board: str, grade: str, subject: str) -
     return mastery
 
 
-def generate_exam_paper(board: str, grade: int, subject: str, topics: list, n_easy: int, n_medium: int, n_hard: int) -> list:
-    """Generate a mock exam paper from the question bank."""
+def generate_exam_paper(board: str, grade: int, subject: str, topics: list, n_easy: int, n_medium: int, n_hard: int) -> tuple:
+    """
+    Generate a mock exam paper from the question bank.
+    Returns (paper: list, warnings: list[str]) so the caller can surface shortfalls.
+    """
     _load()
     result = []
     used_ids = set()
+    warnings = []
 
     def pick(diff, n):
         pool = [q for q in _questions
@@ -279,22 +402,27 @@ def generate_exam_paper(board: str, grade: int, subject: str, topics: list, n_ea
         chosen = random.sample(pool, min(n, len(pool)))
         for q in chosen:
             used_ids.add(q["id"])
-        return chosen
+        return chosen, len(pool)
 
-    result.extend(pick("easy", n_easy))
-    result.extend(pick("medium", n_medium))
-    result.extend(pick("hard", n_hard))
+    for diff, requested in [("easy", n_easy), ("medium", n_medium), ("hard", n_hard)]:
+        got, available = pick(diff, requested)
+        result.extend(got)
+        if len(got) < requested:
+            warnings.append(
+                f"Only {available} {diff} question{'s' if available != 1 else ''} available "
+                f"(requested {requested}) — {requested - len(got)} backfilled from other difficulties."
+            )
 
-    # Backfill with any difficulty if not enough
-    if len(result) < (n_easy + n_medium + n_hard):
+    # Backfill shortfall with any difficulty
+    shortfall = (n_easy + n_medium + n_hard) - len(result)
+    if shortfall > 0:
         fallback = [q for q in _questions
                     if q.get("board") in (board, "ALL")
                     and q["grade"] == grade
                     and q["subject"] == subject
                     and q["id"] not in used_ids]
-        need = (n_easy + n_medium + n_hard) - len(result)
-        extras = random.sample(fallback, min(need, len(fallback)))
+        extras = random.sample(fallback, min(shortfall, len(fallback)))
         result.extend(extras)
 
     random.shuffle(result)
-    return result
+    return result, warnings

@@ -25,26 +25,11 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# ── Inline login ───────────────────────────────────────────────
+# ── Auto-login with hard-coded demo parent ─────────────────────
 if "role" not in st.session_state or st.session_state.get("role") != "parent":
-    st.markdown("""
-    <div class='login-box'>
-        <div style='font-size:40px;text-align:center'>👨‍👩‍👧</div>
-        <h2 style='text-align:center;color:#1E293B;margin:8px 0 4px'>Parent Hub</h2>
-        <p style='text-align:center;color:#64748B;margin-bottom:20px'>
-            Monitor your child's progress, see weak topics, and assign practice.
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
-    name = st.text_input("Your name", placeholder="e.g. Mr. Ahmed", key="ph_login_name")
-    if st.button("Enter Parent Hub", type="primary", use_container_width=True):
-        if name.strip():
-            st.session_state.role = "parent"
-            st.session_state.user_name = name.strip()
-            st.rerun()
-        else:
-            st.error("Please enter your name.")
-    st.stop()
+    st.session_state.role = "parent"
+    st.session_state.user_name = "Mr. Ahmed"
+    st.rerun()
 
 parent_name = st.session_state.get("user_name", "Parent")
 
@@ -61,10 +46,26 @@ st.markdown("Monitor your child's learning, track progress, and assign practice 
 
 # ── Child lookup ─────────────────────────────────────────────
 st.markdown("### Find Your Child")
-child_name = st.text_input("Enter child's exact name (as used when logging in)", key="ph_child")
+
+# Show all known students as quick picks
+conn_all = get_conn()
+known_students = [r[0] for r in conn_all.execute(
+    "SELECT DISTINCT student_name FROM diagnostic_results ORDER BY student_name"
+).fetchall()]
+conn_all.close()
+
+if known_students:
+    st.caption("Quick pick a demo student:")
+    demo_cols = st.columns(len(known_students))
+    for i, sname in enumerate(known_students):
+        with demo_cols[i]:
+            if st.button(sname, key=f"ph_demo_{i}", use_container_width=True):
+                st.session_state["ph_child"] = sname
+
+child_name = st.text_input("Or enter child's exact name (as used when logging in)", key="ph_child")
 
 if not child_name:
-    st.info("Enter your child's name above to view their dashboard.")
+    st.info("Pick a student above or type a name to view their dashboard.")
     st.stop()
 
 # Fetch data
