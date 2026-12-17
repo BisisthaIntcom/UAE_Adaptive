@@ -1,0 +1,5867 @@
+[
+  {
+    "id": "cbse_g6_math_001",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Knowing Our Numbers",
+    "difficulty": "easy",
+    "question": "Which is the smallest 6-digit number?",
+    "options": {
+      "A": "999999",
+      "B": "100000",
+      "C": "100001",
+      "D": "999000"
+    },
+    "correct": "B",
+    "explanation": "The smallest 6-digit number is 100000, formed by placing 1 in the lakhs place and 0 in all other places."
+  },
+  {
+    "id": "cbse_g6_math_002",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "easy",
+    "question": "Which fraction is equivalent to 2/4?",
+    "options": {
+      "A": "1/2",
+      "B": "1/4",
+      "C": "3/4",
+      "D": "4/2"
+    },
+    "correct": "A",
+    "explanation": "2/4 = 1/2 when simplified by dividing both numerator and denominator by 2."
+  },
+  {
+    "id": "cbse_g6_math_003",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "difficulty": "medium",
+    "question": "If x + 5 = 12, what is the value of x?",
+    "options": {
+      "A": "17",
+      "B": "60",
+      "C": "7",
+      "D": "5"
+    },
+    "correct": "C",
+    "explanation": "x + 5 = 12, so x = 12 - 5 = 7."
+  },
+  {
+    "id": "cbse_g6_math_004",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Mensuration",
+    "difficulty": "medium",
+    "question": "A rectangle has length 8 cm and width 5 cm. What is its perimeter?",
+    "options": {
+      "A": "13 cm",
+      "B": "26 cm",
+      "C": "40 cm",
+      "D": "80 cm"
+    },
+    "correct": "B",
+    "explanation": "Perimeter = 2(l + w) = 2(8 + 5) = 2 × 13 = 26 cm."
+  },
+  {
+    "id": "cbse_g6_math_005",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Integers",
+    "difficulty": "easy",
+    "question": "What is the additive inverse of -7?",
+    "options": {
+      "A": "-7",
+      "B": "7",
+      "C": "0",
+      "D": "1/7"
+    },
+    "correct": "B",
+    "explanation": "The additive inverse of any number n is -n. The additive inverse of -7 is -(-7) = 7."
+  },
+  {
+    "id": "cbse_g6_sci_001",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Components of Food",
+    "difficulty": "easy",
+    "question": "Which nutrient provides energy to our body?",
+    "options": {
+      "A": "Vitamins",
+      "B": "Minerals",
+      "C": "Carbohydrates",
+      "D": "Water"
+    },
+    "correct": "C",
+    "explanation": "Carbohydrates are the primary source of energy for the body, providing 4 calories per gram."
+  },
+  {
+    "id": "cbse_g6_sci_002",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Light",
+    "difficulty": "easy",
+    "question": "Which gas is released by plants during photosynthesis?",
+    "options": {
+      "A": "Carbon dioxide",
+      "B": "Nitrogen",
+      "C": "Oxygen",
+      "D": "Hydrogen"
+    },
+    "correct": "C",
+    "explanation": "During photosynthesis, plants use CO2 and water to produce glucose and release oxygen as a by-product."
+  },
+  {
+    "id": "cbse_g6_sci_003",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Motion and Measurement",
+    "difficulty": "easy",
+    "question": "What is the SI unit of length?",
+    "options": {
+      "A": "Centimetre",
+      "B": "Metre",
+      "C": "Kilometre",
+      "D": "Millimetre"
+    },
+    "correct": "B",
+    "explanation": "The SI (International System) unit of length is the metre (m)."
+  },
+  {
+    "id": "cbse_g6_sci_004",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Electricity and Circuits",
+    "difficulty": "medium",
+    "question": "Which of these is a good conductor of electricity?",
+    "options": {
+      "A": "Rubber",
+      "B": "Wood",
+      "C": "Copper",
+      "D": "Plastic"
+    },
+    "correct": "C",
+    "explanation": "Copper is a metal and a good conductor of electricity due to its free electrons."
+  },
+  {
+    "id": "cbse_g6_sci_005",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Separation of Substances",
+    "difficulty": "medium",
+    "question": "Which method is used to separate cream from milk?",
+    "options": {
+      "A": "Filtration",
+      "B": "Evaporation",
+      "C": "Centrifugation",
+      "D": "Distillation"
+    },
+    "correct": "C",
+    "explanation": "Centrifugation spins the mixture at high speed, separating denser milk solids from lighter cream."
+  },
+  {
+    "id": "cbse_g6_eng_001",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "English",
+    "topic": "Parts of Speech",
+    "difficulty": "easy",
+    "question": "Identify the noun in this sentence: 'The dog runs fast.'",
+    "options": {
+      "A": "The",
+      "B": "dog",
+      "C": "runs",
+      "D": "fast"
+    },
+    "correct": "B",
+    "explanation": "A noun names a person, place, animal or thing. 'Dog' is an animal and therefore a noun."
+  },
+  {
+    "id": "cbse_g6_eng_002",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "English",
+    "topic": "Tenses",
+    "difficulty": "easy",
+    "question": "Choose the correct past tense: 'She ___ to school yesterday.'",
+    "options": {
+      "A": "go",
+      "B": "goes",
+      "C": "went",
+      "D": "going"
+    },
+    "correct": "C",
+    "explanation": "'Went' is the simple past tense of the verb 'go'."
+  },
+  {
+    "id": "cbse_g6_eng_003",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "difficulty": "easy",
+    "question": "What is the antonym of 'ancient'?",
+    "options": {
+      "A": "Old",
+      "B": "Modern",
+      "C": "Historic",
+      "D": "Antique"
+    },
+    "correct": "B",
+    "explanation": "'Ancient' means very old; its antonym (opposite) is 'modern', meaning new or current."
+  },
+  {
+    "id": "cbse_g7_math_001",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Integers",
+    "difficulty": "easy",
+    "question": "What is (-3) × (-4)?",
+    "options": {
+      "A": "-12",
+      "B": "12",
+      "C": "-7",
+      "D": "7"
+    },
+    "correct": "B",
+    "explanation": "Negative × Negative = Positive. (-3) × (-4) = +12."
+  },
+  {
+    "id": "cbse_g7_math_002",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Comparing Quantities",
+    "difficulty": "medium",
+    "question": "What is 15% of 200?",
+    "options": {
+      "A": "30",
+      "B": "300",
+      "C": "15",
+      "D": "150"
+    },
+    "correct": "A",
+    "explanation": "15% of 200 = (15/100) × 200 = 15 × 2 = 30."
+  },
+  {
+    "id": "cbse_g7_math_003",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Simple Equations",
+    "difficulty": "medium",
+    "question": "If 3x = 21, what is x?",
+    "options": {
+      "A": "7",
+      "B": "63",
+      "C": "18",
+      "D": "6"
+    },
+    "correct": "A",
+    "explanation": "3x = 21, so x = 21 ÷ 3 = 7."
+  },
+  {
+    "id": "cbse_g7_math_004",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Triangles",
+    "difficulty": "medium",
+    "question": "Find the area of a triangle with base 6 cm and height 4 cm.",
+    "options": {
+      "A": "24 cm²",
+      "B": "12 cm²",
+      "C": "10 cm²",
+      "D": "48 cm²"
+    },
+    "correct": "B",
+    "explanation": "Area of triangle = ½ × base × height = ½ × 6 × 4 = 12 cm²."
+  },
+  {
+    "id": "cbse_g7_math_005",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Exponents",
+    "difficulty": "medium",
+    "question": "What is 2⁵?",
+    "options": {
+      "A": "10",
+      "B": "25",
+      "C": "32",
+      "D": "16"
+    },
+    "correct": "C",
+    "explanation": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32."
+  },
+  {
+    "id": "cbse_g7_sci_001",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Nutrition in Plants",
+    "difficulty": "easy",
+    "question": "What is the process by which plants make their own food called?",
+    "options": {
+      "A": "Respiration",
+      "B": "Photosynthesis",
+      "C": "Transpiration",
+      "D": "Digestion"
+    },
+    "correct": "B",
+    "explanation": "Photosynthesis is the process by which plants use sunlight, CO2, and water to make glucose."
+  },
+  {
+    "id": "cbse_g7_sci_002",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Heat",
+    "difficulty": "easy",
+    "question": "What is the boiling point of water at standard atmospheric pressure?",
+    "options": {
+      "A": "100°F",
+      "B": "212°C",
+      "C": "100°C",
+      "D": "0°C"
+    },
+    "correct": "C",
+    "explanation": "Water boils at 100°C (which is 212°F) at standard atmospheric pressure (1 atm)."
+  },
+  {
+    "id": "cbse_g7_sci_003",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Acids, Bases and Salts",
+    "difficulty": "medium",
+    "question": "The pH of a strong acid is:",
+    "options": {
+      "A": "Greater than 7",
+      "B": "Equal to 7",
+      "C": "Less than 7",
+      "D": "Equal to 14"
+    },
+    "correct": "C",
+    "explanation": "Acids have pH less than 7. The stronger the acid, the lower the pH (closer to 0)."
+  },
+  {
+    "id": "cbse_g7_sci_004",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Motion and Time",
+    "difficulty": "medium",
+    "question": "What is the SI unit of speed?",
+    "options": {
+      "A": "km/h",
+      "B": "m/s",
+      "C": "cm/s",
+      "D": "mph"
+    },
+    "correct": "B",
+    "explanation": "The SI unit of speed is metres per second (m/s)."
+  },
+  {
+    "id": "cbse_g7_sci_005",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Light",
+    "difficulty": "medium",
+    "question": "Which phenomenon explains the formation of a rainbow?",
+    "options": {
+      "A": "Reflection",
+      "B": "Refraction",
+      "C": "Dispersion",
+      "D": "Diffraction"
+    },
+    "correct": "C",
+    "explanation": "A rainbow is formed by dispersion of sunlight — white light splits into its component colours when passing through water droplets."
+  },
+  {
+    "id": "cbse_g7_eng_001",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "English",
+    "topic": "Active and Passive Voice",
+    "difficulty": "medium",
+    "question": "Change to passive: 'The cat chased the mouse.'",
+    "options": {
+      "A": "The mouse was chased by the cat.",
+      "B": "The mouse is chased by the cat.",
+      "C": "The cat was chased by the mouse.",
+      "D": "The mouse has been chased."
+    },
+    "correct": "A",
+    "explanation": "In passive voice, the object becomes the subject: The mouse (object) was chased (past passive) by the cat (agent)."
+  },
+  {
+    "id": "cbse_g7_eng_002",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "English",
+    "topic": "Adjectives",
+    "difficulty": "easy",
+    "question": "Which word is an adjective in: 'She wore a beautiful dress'?",
+    "options": {
+      "A": "She",
+      "B": "wore",
+      "C": "beautiful",
+      "D": "dress"
+    },
+    "correct": "C",
+    "explanation": "An adjective describes a noun. 'Beautiful' describes the noun 'dress'."
+  },
+  {
+    "id": "cbse_g7_eng_003",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "English",
+    "topic": "Direct and Indirect Speech",
+    "difficulty": "medium",
+    "question": "Change to indirect speech: He said, 'I am happy.'",
+    "options": {
+      "A": "He said that he is happy.",
+      "B": "He said that he was happy.",
+      "C": "He said I am happy.",
+      "D": "He told I was happy."
+    },
+    "correct": "B",
+    "explanation": "In indirect speech, the tense shifts back: 'am' (present) becomes 'was' (past), and 'I' becomes 'he'."
+  },
+  {
+    "id": "cbse_g8_math_001",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Squares and Square Roots",
+    "difficulty": "medium",
+    "question": "What is √169?",
+    "options": {
+      "A": "12",
+      "B": "13",
+      "C": "14",
+      "D": "15"
+    },
+    "correct": "B",
+    "explanation": "13 × 13 = 169, so √169 = 13."
+  },
+  {
+    "id": "cbse_g8_math_002",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Algebraic Expressions",
+    "difficulty": "medium",
+    "question": "Simplify: (a + b)² - (a - b)²",
+    "options": {
+      "A": "4ab",
+      "B": "2ab",
+      "C": "a² + b²",
+      "D": "4a²"
+    },
+    "correct": "A",
+    "explanation": "(a+b)² = a²+2ab+b², (a-b)² = a²-2ab+b². Subtracting: 4ab."
+  },
+  {
+    "id": "cbse_g8_math_003",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Linear Equations",
+    "difficulty": "medium",
+    "question": "Solve: 2x + 3 = 11",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "7",
+      "D": "5"
+    },
+    "correct": "A",
+    "explanation": "2x = 11 - 3 = 8, so x = 8 ÷ 2 = 4."
+  },
+  {
+    "id": "cbse_g8_math_004",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Comparing Quantities",
+    "difficulty": "hard",
+    "question": "A shopkeeper bought an item for ₹500 and sold it for ₹600. What is the profit percentage?",
+    "options": {
+      "A": "10%",
+      "B": "15%",
+      "C": "20%",
+      "D": "25%"
+    },
+    "correct": "C",
+    "explanation": "Profit = 600 - 500 = ₹100. Profit% = (100/500) × 100 = 20%."
+  },
+  {
+    "id": "cbse_g8_math_005",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Mensuration",
+    "difficulty": "hard",
+    "question": "Find the volume of a cube with side 4 cm.",
+    "options": {
+      "A": "16 cm³",
+      "B": "48 cm³",
+      "C": "64 cm³",
+      "D": "12 cm³"
+    },
+    "correct": "C",
+    "explanation": "Volume of cube = side³ = 4³ = 4 × 4 × 4 = 64 cm³."
+  },
+  {
+    "id": "cbse_g8_sci_001",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Force and Pressure",
+    "difficulty": "medium",
+    "question": "What is pressure?",
+    "options": {
+      "A": "Force × Area",
+      "B": "Force / Area",
+      "C": "Area / Force",
+      "D": "Mass × Acceleration"
+    },
+    "correct": "B",
+    "explanation": "Pressure = Force / Area. It tells us how much force acts on a unit area."
+  },
+  {
+    "id": "cbse_g8_sci_002",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Microorganisms",
+    "difficulty": "easy",
+    "question": "Which disease is caused by a virus?",
+    "options": {
+      "A": "Tuberculosis",
+      "B": "Malaria",
+      "C": "Influenza",
+      "D": "Cholera"
+    },
+    "correct": "C",
+    "explanation": "Influenza (flu) is caused by influenza viruses. TB is bacterial, malaria is protozoan, cholera is bacterial."
+  },
+  {
+    "id": "cbse_g8_sci_003",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Combustion",
+    "difficulty": "medium",
+    "question": "What is the most common fire extinguisher agent?",
+    "options": {
+      "A": "Oxygen",
+      "B": "Carbon dioxide",
+      "C": "Water",
+      "D": "Nitrogen"
+    },
+    "correct": "B",
+    "explanation": "CO2 fire extinguishers work by displacing oxygen and cooling the fire, making it most common for electrical fires."
+  },
+  {
+    "id": "cbse_g8_sci_004",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Cell Structure",
+    "difficulty": "medium",
+    "question": "Which organelle is known as the 'powerhouse of the cell'?",
+    "options": {
+      "A": "Nucleus",
+      "B": "Ribosome",
+      "C": "Mitochondria",
+      "D": "Chloroplast"
+    },
+    "correct": "C",
+    "explanation": "Mitochondria produce ATP (energy) through cellular respiration, earning the nickname 'powerhouse of the cell'."
+  },
+  {
+    "id": "cbse_g8_sci_005",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Metals and Non-Metals",
+    "difficulty": "medium",
+    "question": "Which property distinguishes metals from non-metals?",
+    "options": {
+      "A": "Brittleness",
+      "B": "Electrical conductivity",
+      "C": "Low melting point",
+      "D": "Dullness"
+    },
+    "correct": "B",
+    "explanation": "Metals are generally good conductors of electricity; non-metals are poor conductors (except graphite)."
+  },
+  {
+    "id": "cbse_g8_eng_001",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Conditionals",
+    "difficulty": "medium",
+    "question": "Choose the correct conditional: 'If it rains, we ___ stay home.'",
+    "options": {
+      "A": "will",
+      "B": "would",
+      "C": "shall",
+      "D": "Both A and C"
+    },
+    "correct": "D",
+    "explanation": "In first conditional (real possibility), both 'will' and 'shall' are correct: 'If it rains, we will/shall stay home.'"
+  },
+  {
+    "id": "cbse_g8_eng_002",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Modals",
+    "difficulty": "medium",
+    "question": "Which modal expresses strong obligation?",
+    "options": {
+      "A": "might",
+      "B": "could",
+      "C": "must",
+      "D": "would"
+    },
+    "correct": "C",
+    "explanation": "'Must' expresses strong obligation or necessity. 'Might' and 'could' express possibility; 'would' expresses habitual action."
+  },
+  {
+    "id": "cbse_g8_eng_003",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Reported Speech",
+    "difficulty": "hard",
+    "question": "Change to reported speech: 'I will come tomorrow,' he said.",
+    "options": {
+      "A": "He said he will come tomorrow.",
+      "B": "He said he would come the next day.",
+      "C": "He said he would come tomorrow.",
+      "D": "He told he will come the next day."
+    },
+    "correct": "B",
+    "explanation": "Tense shifts: will → would, tomorrow → the next day, and 'said' (not 'told') without an object is used."
+  },
+  {
+    "id": "cbse_g9_math_001",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Number Systems",
+    "difficulty": "medium",
+    "question": "Which of the following is an irrational number?",
+    "options": {
+      "A": "√4",
+      "B": "√9",
+      "C": "√2",
+      "D": "22/7"
+    },
+    "correct": "C",
+    "explanation": "√2 ≈ 1.41421356... is non-terminating and non-repeating, making it irrational. √4=2 and √9=3 are integers; 22/7 is rational."
+  },
+  {
+    "id": "cbse_g9_math_002",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Polynomials",
+    "difficulty": "medium",
+    "question": "Find the zeros of the polynomial x² - 5x + 6.",
+    "options": {
+      "A": "2 and 3",
+      "B": "-2 and -3",
+      "C": "1 and 6",
+      "D": "2 and -3"
+    },
+    "correct": "A",
+    "explanation": "x² - 5x + 6 = (x-2)(x-3). Setting each factor to 0: x = 2 or x = 3."
+  },
+  {
+    "id": "cbse_g9_math_003",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Lines and Angles",
+    "difficulty": "medium",
+    "question": "If two parallel lines are cut by a transversal, alternate interior angles are:",
+    "options": {
+      "A": "Supplementary",
+      "B": "Complementary",
+      "C": "Equal",
+      "D": "Different"
+    },
+    "correct": "C",
+    "explanation": "Alternate interior angles formed by a transversal cutting two parallel lines are always equal (congruent)."
+  },
+  {
+    "id": "cbse_g9_math_004",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Heron's Formula",
+    "difficulty": "hard",
+    "question": "Find the area of a triangle with sides 3, 4, and 5 cm.",
+    "options": {
+      "A": "6 cm²",
+      "B": "12 cm²",
+      "C": "7.5 cm²",
+      "D": "10 cm²"
+    },
+    "correct": "A",
+    "explanation": "s = (3+4+5)/2 = 6. Area = √(6×3×2×1) = √36 = 6 cm². (This is a right triangle: ½ × 3 × 4 = 6 cm².)"
+  },
+  {
+    "id": "cbse_g9_math_005",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "difficulty": "medium",
+    "question": "What is the median of 3, 7, 2, 9, 5?",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "3",
+      "D": "9"
+    },
+    "correct": "A",
+    "explanation": "Arranged in order: 2, 3, 5, 7, 9. The middle value (3rd of 5) is 5. So median = 5."
+  },
+  {
+    "id": "cbse_g9_sci_001",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Motion",
+    "difficulty": "medium",
+    "question": "An object travels 100 m in 20 seconds. What is its speed?",
+    "options": {
+      "A": "5 m/s",
+      "B": "2000 m/s",
+      "C": "0.2 m/s",
+      "D": "120 m/s"
+    },
+    "correct": "A",
+    "explanation": "Speed = Distance / Time = 100 m ÷ 20 s = 5 m/s."
+  },
+  {
+    "id": "cbse_g9_sci_002",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Force and Laws of Motion",
+    "difficulty": "medium",
+    "question": "Newton's First Law is also known as the Law of:",
+    "options": {
+      "A": "Gravitation",
+      "B": "Inertia",
+      "C": "Action-Reaction",
+      "D": "Acceleration"
+    },
+    "correct": "B",
+    "explanation": "Newton's First Law states an object remains at rest or in uniform motion unless acted upon by an external force — this is the Law of Inertia."
+  },
+  {
+    "id": "cbse_g9_sci_003",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Atoms and Molecules",
+    "difficulty": "medium",
+    "question": "What is the atomic number of Carbon?",
+    "options": {
+      "A": "6",
+      "B": "12",
+      "C": "14",
+      "D": "8"
+    },
+    "correct": "A",
+    "explanation": "Carbon has atomic number 6, meaning it has 6 protons. Its atomic mass is 12."
+  },
+  {
+    "id": "cbse_g9_sci_004",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "The Fundamental Unit of Life",
+    "difficulty": "medium",
+    "question": "Which cell organelle controls all the activities of the cell?",
+    "options": {
+      "A": "Mitochondria",
+      "B": "Ribosome",
+      "C": "Nucleus",
+      "D": "Cell membrane"
+    },
+    "correct": "C",
+    "explanation": "The nucleus contains DNA and controls all cellular activities. It is considered the 'control centre' of the cell."
+  },
+  {
+    "id": "cbse_g9_sci_005",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Matter in Our Surroundings",
+    "difficulty": "easy",
+    "question": "What happens to the boiling point of water when pressure is increased?",
+    "options": {
+      "A": "Decreases",
+      "B": "Remains same",
+      "C": "Increases",
+      "D": "Becomes 0°C"
+    },
+    "correct": "C",
+    "explanation": "Increasing pressure raises the boiling point. This is why a pressure cooker cooks food faster — water boils above 100°C."
+  },
+  {
+    "id": "cbse_g9_eng_001",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question": "Identify the type of clause: 'Although it was raining, we went out.'",
+    "options": {
+      "A": "Noun clause",
+      "B": "Relative clause",
+      "C": "Adverbial clause of concession",
+      "D": "Principal clause"
+    },
+    "correct": "C",
+    "explanation": "'Although it was raining' is an adverbial clause of concession — it shows contrast or unexpected result."
+  },
+  {
+    "id": "cbse_g9_eng_002",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Transformation",
+    "difficulty": "hard",
+    "question": "Transform to complex sentence: 'He was poor. He was honest.'",
+    "options": {
+      "A": "He was poor but honest.",
+      "B": "Though he was poor, he was honest.",
+      "C": "He was poor and honest.",
+      "D": "Being poor, he was honest."
+    },
+    "correct": "B",
+    "explanation": "A complex sentence has one main clause and one subordinate clause. 'Though he was poor, he was honest' uses 'though' as a subordinating conjunction."
+  },
+  {
+    "id": "cbse_g9_eng_003",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Figures of Speech",
+    "difficulty": "medium",
+    "question": "'The stars are like diamonds in the sky' is an example of:",
+    "options": {
+      "A": "Metaphor",
+      "B": "Simile",
+      "C": "Personification",
+      "D": "Hyperbole"
+    },
+    "correct": "B",
+    "explanation": "A simile makes a comparison using 'like' or 'as'. This sentence compares stars to diamonds using 'like'."
+  },
+  {
+    "id": "cbse_g10_math_001",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Quadratic Equations",
+    "difficulty": "hard",
+    "question": "Find the discriminant of 2x² - 4x + 2 = 0.",
+    "options": {
+      "A": "0",
+      "B": "8",
+      "C": "16",
+      "D": "-8"
+    },
+    "correct": "A",
+    "explanation": "Discriminant = b² - 4ac = (-4)² - 4(2)(2) = 16 - 16 = 0. Since D = 0, the equation has two equal real roots."
+  },
+  {
+    "id": "cbse_g10_math_002",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Arithmetic Progressions",
+    "difficulty": "medium",
+    "question": "Find the 10th term of the AP: 2, 5, 8, 11...",
+    "options": {
+      "A": "29",
+      "B": "28",
+      "C": "32",
+      "D": "30"
+    },
+    "correct": "A",
+    "explanation": "a = 2, d = 3. 10th term = a + (n-1)d = 2 + (10-1)×3 = 2 + 27 = 29."
+  },
+  {
+    "id": "cbse_g10_math_003",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Trigonometry",
+    "difficulty": "medium",
+    "question": "What is the value of sin 30°?",
+    "options": {
+      "A": "1",
+      "B": "√3/2",
+      "C": "1/2",
+      "D": "1/√2"
+    },
+    "correct": "C",
+    "explanation": "sin 30° = 1/2. This is a standard trigonometric value to memorise."
+  },
+  {
+    "id": "cbse_g10_math_004",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Circles",
+    "difficulty": "hard",
+    "question": "If a tangent at point P on a circle makes an angle of 60° with chord PQ, then the inscribed angle subtended by arc PQ on the opposite side is:",
+    "options": {
+      "A": "60°",
+      "B": "120°",
+      "C": "30°",
+      "D": "90°"
+    },
+    "correct": "A",
+    "explanation": "By the tangent-chord angle theorem, the angle between a tangent and a chord equals the inscribed angle on the opposite side of the chord. So inscribed angle = 60°."
+  },
+  {
+    "id": "cbse_g10_math_005",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "question": "A card is drawn from a standard deck of 52 cards. What is the probability of drawing a King?",
+    "options": {
+      "A": "1/52",
+      "B": "1/13",
+      "C": "4/52",
+      "D": "Both B and C"
+    },
+    "correct": "D",
+    "explanation": "There are 4 Kings in 52 cards. P(King) = 4/52 = 1/13. Both B and C are equivalent and correct."
+  },
+  {
+    "id": "cbse_g10_sci_001",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Chemical Reactions",
+    "difficulty": "medium",
+    "question": "In the reaction Zn + H₂SO₄ → ZnSO₄ + H₂, what type of reaction is this?",
+    "options": {
+      "A": "Combination",
+      "B": "Decomposition",
+      "C": "Displacement",
+      "D": "Double displacement"
+    },
+    "correct": "C",
+    "explanation": "Zinc displaces hydrogen from sulphuric acid. This is a single displacement (or substitution) reaction."
+  },
+  {
+    "id": "cbse_g10_sci_002",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Electricity",
+    "difficulty": "medium",
+    "question": "If resistance R₁ = 2Ω and R₂ = 3Ω are connected in series, what is the total resistance?",
+    "options": {
+      "A": "1.2Ω",
+      "B": "5Ω",
+      "C": "6Ω",
+      "D": "0.83Ω"
+    },
+    "correct": "B",
+    "explanation": "In series: Total R = R₁ + R₂ = 2 + 3 = 5Ω."
+  },
+  {
+    "id": "cbse_g10_sci_003",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Light — Reflection and Refraction",
+    "difficulty": "hard",
+    "question": "A convex lens has a focal length of 10 cm. An object is placed 30 cm from the lens. Where is the image formed?",
+    "options": {
+      "A": "15 cm on the same side",
+      "B": "15 cm on the other side",
+      "C": "30 cm on the other side",
+      "D": "At infinity"
+    },
+    "correct": "B",
+    "explanation": "Using lens formula: 1/v - 1/u = 1/f. With u = -30, f = +10: 1/v = 1/10 - 1/30 = 2/30 = 1/15. So v = 15 cm (other side)."
+  },
+  {
+    "id": "cbse_g10_sci_004",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Heredity and Evolution",
+    "difficulty": "medium",
+    "question": "In Mendel's experiment, when a tall plant (TT) was crossed with a dwarf plant (tt), the F1 generation was:",
+    "options": {
+      "A": "All dwarf",
+      "B": "All tall",
+      "C": "3 tall : 1 dwarf",
+      "D": "1 tall : 1 dwarf"
+    },
+    "correct": "B",
+    "explanation": "TT × tt gives all Tt in F1. Since T (tall) is dominant, all F1 plants are tall. 3:1 appears in F2."
+  },
+  {
+    "id": "cbse_g10_sci_005",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Life Processes",
+    "difficulty": "medium",
+    "question": "The enzyme pepsin functions best at which pH?",
+    "options": {
+      "A": "7.0 (neutral)",
+      "B": "8.5 (alkaline)",
+      "C": "2.0 (acidic)",
+      "D": "6.5 (slightly acidic)"
+    },
+    "correct": "C",
+    "explanation": "Pepsin is a protease enzyme in the stomach that works best in highly acidic conditions (pH ~2), which is provided by hydrochloric acid."
+  },
+  {
+    "id": "cbse_g10_eng_001",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "hard",
+    "question": "Choose the correct sentence:",
+    "options": {
+      "A": "Each of the boys are present.",
+      "B": "Each of the boys is present.",
+      "C": "Each of the boy is present.",
+      "D": "Each of the boys were present."
+    },
+    "correct": "B",
+    "explanation": "'Each' is always singular, so the verb must be 'is'. 'Each of the boys is present' is grammatically correct."
+  },
+  {
+    "id": "cbse_g10_eng_002",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Active Passive Voice",
+    "difficulty": "hard",
+    "question": "Change to passive: 'They are building a new bridge.'",
+    "options": {
+      "A": "A new bridge is been built by them.",
+      "B": "A new bridge is being built by them.",
+      "C": "A new bridge was built by them.",
+      "D": "A new bridge has been built by them."
+    },
+    "correct": "B",
+    "explanation": "Present continuous passive: subject + is/are + being + past participle. 'A new bridge is being built by them.'"
+  },
+  {
+    "id": "cbse_g10_eng_003",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Letter Writing",
+    "difficulty": "medium",
+    "question": "In a formal letter, the subject line should be:",
+    "options": {
+      "A": "After the salutation",
+      "B": "Before the salutation",
+      "C": "At the end of the letter",
+      "D": "In the middle of the body"
+    },
+    "correct": "A",
+    "explanation": "In a formal letter format, the subject line comes after the salutation (Dear Sir/Madam) and before the body of the letter."
+  },
+  {
+    "id": "icse_g9_math_001",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Logarithms",
+    "difficulty": "hard",
+    "question": "If log₁₀(100) = x, what is x?",
+    "options": {
+      "A": "10",
+      "B": "1",
+      "C": "2",
+      "D": "100"
+    },
+    "correct": "C",
+    "explanation": "log₁₀(100) = log₁₀(10²) = 2. Logarithm is the power to which the base must be raised."
+  },
+  {
+    "id": "icse_g9_math_002",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Simultaneous Equations",
+    "difficulty": "hard",
+    "question": "Solve: x + y = 7 and x - y = 3. Find x.",
+    "options": {
+      "A": "2",
+      "B": "5",
+      "C": "4",
+      "D": "3"
+    },
+    "correct": "B",
+    "explanation": "Adding the equations: 2x = 10, so x = 5. Then y = 7 - 5 = 2."
+  },
+  {
+    "id": "icse_g9_sci_001",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Upthrust in Fluids",
+    "difficulty": "medium",
+    "question": "Archimedes' Principle states that the upthrust on an object equals:",
+    "options": {
+      "A": "The weight of the object",
+      "B": "The weight of fluid displaced",
+      "C": "The volume of the object",
+      "D": "The density of the fluid"
+    },
+    "correct": "B",
+    "explanation": "Archimedes' Principle: The buoyant force (upthrust) on an object is equal to the weight of the fluid displaced by that object."
+  },
+  {
+    "id": "icse_g10_math_001",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Matrices",
+    "difficulty": "hard",
+    "question": "What is the order of a matrix with 3 rows and 4 columns?",
+    "options": {
+      "A": "4×3",
+      "B": "3×4",
+      "C": "12×1",
+      "D": "7×1"
+    },
+    "correct": "B",
+    "explanation": "The order of a matrix is stated as rows × columns. 3 rows and 4 columns = 3×4 matrix."
+  },
+  {
+    "id": "icse_g10_sci_001",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Radioactivity",
+    "difficulty": "hard",
+    "question": "Which type of radiation is stopped by a sheet of paper?",
+    "options": {
+      "A": "Beta particles",
+      "B": "Gamma rays",
+      "C": "Alpha particles",
+      "D": "X-rays"
+    },
+    "correct": "C",
+    "explanation": "Alpha particles have the least penetrating power and can be stopped by a sheet of paper. Beta needs aluminium; gamma needs lead."
+  },
+  {
+    "id": "ib_g8_math_001",
+    "board": "IB",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Algebra and Functions",
+    "difficulty": "medium",
+    "question": "If f(x) = 3x + 2, what is f(4)?",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "10",
+      "D": "16"
+    },
+    "correct": "B",
+    "explanation": "f(4) = 3(4) + 2 = 12 + 2 = 14."
+  },
+  {
+    "id": "ib_g9_sci_001",
+    "board": "IB",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Chemistry - Stoichiometry",
+    "difficulty": "hard",
+    "question": "How many moles of CO₂ are produced by burning 2 moles of C in excess O₂? (C + O₂ → CO₂)",
+    "options": {
+      "A": "1 mol",
+      "B": "4 mol",
+      "C": "2 mol",
+      "D": "0.5 mol"
+    },
+    "correct": "C",
+    "explanation": "The equation is balanced 1:1. 2 moles of C produce 2 moles of CO₂."
+  },
+  {
+    "id": "ib_g10_math_001",
+    "board": "IB",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Calculus Introduction",
+    "difficulty": "hard",
+    "question": "What is the derivative of x³?",
+    "options": {
+      "A": "x²",
+      "B": "3x²",
+      "C": "3x",
+      "D": "x⁴/4"
+    },
+    "correct": "B",
+    "explanation": "Using the power rule: d/dx(xⁿ) = nxⁿ⁻¹. So d/dx(x³) = 3x²."
+  },
+  {
+    "id": "diag_g5_math_001",
+    "board": "ALL",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "What is 48 ÷ 6?",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9"
+    },
+    "correct": "C",
+    "explanation": "48 ÷ 6 = 8. You can check: 8 × 6 = 48."
+  },
+  {
+    "id": "diag_g5_sci_001",
+    "board": "ALL",
+    "grade": 5,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "Which planet is closest to the Sun?",
+    "options": {
+      "A": "Earth",
+      "B": "Venus",
+      "C": "Mars",
+      "D": "Mercury"
+    },
+    "correct": "D",
+    "explanation": "Mercury is the closest planet to the Sun in our solar system."
+  },
+  {
+    "id": "diag_g6_math_001",
+    "board": "ALL",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "What is the LCM of 4 and 6?",
+    "options": {
+      "A": "2",
+      "B": "12",
+      "C": "24",
+      "D": "10"
+    },
+    "correct": "B",
+    "explanation": "LCM of 4 and 6: multiples of 4 (4,8,12...) and 6 (6,12...) — first common is 12."
+  },
+  {
+    "id": "diag_g6_sci_001",
+    "board": "ALL",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "What is the full form of DNA?",
+    "options": {
+      "A": "Deoxyribo Nucleic Acid",
+      "B": "Di-Nitro Acid",
+      "C": "Double Natural Acid",
+      "D": "Dextrose Nucleic Acid"
+    },
+    "correct": "A",
+    "explanation": "DNA stands for Deoxyribonucleic Acid — the molecule that carries genetic information."
+  },
+  {
+    "id": "diag_g7_math_001",
+    "board": "ALL",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "What is 20% of 350?",
+    "options": {
+      "A": "60",
+      "B": "70",
+      "C": "75",
+      "D": "80"
+    },
+    "correct": "B",
+    "explanation": "20% of 350 = (20/100) × 350 = 70."
+  },
+  {
+    "id": "diag_g7_sci_001",
+    "board": "ALL",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "What type of bond holds water (H₂O) molecules together?",
+    "options": {
+      "A": "Ionic bond",
+      "B": "Metallic bond",
+      "C": "Hydrogen bond",
+      "D": "Covalent bond"
+    },
+    "correct": "D",
+    "explanation": "In a water molecule, oxygen and hydrogen are bonded by covalent bonds (sharing of electrons). Hydrogen bonds hold water molecules to each other."
+  },
+  {
+    "id": "diag_g8_math_001",
+    "board": "ALL",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "If the volume of a cuboid is 120 cm³, length is 5 cm and width is 4 cm, what is the height?",
+    "options": {
+      "A": "5 cm",
+      "B": "6 cm",
+      "C": "4 cm",
+      "D": "8 cm"
+    },
+    "correct": "B",
+    "explanation": "Volume = l × w × h → 120 = 5 × 4 × h → h = 120/20 = 6 cm."
+  },
+  {
+    "id": "diag_g8_sci_001",
+    "board": "ALL",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "What is the chemical formula of common salt?",
+    "options": {
+      "A": "KCl",
+      "B": "NaOH",
+      "C": "NaCl",
+      "D": "CaCl₂"
+    },
+    "correct": "C",
+    "explanation": "Common salt is sodium chloride, chemical formula NaCl."
+  },
+  {
+    "id": "diag_g9_math_001",
+    "board": "ALL",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "If sin θ = 3/5, what is cos θ? (θ is acute)",
+    "options": {
+      "A": "4/5",
+      "B": "3/4",
+      "C": "5/3",
+      "D": "5/4"
+    },
+    "correct": "A",
+    "explanation": "Using Pythagoras: if sin θ = 3/5, then in a right triangle, opposite = 3, hypotenuse = 5, adjacent = 4. So cos θ = 4/5."
+  },
+  {
+    "id": "diag_g9_sci_001",
+    "board": "ALL",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "Which law relates current, voltage and resistance?",
+    "options": {
+      "A": "Faraday's Law",
+      "B": "Ohm's Law",
+      "C": "Newton's Law",
+      "D": "Boyle's Law"
+    },
+    "correct": "B",
+    "explanation": "Ohm's Law: V = IR, where V is voltage (volts), I is current (amperes), R is resistance (ohms)."
+  },
+  {
+    "id": "diag_g10_math_001",
+    "board": "ALL",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "In an AP, the sum of the first n terms is Sₙ = n/2 × (2a + (n-1)d). If a = 3, d = 2, find S₅.",
+    "options": {
+      "A": "25",
+      "B": "35",
+      "C": "45",
+      "D": "15"
+    },
+    "correct": "B",
+    "explanation": "S₅ = 5/2 × (2×3 + 4×2) = 5/2 × (6+8) = 5/2 × 14 = 35."
+  },
+  {
+    "id": "diag_g10_sci_001",
+    "board": "ALL",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "In a p-n junction diode, current flows from:",
+    "options": {
+      "A": "N to P in forward bias",
+      "B": "P to N in forward bias",
+      "C": "P to N in reverse bias",
+      "D": "Both directions equally"
+    },
+    "correct": "B",
+    "explanation": "In forward bias, conventional current flows from P (positive) to N (negative) through the junction. Electrons flow the opposite direction."
+  },
+  {
+    "id": "icse_g8_math_001",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Rational Numbers",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT a rational number?",
+    "options": {
+      "A": "3/4",
+      "B": "√2",
+      "C": "-5",
+      "D": "0.75"
+    },
+    "correct": "B",
+    "explanation": "√2 is irrational — it cannot be written as p/q for integers p,q."
+  },
+  {
+    "id": "icse_g8_math_002",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Profit and Loss",
+    "difficulty": "medium",
+    "question": "A shopkeeper buys 100 pens at Rs 1.50 each and sells all at Rs 1.75 each. Profit % is:",
+    "options": {
+      "A": "14.29%",
+      "B": "16.67%",
+      "C": "20%",
+      "D": "25%"
+    },
+    "correct": "B",
+    "explanation": "CP=Rs 150, SP=Rs 175, Profit=Rs 25, Profit%=(25/150)×100=16.67%."
+  },
+  {
+    "id": "icse_g8_math_003",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Squares and Square Roots",
+    "difficulty": "easy",
+    "question": "What is √1225?",
+    "options": {
+      "A": "35",
+      "B": "45",
+      "C": "25",
+      "D": "55"
+    },
+    "correct": "A",
+    "explanation": "35×35=1225, so √1225=35."
+  },
+  {
+    "id": "icse_g8_math_004",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Linear Equations",
+    "difficulty": "medium",
+    "question": "Solve for x: 3x − 7 = 11",
+    "options": {
+      "A": "x=4",
+      "B": "x=6",
+      "C": "x=3",
+      "D": "x=5"
+    },
+    "correct": "B",
+    "explanation": "3x=18, x=6."
+  },
+  {
+    "id": "icse_g8_math_005",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "difficulty": "medium",
+    "question": "In parallelogram ABCD, angle A = 70°. What is angle C?",
+    "options": {
+      "A": "110°",
+      "B": "70°",
+      "C": "90°",
+      "D": "140°"
+    },
+    "correct": "B",
+    "explanation": "Opposite angles of a parallelogram are equal, so angle C = angle A = 70°."
+  },
+  {
+    "id": "icse_g8_sci_001",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Combustion",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT required for combustion?",
+    "options": {
+      "A": "Fuel",
+      "B": "Heat",
+      "C": "Oxygen",
+      "D": "Water"
+    },
+    "correct": "D",
+    "explanation": "Combustion needs fuel, heat, and oxygen. Water extinguishes fire."
+  },
+  {
+    "id": "icse_g8_sci_002",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Friction",
+    "difficulty": "medium",
+    "question": "Ball bearings are used in machinery to:",
+    "options": {
+      "A": "Increase friction",
+      "B": "Reduce friction",
+      "C": "Prevent lubrication",
+      "D": "Increase weight"
+    },
+    "correct": "B",
+    "explanation": "Ball bearings convert sliding friction to rolling friction, greatly reducing it."
+  },
+  {
+    "id": "icse_g8_sci_003",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Microorganisms",
+    "difficulty": "easy",
+    "question": "Which microorganism is used in the production of bread?",
+    "options": {
+      "A": "Bacteria",
+      "B": "Virus",
+      "C": "Yeast",
+      "D": "Algae"
+    },
+    "correct": "C",
+    "explanation": "Yeast ferments sugars to produce CO₂, which makes bread rise."
+  },
+  {
+    "id": "icse_g8_sci_004",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Cell Structure",
+    "difficulty": "medium",
+    "question": "The 'powerhouse of the cell' is:",
+    "options": {
+      "A": "Nucleus",
+      "B": "Mitochondria",
+      "C": "Ribosome",
+      "D": "Golgi apparatus"
+    },
+    "correct": "B",
+    "explanation": "Mitochondria produces ATP through cellular respiration."
+  },
+  {
+    "id": "icse_g8_sci_005",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Sound",
+    "difficulty": "easy",
+    "question": "Sound travels fastest through:",
+    "options": {
+      "A": "Air",
+      "B": "Water",
+      "C": "Steel",
+      "D": "Vacuum"
+    },
+    "correct": "C",
+    "explanation": "Sound speed: Steel ~5100 m/s, Water ~1500 m/s, Air ~343 m/s. Cannot travel through vacuum."
+  },
+  {
+    "id": "icse_g8_eng_001",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "easy",
+    "question": "Choose the correct form: She ____ to school every day.",
+    "options": {
+      "A": "go",
+      "B": "goes",
+      "C": "going",
+      "D": "gone"
+    },
+    "correct": "B",
+    "explanation": "Third person singular (she) uses 'goes' in simple present tense."
+  },
+  {
+    "id": "icse_g8_eng_002",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question": "Identify the clause type in: 'I know [that he is honest].'",
+    "options": {
+      "A": "Adjective clause",
+      "B": "Adverb clause",
+      "C": "Noun clause",
+      "D": "Independent clause"
+    },
+    "correct": "C",
+    "explanation": "The clause acts as the object of 'know', making it a noun clause."
+  },
+  {
+    "id": "icse_g8_eng_003",
+    "board": "ICSE",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Writing",
+    "difficulty": "medium",
+    "question": "What is the purpose of a topic sentence in a paragraph?",
+    "options": {
+      "A": "To conclude the paragraph",
+      "B": "To state the main idea",
+      "C": "To provide examples",
+      "D": "To transition"
+    },
+    "correct": "B",
+    "explanation": "The topic sentence states the main idea; all other sentences support it."
+  },
+  {
+    "id": "icse_g9_math_003",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Coordinate Geometry",
+    "difficulty": "medium",
+    "question": "Midpoint of segment joining (4,2) and (−2,6) is:",
+    "options": {
+      "A": "(1,4)",
+      "B": "(2,4)",
+      "C": "(1,8)",
+      "D": "(3,2)"
+    },
+    "correct": "A",
+    "explanation": "Midpoint = ((4-2)/2, (2+6)/2) = (1, 4)."
+  },
+  {
+    "id": "icse_g9_math_004",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Triangles",
+    "difficulty": "medium",
+    "question": "Right triangle with legs 5 cm and 12 cm: hypotenuse = ?",
+    "options": {
+      "A": "13 cm",
+      "B": "17 cm",
+      "C": "7 cm",
+      "D": "60 cm"
+    },
+    "correct": "A",
+    "explanation": "By Pythagoras: h² = 25+144 = 169, h = 13 cm."
+  },
+  {
+    "id": "icse_g9_math_005",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "difficulty": "easy",
+    "question": "Mean of 5, 8, 12, 15, 20 is:",
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "15",
+      "D": "8"
+    },
+    "correct": "B",
+    "explanation": "Mean = (5+8+12+15+20)/5 = 60/5 = 12."
+  },
+  {
+    "id": "icse_g9_sci_002",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Motion",
+    "difficulty": "medium",
+    "question": "Car accelerates from 0 to 72 km/h in 10 s. Acceleration =",
+    "options": {
+      "A": "7.2 m/s²",
+      "B": "2 m/s²",
+      "C": "20 m/s²",
+      "D": "72 m/s²"
+    },
+    "correct": "B",
+    "explanation": "72 km/h = 20 m/s. a = 20/10 = 2 m/s²."
+  },
+  {
+    "id": "icse_g9_sci_003",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Atoms and Molecules",
+    "difficulty": "easy",
+    "question": "Atomic number of an element is:",
+    "options": {
+      "A": "Number of neutrons",
+      "B": "Number of protons",
+      "C": "Mass number",
+      "D": "Electrons + protons"
+    },
+    "correct": "B",
+    "explanation": "Atomic number = number of protons, which identifies the element."
+  },
+  {
+    "id": "icse_g9_sci_004",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Matter",
+    "difficulty": "easy",
+    "question": "Which state of matter has definite volume but no definite shape?",
+    "options": {
+      "A": "Solid",
+      "B": "Liquid",
+      "C": "Gas",
+      "D": "Plasma"
+    },
+    "correct": "B",
+    "explanation": "Liquids have definite volume but take the shape of their container."
+  },
+  {
+    "id": "icse_g9_sci_005",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Tissues",
+    "difficulty": "medium",
+    "question": "Meristematic tissue in plants is primarily responsible for:",
+    "options": {
+      "A": "Photosynthesis",
+      "B": "Growth",
+      "C": "Transport of water",
+      "D": "Food storage"
+    },
+    "correct": "B",
+    "explanation": "Meristematic tissue has actively dividing cells responsible for plant growth."
+  },
+  {
+    "id": "icse_g9_eng_002",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question": "Passive voice of: 'The teacher explained the lesson.'",
+    "options": {
+      "A": "The lesson is explained by the teacher.",
+      "B": "The lesson was explained by the teacher.",
+      "C": "The lesson has been explained.",
+      "D": "The lesson will be explained."
+    },
+    "correct": "B",
+    "explanation": "Simple past active → past passive: 'was explained'."
+  },
+  {
+    "id": "icse_g9_eng_003",
+    "board": "ICSE",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Literature",
+    "difficulty": "medium",
+    "question": "A stanza of two rhyming lines in poetry is called:",
+    "options": {
+      "A": "Tercet",
+      "B": "Quatrain",
+      "C": "Couplet",
+      "D": "Sestet"
+    },
+    "correct": "C",
+    "explanation": "A couplet is two successive lines of verse, typically rhyming."
+  },
+  {
+    "id": "icse_g10_math_002",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Quadratic Equations",
+    "difficulty": "medium",
+    "question": "Roots of x² − 5x + 6 = 0 are:",
+    "options": {
+      "A": "2 and 3",
+      "B": "-2 and -3",
+      "C": "1 and 6",
+      "D": "-1 and -6"
+    },
+    "correct": "A",
+    "explanation": "(x-2)(x-3)=0 → x=2 or x=3."
+  },
+  {
+    "id": "icse_g10_math_003",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Trigonometry",
+    "difficulty": "medium",
+    "question": "If sin θ = 3/5, then cos θ =",
+    "options": {
+      "A": "4/5",
+      "B": "3/4",
+      "C": "5/3",
+      "D": "5/4"
+    },
+    "correct": "A",
+    "explanation": "cos²θ=1-9/25=16/25, cos θ=4/5."
+  },
+  {
+    "id": "icse_g10_math_004",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Circles",
+    "difficulty": "medium",
+    "question": "The angle subtended by a diameter at any point on the circle is:",
+    "options": {
+      "A": "45°",
+      "B": "60°",
+      "C": "90°",
+      "D": "180°"
+    },
+    "correct": "C",
+    "explanation": "Thales' theorem: angle in a semicircle = 90°."
+  },
+  {
+    "id": "icse_g10_math_005",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Arithmetic Progression",
+    "difficulty": "easy",
+    "question": "Common difference of AP: 7, 11, 15, 19 … is:",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "7"
+    },
+    "correct": "C",
+    "explanation": "d = 11-7 = 15-11 = 4."
+  },
+  {
+    "id": "icse_g10_sci_002",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Chemical Reactions",
+    "difficulty": "easy",
+    "question": "Rusting of iron is an example of:",
+    "options": {
+      "A": "Reduction",
+      "B": "Oxidation",
+      "C": "Neutralization",
+      "D": "Precipitation"
+    },
+    "correct": "B",
+    "explanation": "Iron gains oxygen: 4Fe+3O₂+6H₂O→4Fe(OH)₃. This is oxidation."
+  },
+  {
+    "id": "icse_g10_sci_003",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Electricity",
+    "difficulty": "medium",
+    "question": "R₁=6Ω and R₂=3Ω in parallel. Total resistance =",
+    "options": {
+      "A": "9Ω",
+      "B": "2Ω",
+      "C": "3Ω",
+      "D": "18Ω"
+    },
+    "correct": "B",
+    "explanation": "1/R=1/6+1/3=3/6=1/2, R=2Ω."
+  },
+  {
+    "id": "icse_g10_sci_004",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Life Processes",
+    "difficulty": "easy",
+    "question": "Site of photosynthesis in plant cells:",
+    "options": {
+      "A": "Mitochondria",
+      "B": "Nucleus",
+      "C": "Chloroplast",
+      "D": "Vacuole"
+    },
+    "correct": "C",
+    "explanation": "Chloroplasts contain chlorophyll for absorbing light energy."
+  },
+  {
+    "id": "icse_g10_sci_005",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Heredity",
+    "difficulty": "medium",
+    "question": "Both parents Aa × Aa. Probability child has disease (aa) =",
+    "options": {
+      "A": "0%",
+      "B": "25%",
+      "C": "50%",
+      "D": "75%"
+    },
+    "correct": "B",
+    "explanation": "Aa×Aa gives AA:Aa:aa = 1:2:1. So aa = 25%."
+  },
+  {
+    "id": "icse_g10_eng_001",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question": "Reported speech of: He said, 'I am going to the market.'",
+    "options": {
+      "A": "He said that he is going to the market.",
+      "B": "He said that he was going to the market.",
+      "C": "He said that he has gone to the market.",
+      "D": "He said that he went to the market."
+    },
+    "correct": "B",
+    "explanation": "Present continuous shifts to past continuous in reported speech."
+  },
+  {
+    "id": "icse_g10_eng_002",
+    "board": "ICSE",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Literature",
+    "difficulty": "medium",
+    "question": "An allegory is:",
+    "options": {
+      "A": "A comparison using 'like' or 'as'",
+      "B": "An exaggeration for emphasis",
+      "C": "A story where characters represent abstract ideas",
+      "D": "Repetition of consonant sounds"
+    },
+    "correct": "C",
+    "explanation": "Allegory: narrative where characters/events symbolize abstract ideas (e.g., Animal Farm)."
+  },
+  {
+    "id": "ib_g6_math_001",
+    "board": "IB",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Number Systems",
+    "difficulty": "easy",
+    "question": "2³ × 2² = ?",
+    "options": {
+      "A": "2^5 = 32",
+      "B": "2^6 = 64",
+      "C": "4^6",
+      "D": "2^1 = 2"
+    },
+    "correct": "A",
+    "explanation": "Same base: add exponents. 2³×2² = 2^(3+2) = 2^5 = 32."
+  },
+  {
+    "id": "ib_g6_math_002",
+    "board": "IB",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Number Systems",
+    "difficulty": "medium",
+    "question": "0.000045 in scientific notation is:",
+    "options": {
+      "A": "4.5 × 10⁻⁵",
+      "B": "45 × 10⁻⁶",
+      "C": "4.5 × 10⁵",
+      "D": "0.45 × 10⁻⁴"
+    },
+    "correct": "A",
+    "explanation": "Move decimal 5 places right: 4.5 × 10⁻⁵."
+  },
+  {
+    "id": "ib_g6_math_003",
+    "board": "IB",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "easy",
+    "question": "2/3 + 3/4 = ?",
+    "options": {
+      "A": "5/7",
+      "B": "17/12",
+      "C": "5/12",
+      "D": "1/2"
+    },
+    "correct": "B",
+    "explanation": "LCD=12. 8/12+9/12 = 17/12."
+  },
+  {
+    "id": "ib_g6_sci_001",
+    "board": "IB",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Cells",
+    "difficulty": "easy",
+    "question": "Which organelle controls the activities of the cell?",
+    "options": {
+      "A": "Mitochondria",
+      "B": "Nucleus",
+      "C": "Cell membrane",
+      "D": "Ribosome"
+    },
+    "correct": "B",
+    "explanation": "The nucleus contains DNA and controls cell activities."
+  },
+  {
+    "id": "ib_g6_sci_002",
+    "board": "IB",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Forces",
+    "difficulty": "medium",
+    "question": "Force 20 N on mass 4 kg. Acceleration = ?",
+    "options": {
+      "A": "80 m/s²",
+      "B": "5 m/s²",
+      "C": "0.2 m/s²",
+      "D": "24 m/s²"
+    },
+    "correct": "B",
+    "explanation": "F=ma → a=F/m=20/4=5 m/s²."
+  },
+  {
+    "id": "ib_g6_sci_003",
+    "board": "IB",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "States of Matter",
+    "difficulty": "easy",
+    "question": "Sublimation is the change from:",
+    "options": {
+      "A": "Liquid to gas",
+      "B": "Solid to liquid",
+      "C": "Solid directly to gas",
+      "D": "Gas to liquid"
+    },
+    "correct": "C",
+    "explanation": "Sublimation: solid → gas without passing through liquid (e.g., dry ice)."
+  },
+  {
+    "id": "ib_g6_eng_001",
+    "board": "IB",
+    "grade": 6,
+    "subject": "English",
+    "topic": "Text Types",
+    "difficulty": "easy",
+    "question": "A persuasive text aims to:",
+    "options": {
+      "A": "Entertain",
+      "B": "Inform about facts",
+      "C": "Convince the reader of a viewpoint",
+      "D": "Describe a place"
+    },
+    "correct": "C",
+    "explanation": "Persuasive texts use arguments and evidence to change the reader's mind."
+  },
+  {
+    "id": "ib_g6_eng_002",
+    "board": "IB",
+    "grade": 6,
+    "subject": "English",
+    "topic": "Literary Devices",
+    "difficulty": "medium",
+    "question": "'The wind whispered through the trees' — which device is used?",
+    "options": {
+      "A": "Simile",
+      "B": "Metaphor",
+      "C": "Personification",
+      "D": "Alliteration"
+    },
+    "correct": "C",
+    "explanation": "Personification: giving human qualities (whispering) to a non-human thing (wind)."
+  },
+  {
+    "id": "ib_g7_math_001",
+    "board": "IB",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "difficulty": "medium",
+    "question": "Expand and simplify: (x + 3)(x − 2)",
+    "options": {
+      "A": "x² + x − 6",
+      "B": "x² − x − 6",
+      "C": "x² + 5x − 6",
+      "D": "x² + x + 6"
+    },
+    "correct": "A",
+    "explanation": "FOIL: x²-2x+3x-6 = x²+x-6."
+  },
+  {
+    "id": "ib_g7_math_002",
+    "board": "IB",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Ratios",
+    "difficulty": "easy",
+    "question": "Ratio of boys:girls = 3:5. There are 24 boys. How many girls?",
+    "options": {
+      "A": "32",
+      "B": "40",
+      "C": "24",
+      "D": "15"
+    },
+    "correct": "B",
+    "explanation": "1 part = 8. Girls = 5×8 = 40."
+  },
+  {
+    "id": "ib_g7_math_003",
+    "board": "IB",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "difficulty": "medium",
+    "question": "Area of triangle: base 10 cm, height 6 cm =",
+    "options": {
+      "A": "60 cm²",
+      "B": "30 cm²",
+      "C": "16 cm²",
+      "D": "32 cm²"
+    },
+    "correct": "B",
+    "explanation": "Area = ½×b×h = ½×10×6 = 30 cm²."
+  },
+  {
+    "id": "ib_g7_sci_001",
+    "board": "IB",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Photosynthesis",
+    "difficulty": "easy",
+    "question": "Main product of photosynthesis:",
+    "options": {
+      "A": "CO₂ and water",
+      "B": "Glucose and oxygen",
+      "C": "ATP and NADPH",
+      "D": "Starch and nitrogen"
+    },
+    "correct": "B",
+    "explanation": "Photosynthesis: CO₂+H₂O+light → glucose+O₂."
+  },
+  {
+    "id": "ib_g7_sci_002",
+    "board": "IB",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Periodic Table",
+    "difficulty": "medium",
+    "question": "Elements in the same group have:",
+    "options": {
+      "A": "Same neutrons",
+      "B": "Same atomic mass",
+      "C": "Same number of outer electrons",
+      "D": "Same physical state"
+    },
+    "correct": "C",
+    "explanation": "Same group = same outer electron configuration → similar chemical properties."
+  },
+  {
+    "id": "ib_g7_sci_003",
+    "board": "IB",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Energy",
+    "difficulty": "easy",
+    "question": "A moving car has:",
+    "options": {
+      "A": "Potential energy",
+      "B": "Chemical energy",
+      "C": "Kinetic energy",
+      "D": "Nuclear energy"
+    },
+    "correct": "C",
+    "explanation": "Kinetic energy = energy of motion. KE = ½mv²."
+  },
+  {
+    "id": "ib_g7_eng_001",
+    "board": "IB",
+    "grade": 7,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question": "Correct subjunctive: 'If I ___ you, I would study harder.'",
+    "options": {
+      "A": "was",
+      "B": "were",
+      "C": "am",
+      "D": "had been"
+    },
+    "correct": "B",
+    "explanation": "Subjunctive uses 'were' for hypothetical/contrary-to-fact conditions."
+  },
+  {
+    "id": "ib_g7_eng_002",
+    "board": "IB",
+    "grade": 7,
+    "subject": "English",
+    "topic": "Text Analysis",
+    "difficulty": "medium",
+    "question": "'Tone' in writing refers to:",
+    "options": {
+      "A": "The subject matter",
+      "B": "The writer's attitude toward the subject",
+      "C": "The pace of narrative",
+      "D": "The vocabulary level"
+    },
+    "correct": "B",
+    "explanation": "Tone = writer's attitude or feeling — ironic, serious, humorous, etc."
+  },
+  {
+    "id": "ib_g8_math_002",
+    "board": "IB",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "difficulty": "medium",
+    "question": "Median of {3, 7, 8, 12, 15} is:",
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "7.5",
+      "D": "11"
+    },
+    "correct": "A",
+    "explanation": "5 values: middle (3rd) = 8."
+  },
+  {
+    "id": "ib_g8_math_003",
+    "board": "IB",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "question": "Bag: 3 red, 4 blue, 5 green. P(blue) =",
+    "options": {
+      "A": "1/3",
+      "B": "1/4",
+      "C": "5/12",
+      "D": "1/6"
+    },
+    "correct": "A",
+    "explanation": "P(blue)=4/12=1/3."
+  },
+  {
+    "id": "ib_g8_sci_001",
+    "board": "IB",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Chemical Bonds",
+    "difficulty": "medium",
+    "question": "Ionic bonds form between:",
+    "options": {
+      "A": "Two non-metals",
+      "B": "A metal and a non-metal",
+      "C": "Two metals",
+      "D": "Same-element atoms"
+    },
+    "correct": "B",
+    "explanation": "Metal transfers electrons to non-metal → ions attract each other."
+  },
+  {
+    "id": "ib_g8_sci_002",
+    "board": "IB",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Waves",
+    "difficulty": "medium",
+    "question": "Number of complete waves passing a point per second =",
+    "options": {
+      "A": "Wavelength",
+      "B": "Amplitude",
+      "C": "Frequency",
+      "D": "Period"
+    },
+    "correct": "C",
+    "explanation": "Frequency (Hz) = number of complete wave cycles per second."
+  },
+  {
+    "id": "ib_g8_sci_003",
+    "board": "IB",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Genetics",
+    "difficulty": "medium",
+    "question": "Double helix structure of DNA was discovered by:",
+    "options": {
+      "A": "Gregor Mendel",
+      "B": "Watson and Crick",
+      "C": "Louis Pasteur",
+      "D": "Charles Darwin"
+    },
+    "correct": "B",
+    "explanation": "Watson and Crick (with Rosalind Franklin's data) discovered DNA's double helix in 1953."
+  },
+  {
+    "id": "ib_g8_eng_001",
+    "board": "IB",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Text Types",
+    "difficulty": "medium",
+    "question": "Main purpose of a formal report:",
+    "options": {
+      "A": "To entertain",
+      "B": "To present findings and recommendations objectively",
+      "C": "To express personal feelings",
+      "D": "To persuade"
+    },
+    "correct": "B",
+    "explanation": "Formal reports present information objectively with findings and recommendations."
+  },
+  {
+    "id": "ib_g8_eng_002",
+    "board": "IB",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Literary Devices",
+    "difficulty": "hard",
+    "question": "Difference between metaphor and simile:",
+    "options": {
+      "A": "Metaphors use 'like'/'as'; similes do not",
+      "B": "Similes use 'like'/'as'; metaphors make direct comparisons",
+      "C": "They are identical",
+      "D": "Metaphors are only in poetry"
+    },
+    "correct": "B",
+    "explanation": "Simile: 'brave as a lion'. Metaphor: 'He is a lion' (direct comparison)."
+  },
+  {
+    "id": "ib_g9_math_001",
+    "board": "IB",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Linear Functions",
+    "difficulty": "medium",
+    "question": "Slope of line through (1,3) and (4,9) =",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "1/2",
+      "D": "4"
+    },
+    "correct": "A",
+    "explanation": "m = (9-3)/(4-1) = 6/3 = 2."
+  },
+  {
+    "id": "ib_g9_math_002",
+    "board": "IB",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "difficulty": "medium",
+    "question": "Circumference of circle radius 7 cm (π=22/7) =",
+    "options": {
+      "A": "44 cm",
+      "B": "22 cm",
+      "C": "154 cm",
+      "D": "49 cm"
+    },
+    "correct": "A",
+    "explanation": "C = 2πr = 2×(22/7)×7 = 44 cm."
+  },
+  {
+    "id": "ib_g9_math_003",
+    "board": "IB",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "difficulty": "hard",
+    "question": "System: x+y=10, x−y=4. Find x.",
+    "options": {
+      "A": "3",
+      "B": "7",
+      "C": "5",
+      "D": "6"
+    },
+    "correct": "B",
+    "explanation": "Adding: 2x=14, x=7."
+  },
+  {
+    "id": "ib_g9_sci_002",
+    "board": "IB",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Electricity",
+    "difficulty": "medium",
+    "question": "Ohm's Law: V=12V, R=4Ω. Current I =",
+    "options": {
+      "A": "48 A",
+      "B": "3 A",
+      "C": "8 A",
+      "D": "0.33 A"
+    },
+    "correct": "B",
+    "explanation": "I = V/R = 12/4 = 3 A."
+  },
+  {
+    "id": "ib_g9_sci_003",
+    "board": "IB",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Acids and Bases",
+    "difficulty": "easy",
+    "question": "A solution with pH = 7 is:",
+    "options": {
+      "A": "Acidic",
+      "B": "Neutral",
+      "C": "Alkaline",
+      "D": "Strongly acidic"
+    },
+    "correct": "B",
+    "explanation": "pH 7 = neutral. Below 7 = acidic. Above 7 = alkaline."
+  },
+  {
+    "id": "ib_g9_sci_004",
+    "board": "IB",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Ecology",
+    "difficulty": "medium",
+    "question": "Feeding relationships among all organisms in an ecosystem =",
+    "options": {
+      "A": "Food chain",
+      "B": "Food web",
+      "C": "Nutrient cycle",
+      "D": "Ecological pyramid"
+    },
+    "correct": "B",
+    "explanation": "Food web = multiple interconnected food chains."
+  },
+  {
+    "id": "ib_g9_eng_001",
+    "board": "IB",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question": "Correct punctuation: 'It___ raining; let___ go inside.'",
+    "options": {
+      "A": "Its; lets",
+      "B": "It's; let's",
+      "C": "Its; let's",
+      "D": "It's; lets"
+    },
+    "correct": "B",
+    "explanation": "It's = it is; let's = let us. Both are contractions."
+  },
+  {
+    "id": "ib_g9_eng_002",
+    "board": "IB",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Writing",
+    "difficulty": "medium",
+    "question": "A 'hook' at the start of an essay is used to:",
+    "options": {
+      "A": "State the thesis",
+      "B": "Summarize main points",
+      "C": "Grab the reader's attention",
+      "D": "Provide background"
+    },
+    "correct": "C",
+    "explanation": "A hook engages readers immediately — could be a question, quote, or statistic."
+  },
+  {
+    "id": "ib_g10_math_002",
+    "board": "IB",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Trigonometry",
+    "difficulty": "medium",
+    "question": "In a right triangle, sin 30° = opposite/hypotenuse =",
+    "options": {
+      "A": "1/2",
+      "B": "√3/2",
+      "C": "1/√3",
+      "D": "√3"
+    },
+    "correct": "A",
+    "explanation": "sin 30° = 1/2 is a standard trigonometric value."
+  },
+  {
+    "id": "ib_g10_math_003",
+    "board": "IB",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "difficulty": "medium",
+    "question": "Interquartile range (IQR) =",
+    "options": {
+      "A": "Highest − Lowest",
+      "B": "Q3 − Q1",
+      "C": "Mean − Median",
+      "D": "Q2 − Q1"
+    },
+    "correct": "B",
+    "explanation": "IQR = Q3 - Q1; measures spread of middle 50% of data."
+  },
+  {
+    "id": "ib_g10_math_004",
+    "board": "IB",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Functions",
+    "difficulty": "hard",
+    "question": "Inverse of f(x) = 3x + 6 is:",
+    "options": {
+      "A": "f⁻¹(x) = x/3 − 2",
+      "B": "f⁻¹(x) = 3x − 6",
+      "C": "f⁻¹(x) = x/3 + 2",
+      "D": "f⁻¹(x) = −3x − 6"
+    },
+    "correct": "A",
+    "explanation": "Swap x,y: x=3y+6 → y=(x-6)/3 = x/3-2."
+  },
+  {
+    "id": "ib_g10_sci_001",
+    "board": "IB",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Nuclear Physics",
+    "difficulty": "hard",
+    "question": "Alpha particles consist of:",
+    "options": {
+      "A": "2 protons and 2 neutrons (helium nucleus)",
+      "B": "High-energy photons",
+      "C": "High-speed electrons",
+      "D": "Single protons"
+    },
+    "correct": "A",
+    "explanation": "Alpha = helium-4 nucleus: 2p + 2n, charge +2, mass 4."
+  },
+  {
+    "id": "ib_g10_sci_002",
+    "board": "IB",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Evolution",
+    "difficulty": "medium",
+    "question": "Darwin's natural selection states that:",
+    "options": {
+      "A": "Acquired characteristics are inherited",
+      "B": "Organisms with favourable traits survive and reproduce more",
+      "C": "Evolution occurs in fixed steps",
+      "D": "All species are equally adapted"
+    },
+    "correct": "B",
+    "explanation": "Survival of the fittest: better-adapted organisms reproduce more, passing on traits."
+  },
+  {
+    "id": "ib_g10_sci_003",
+    "board": "IB",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Organic Chemistry",
+    "difficulty": "medium",
+    "question": "General formula for alkanes is:",
+    "options": {
+      "A": "CₙH₂ₙ",
+      "B": "CₙH₂ₙ₊₂",
+      "C": "CₙH₂ₙ₋₂",
+      "D": "CₙHₙ"
+    },
+    "correct": "B",
+    "explanation": "Alkanes are saturated: CₙH₂ₙ₊₂. CH₄ (n=1), C₂H₆ (n=2)."
+  },
+  {
+    "id": "ib_g10_eng_001",
+    "board": "IB",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Critical Analysis",
+    "difficulty": "hard",
+    "question": "Difference between 'theme' and 'subject' in literature:",
+    "options": {
+      "A": "They are synonyms",
+      "B": "Subject = what a text is about; theme = the message it conveys",
+      "C": "Theme is the plot; subject is the setting",
+      "D": "Subject is deeper than theme"
+    },
+    "correct": "B",
+    "explanation": "Subject: what the story is about (war). Theme: deeper message (war destroys innocence)."
+  },
+  {
+    "id": "ib_g10_eng_002",
+    "board": "IB",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "'Ethos' in rhetorical writing is:",
+    "options": {
+      "A": "Appeal to emotion",
+      "B": "Appeal to logic",
+      "C": "Appeal to credibility/authority",
+      "D": "Appeal to self-interest"
+    },
+    "correct": "C",
+    "explanation": "Ethos = credibility. Pathos = emotion. Logos = logic."
+  },
+  {
+    "id": "moe_g6_math_001",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "easy",
+    "question": "What is 3/4 of 48?",
+    "options": {
+      "A": "32",
+      "B": "36",
+      "C": "24",
+      "D": "12"
+    },
+    "correct": "B",
+    "explanation": "3/4 × 48 = 3 × 12 = 36."
+  },
+  {
+    "id": "moe_g6_math_002",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Decimals",
+    "difficulty": "easy",
+    "question": "Round 3.4567 to 2 decimal places:",
+    "options": {
+      "A": "3.45",
+      "B": "3.46",
+      "C": "3.5",
+      "D": "3.4"
+    },
+    "correct": "B",
+    "explanation": "Third decimal is 6 (≥5), so round up: 3.46."
+  },
+  {
+    "id": "moe_g6_math_003",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Shapes",
+    "difficulty": "medium",
+    "question": "How many faces does a cube have?",
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "12"
+    },
+    "correct": "B",
+    "explanation": "Cube has 6 faces, 12 edges, 8 vertices."
+  },
+  {
+    "id": "moe_g6_math_004",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Data",
+    "difficulty": "easy",
+    "question": "In a bar chart, heights of bars represent:",
+    "options": {
+      "A": "Categories",
+      "B": "Frequencies or values",
+      "C": "Time periods",
+      "D": "Relationships"
+    },
+    "correct": "B",
+    "explanation": "Bar height = frequency or value for that category."
+  },
+  {
+    "id": "moe_g6_sci_001",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "easy",
+    "question": "Which characteristic is shared by ALL living organisms?",
+    "options": {
+      "A": "They can fly",
+      "B": "They reproduce",
+      "C": "They are green",
+      "D": "They live in water"
+    },
+    "correct": "B",
+    "explanation": "All living things reproduce. Other characteristics: growth, respiration, nutrition."
+  },
+  {
+    "id": "moe_g6_sci_002",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Earth and Space",
+    "difficulty": "easy",
+    "question": "What causes day and night on Earth?",
+    "options": {
+      "A": "Earth's revolution around the Sun",
+      "B": "Earth's rotation on its axis",
+      "C": "Moon's orbit around Earth",
+      "D": "Sun's movement"
+    },
+    "correct": "B",
+    "explanation": "Earth rotates on its axis every 24 hours; the facing side has day."
+  },
+  {
+    "id": "moe_g6_sci_003",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "easy",
+    "question": "Property describing how well a material conducts heat:",
+    "options": {
+      "A": "Hardness",
+      "B": "Electrical conductivity",
+      "C": "Thermal conductivity",
+      "D": "Elasticity"
+    },
+    "correct": "C",
+    "explanation": "Thermal conductivity measures how easily heat flows through a material."
+  },
+  {
+    "id": "moe_g6_sci_004",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Forces",
+    "difficulty": "medium",
+    "question": "SI unit of force is:",
+    "options": {
+      "A": "Joule",
+      "B": "Newton",
+      "C": "Watt",
+      "D": "Pascal"
+    },
+    "correct": "B",
+    "explanation": "Force is measured in Newtons (N). 1 N = 1 kg⋅m/s²."
+  },
+  {
+    "id": "moe_g6_eng_001",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "difficulty": "easy",
+    "question": "Word that means 'to make larger':",
+    "options": {
+      "A": "diminish",
+      "B": "expand",
+      "C": "contract",
+      "D": "reduce"
+    },
+    "correct": "B",
+    "explanation": "'Expand' = to increase in size or scope. Antonym: contract/shrink."
+  },
+  {
+    "id": "moe_g6_eng_002",
+    "board": "MOE UAE",
+    "grade": 6,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question": "Which sentence uses an adjective correctly?",
+    "options": {
+      "A": "She runs quick.",
+      "B": "The quick fox jumped.",
+      "C": "He speaks loud.",
+      "D": "They worked hardly."
+    },
+    "correct": "B",
+    "explanation": "'Quick' modifies the noun 'fox'. Other options need adverbs (quickly, loudly, hard)."
+  },
+  {
+    "id": "moe_g7_math_001",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "difficulty": "easy",
+    "question": "If 4x = 28, then x =",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "6",
+      "D": "32"
+    },
+    "correct": "B",
+    "explanation": "x = 28/4 = 7."
+  },
+  {
+    "id": "moe_g7_math_002",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Percentages",
+    "difficulty": "medium",
+    "question": "Price dropped from $80 to $60. Percentage decrease =",
+    "options": {
+      "A": "20%",
+      "B": "25%",
+      "C": "33.3%",
+      "D": "15%"
+    },
+    "correct": "B",
+    "explanation": "Decrease=20. %=(20/80)×100=25%."
+  },
+  {
+    "id": "moe_g7_math_003",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "difficulty": "medium",
+    "question": "Sum of interior angles of a quadrilateral =",
+    "options": {
+      "A": "180°",
+      "B": "270°",
+      "C": "360°",
+      "D": "540°"
+    },
+    "correct": "C",
+    "explanation": "(n-2)×180° = (4-2)×180 = 360°."
+  },
+  {
+    "id": "moe_g7_math_004",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "difficulty": "easy",
+    "question": "Mode of: 3, 5, 5, 7, 8, 8, 8, 10 is:",
+    "options": {
+      "A": "7",
+      "B": "8",
+      "C": "5",
+      "D": "6.5"
+    },
+    "correct": "B",
+    "explanation": "Mode = most frequent value. 8 appears 3 times."
+  },
+  {
+    "id": "moe_g7_sci_001",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Nutrition",
+    "difficulty": "easy",
+    "question": "Which nutrient provides the most energy per gram?",
+    "options": {
+      "A": "Carbohydrates",
+      "B": "Proteins",
+      "C": "Fats",
+      "D": "Vitamins"
+    },
+    "correct": "C",
+    "explanation": "Fats: 9 cal/g. Carbohydrates & proteins: 4 cal/g each. Vitamins: none."
+  },
+  {
+    "id": "moe_g7_sci_002",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Electricity",
+    "difficulty": "medium",
+    "question": "Adding bulbs in series causes them to:",
+    "options": {
+      "A": "Get brighter",
+      "B": "Get dimmer",
+      "C": "Stay the same",
+      "D": "Go off completely"
+    },
+    "correct": "B",
+    "explanation": "More resistance → less current → less energy per bulb → dimmer."
+  },
+  {
+    "id": "moe_g7_sci_003",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Mixtures",
+    "difficulty": "easy",
+    "question": "Sand and iron filings can be separated using:",
+    "options": {
+      "A": "Filtration",
+      "B": "Evaporation",
+      "C": "A magnet",
+      "D": "Distillation"
+    },
+    "correct": "C",
+    "explanation": "Iron filings are magnetic and attracted to a magnet; sand is not."
+  },
+  {
+    "id": "moe_g7_sci_004",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Light",
+    "difficulty": "medium",
+    "question": "When light passes from air into glass it:",
+    "options": {
+      "A": "Speeds up and bends away from normal",
+      "B": "Slows down and bends toward normal",
+      "C": "Stays at same speed",
+      "D": "Reflects completely"
+    },
+    "correct": "B",
+    "explanation": "Denser medium → slower speed → bends toward normal (Snell's law)."
+  },
+  {
+    "id": "moe_g7_eng_001",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "English",
+    "topic": "Reading Comprehension",
+    "difficulty": "medium",
+    "question": "To 'infer' in reading means:",
+    "options": {
+      "A": "Copy directly from the text",
+      "B": "Draw a conclusion based on evidence and reasoning",
+      "C": "Identify the main character",
+      "D": "List all events in order"
+    },
+    "correct": "B",
+    "explanation": "Inference = reading between the lines using text clues + background knowledge."
+  },
+  {
+    "id": "moe_g7_eng_002",
+    "board": "MOE UAE",
+    "grade": 7,
+    "subject": "English",
+    "topic": "Writing",
+    "difficulty": "medium",
+    "question": "If a formal letter starts 'Dear Mr. Ahmed', it should end with:",
+    "options": {
+      "A": "Yours faithfully",
+      "B": "Yours sincerely",
+      "C": "Best wishes",
+      "D": "Take care"
+    },
+    "correct": "B",
+    "explanation": "Known name → 'Yours sincerely'. Unknown name (Dear Sir) → 'Yours faithfully'."
+  },
+  {
+    "id": "moe_g8_math_001",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "difficulty": "medium",
+    "question": "Factorize: x² − 9",
+    "options": {
+      "A": "(x+3)(x+3)",
+      "B": "(x-3)(x-3)",
+      "C": "(x+3)(x-3)",
+      "D": "(x-9)(x+1)"
+    },
+    "correct": "C",
+    "explanation": "Difference of squares: a²-b² = (a+b)(a-b). x²-9 = (x+3)(x-3)."
+  },
+  {
+    "id": "moe_g8_math_002",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Pythagoras",
+    "difficulty": "easy",
+    "question": "Right triangle with legs 6 cm and 8 cm. Hypotenuse =",
+    "options": {
+      "A": "14 cm",
+      "B": "10 cm",
+      "C": "2 cm",
+      "D": "100 cm"
+    },
+    "correct": "B",
+    "explanation": "c² = 6²+8² = 36+64 = 100. c = 10 cm."
+  },
+  {
+    "id": "moe_g8_math_003",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Volume",
+    "difficulty": "medium",
+    "question": "Volume of cylinder: radius 5 cm, height 10 cm (π=3.14) =",
+    "options": {
+      "A": "785 cm³",
+      "B": "157 cm³",
+      "C": "314 cm³",
+      "D": "50 cm³"
+    },
+    "correct": "A",
+    "explanation": "V = πr²h = 3.14×25×10 = 785 cm³."
+  },
+  {
+    "id": "moe_g8_math_004",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Inequalities",
+    "difficulty": "medium",
+    "question": "Solve: 2x + 5 > 13",
+    "options": {
+      "A": "x > 4",
+      "B": "x < 4",
+      "C": "x > 9",
+      "D": "x < 9"
+    },
+    "correct": "A",
+    "explanation": "2x > 8, x > 4."
+  },
+  {
+    "id": "moe_g8_sci_001",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Chemical Reactions",
+    "difficulty": "medium",
+    "question": "Acid + Base → ?",
+    "options": {
+      "A": "Only salt",
+      "B": "Salt + Water (neutralization)",
+      "C": "Only water",
+      "D": "Acid remains"
+    },
+    "correct": "B",
+    "explanation": "Neutralization: Acid + Base → Salt + Water."
+  },
+  {
+    "id": "moe_g8_sci_002",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Motion",
+    "difficulty": "medium",
+    "question": "Speed = ?",
+    "options": {
+      "A": "Distance × Time",
+      "B": "Mass × Acceleration",
+      "C": "Distance ÷ Time",
+      "D": "Velocity × Mass"
+    },
+    "correct": "C",
+    "explanation": "Speed = Distance/Time, measured in m/s or km/h."
+  },
+  {
+    "id": "moe_g8_sci_003",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Human Body",
+    "difficulty": "easy",
+    "question": "Which system releases adrenaline in response to danger?",
+    "options": {
+      "A": "Digestive system",
+      "B": "Endocrine system",
+      "C": "Skeletal system",
+      "D": "Reproductive system"
+    },
+    "correct": "B",
+    "explanation": "Adrenal glands (part of endocrine system) release adrenaline for 'fight or flight'."
+  },
+  {
+    "id": "moe_g8_sci_004",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Ecosystems",
+    "difficulty": "medium",
+    "question": "A producer in an ecosystem is:",
+    "options": {
+      "A": "An animal that eats plants",
+      "B": "An organism that makes its own food through photosynthesis",
+      "C": "An apex predator",
+      "D": "A decomposer"
+    },
+    "correct": "B",
+    "explanation": "Producers (plants) make food using sunlight and form the base of food chains."
+  },
+  {
+    "id": "moe_g8_eng_001",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "medium",
+    "question": "Correct use of there/their/they're: '___ planning a trip.'",
+    "options": {
+      "A": "Their",
+      "B": "There",
+      "C": "They're",
+      "D": "Thier"
+    },
+    "correct": "C",
+    "explanation": "They're = they are. Their = belonging to them. There = a place."
+  },
+  {
+    "id": "moe_g8_eng_002",
+    "board": "MOE UAE",
+    "grade": 8,
+    "subject": "English",
+    "topic": "Literary Analysis",
+    "difficulty": "medium",
+    "question": "Protagonist vs antagonist:",
+    "options": {
+      "A": "Protagonist is male; antagonist female",
+      "B": "Protagonist = main character; antagonist opposes them",
+      "C": "They are the same",
+      "D": "Protagonist is always good; antagonist always evil"
+    },
+    "correct": "B",
+    "explanation": "Protagonist = central character. Antagonist = character working against them."
+  },
+  {
+    "id": "moe_g9_math_001",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Quadratic Equations",
+    "difficulty": "medium",
+    "question": "Solve x² + 2x − 8 = 0:",
+    "options": {
+      "A": "x=2 or x=−4",
+      "B": "x=−2 or x=4",
+      "C": "x=2 or x=4",
+      "D": "x=1 or x=−8"
+    },
+    "correct": "A",
+    "explanation": "(x+4)(x-2)=0 → x=2 or x=-4."
+  },
+  {
+    "id": "moe_g9_math_002",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Trigonometry",
+    "difficulty": "medium",
+    "question": "Right triangle: hypotenuse 10, adjacent 8. cos θ =",
+    "options": {
+      "A": "8/10 = 0.8",
+      "B": "6/10 = 0.6",
+      "C": "6/8 = 0.75",
+      "D": "10/8 = 1.25"
+    },
+    "correct": "A",
+    "explanation": "cos θ = adjacent/hypotenuse = 8/10 = 0.8."
+  },
+  {
+    "id": "moe_g9_math_003",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Graphs",
+    "difficulty": "medium",
+    "question": "y-intercept of y = 3x − 7 is:",
+    "options": {
+      "A": "3",
+      "B": "−7",
+      "C": "7",
+      "D": "−3"
+    },
+    "correct": "B",
+    "explanation": "In y=mx+c, c is the y-intercept = −7."
+  },
+  {
+    "id": "moe_g9_math_004",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Sequences",
+    "difficulty": "medium",
+    "question": "nth term of 5, 8, 11, 14 ... is:",
+    "options": {
+      "A": "2n + 3",
+      "B": "3n + 2",
+      "C": "5n",
+      "D": "3n − 1"
+    },
+    "correct": "B",
+    "explanation": "d=3, a=5. aₙ=5+(n-1)×3=3n+2."
+  },
+  {
+    "id": "moe_g9_sci_001",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Chemical Bonding",
+    "difficulty": "medium",
+    "question": "Electrons are SHARED in:",
+    "options": {
+      "A": "Ionic bond",
+      "B": "Covalent bond",
+      "C": "Metallic bond",
+      "D": "Hydrogen bond"
+    },
+    "correct": "B",
+    "explanation": "Covalent bonds form when atoms share electrons."
+  },
+  {
+    "id": "moe_g9_sci_002",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Forces and Motion",
+    "difficulty": "medium",
+    "question": "Newton's Third Law states:",
+    "options": {
+      "A": "F = ma",
+      "B": "Objects at rest stay at rest",
+      "C": "Every action has an equal and opposite reaction",
+      "D": "Force ∝ mass"
+    },
+    "correct": "C",
+    "explanation": "For every action force there is an equal, opposite reaction force."
+  },
+  {
+    "id": "moe_g9_sci_003",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Genetics",
+    "difficulty": "medium",
+    "question": "Alleles are:",
+    "options": {
+      "A": "Different chromosomes",
+      "B": "Alternative forms of a gene",
+      "C": "Proteins produced by genes",
+      "D": "Segments of RNA"
+    },
+    "correct": "B",
+    "explanation": "Alleles are alternative forms of a gene at the same locus."
+  },
+  {
+    "id": "moe_g9_sci_004",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Earth Science",
+    "difficulty": "easy",
+    "question": "Rock formed from cooled magma is:",
+    "options": {
+      "A": "Sedimentary",
+      "B": "Metamorphic",
+      "C": "Igneous",
+      "D": "Composite"
+    },
+    "correct": "C",
+    "explanation": "Igneous rocks form when magma/lava cools. Examples: granite, basalt."
+  },
+  {
+    "id": "moe_g9_eng_001",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "hard",
+    "question": "Which is a dangling modifier?",
+    "options": {
+      "A": "Running quickly, she caught the bus.",
+      "B": "Having finished the exam, the room was left by students.",
+      "C": "After the rain stopped, we went outside.",
+      "D": "The dog, wagging its tail, greeted us."
+    },
+    "correct": "B",
+    "explanation": "'Having finished the exam' should modify students, not the room."
+  },
+  {
+    "id": "moe_g9_eng_002",
+    "board": "MOE UAE",
+    "grade": 9,
+    "subject": "English",
+    "topic": "Essay Writing",
+    "difficulty": "medium",
+    "question": "A cause-and-effect essay explains:",
+    "options": {
+      "A": "Arguments for/against a position",
+      "B": "Descriptions of a person or place",
+      "C": "Why events happen and what results from them",
+      "D": "A sequence of events"
+    },
+    "correct": "C",
+    "explanation": "Cause-and-effect: analyzes reasons (causes) and results (effects)."
+  },
+  {
+    "id": "moe_g10_math_001",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Trigonometry",
+    "difficulty": "hard",
+    "question": "sin θ = 0.6, θ acute. tan θ =",
+    "options": {
+      "A": "0.6",
+      "B": "0.8",
+      "C": "0.75",
+      "D": "1.0"
+    },
+    "correct": "C",
+    "explanation": "3-4-5 triangle: opp=3, hyp=5, adj=4. tan=3/4=0.75."
+  },
+  {
+    "id": "moe_g10_math_002",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "difficulty": "medium",
+    "question": "In a normal distribution, ~68% of data lies within:",
+    "options": {
+      "A": "±2 standard deviations",
+      "B": "±1 standard deviation",
+      "C": "±3 standard deviations",
+      "D": "the mean"
+    },
+    "correct": "B",
+    "explanation": "Empirical Rule: 68% within ±1σ, 95% within ±2σ, 99.7% within ±3σ."
+  },
+  {
+    "id": "moe_g10_math_003",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Vectors",
+    "difficulty": "medium",
+    "question": "Magnitude of vector (3, 4) =",
+    "options": {
+      "A": "7",
+      "B": "5",
+      "C": "25",
+      "D": "1"
+    },
+    "correct": "B",
+    "explanation": "√(3²+4²) = √25 = 5."
+  },
+  {
+    "id": "moe_g10_math_004",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "difficulty": "medium",
+    "question": "P(A)=0.4, P(B)=0.3, independent. P(A and B) =",
+    "options": {
+      "A": "0.7",
+      "B": "0.12",
+      "C": "0.1",
+      "D": "0.58"
+    },
+    "correct": "B",
+    "explanation": "Independent: P(A∩B) = P(A)×P(B) = 0.4×0.3 = 0.12."
+  },
+  {
+    "id": "moe_g10_sci_001",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Atomic Structure",
+    "difficulty": "medium",
+    "question": "Mass number of an atom =",
+    "options": {
+      "A": "Protons only",
+      "B": "Neutrons only",
+      "C": "Protons + neutrons",
+      "D": "Electrons + protons"
+    },
+    "correct": "C",
+    "explanation": "Mass number = protons + neutrons. Electrons have negligible mass."
+  },
+  {
+    "id": "moe_g10_sci_002",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Electricity",
+    "difficulty": "medium",
+    "question": "Electrical power P =",
+    "options": {
+      "A": "V/I",
+      "B": "VI",
+      "C": "V²/I",
+      "D": "I/V"
+    },
+    "correct": "B",
+    "explanation": "P = VI (Watts). E.g., 10V × 2A = 20W."
+  },
+  {
+    "id": "moe_g10_sci_003",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Biotechnology",
+    "difficulty": "hard",
+    "question": "Restriction enzymes in genetic engineering:",
+    "options": {
+      "A": "Join DNA fragments",
+      "B": "Cut DNA at specific sequences",
+      "C": "Make copies of DNA",
+      "D": "Translate DNA into protein"
+    },
+    "correct": "B",
+    "explanation": "Restriction endonucleases cut DNA at specific recognition sequences."
+  },
+  {
+    "id": "moe_g10_sci_004",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Climate Change",
+    "difficulty": "medium",
+    "question": "Greenhouse gases warm the planet by:",
+    "options": {
+      "A": "Reflecting sunlight back to space",
+      "B": "Absorbing and re-emitting infrared radiation",
+      "C": "Blocking UV radiation",
+      "D": "Producing oxygen"
+    },
+    "correct": "B",
+    "explanation": "CO₂, CH₄, H₂O absorb IR from Earth's surface and re-emit it back."
+  },
+  {
+    "id": "moe_g10_eng_001",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Critical Thinking",
+    "difficulty": "hard",
+    "question": "To 'evaluate' a source means:",
+    "options": {
+      "A": "Copy information from it",
+      "B": "Assess its reliability, credibility, and relevance",
+      "C": "Summarize its main points",
+      "D": "Translate it into simpler language"
+    },
+    "correct": "B",
+    "explanation": "Evaluation: credibility, reliability, relevance, currency of the source."
+  },
+  {
+    "id": "moe_g10_eng_002",
+    "board": "MOE UAE",
+    "grade": 10,
+    "subject": "English",
+    "topic": "Discourse Analysis",
+    "difficulty": "hard",
+    "question": "Function of 'however' as a discourse marker:",
+    "options": {
+      "A": "Add information",
+      "B": "Show contrast or concession",
+      "C": "Introduce an example",
+      "D": "Conclude an argument"
+    },
+    "correct": "B",
+    "explanation": "'However' signals a shift — contrasting with what was previously stated."
+  },
+  {
+    "id": "cbse_g6_ss_001",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "easy",
+    "question": "India's first Prime Minister was:",
+    "options": {
+      "A": "Mahatma Gandhi",
+      "B": "Jawaharlal Nehru",
+      "C": "Sardar Patel",
+      "D": "Subhas Chandra Bose"
+    },
+    "correct": "B",
+    "explanation": "Nehru served as PM 1947–1964."
+  },
+  {
+    "id": "cbse_g6_ss_002",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Social Science",
+    "topic": "Geography",
+    "difficulty": "easy",
+    "question": "The largest ocean in the world is:",
+    "options": {
+      "A": "Atlantic",
+      "B": "Indian",
+      "C": "Pacific",
+      "D": "Arctic"
+    },
+    "correct": "C",
+    "explanation": "Pacific Ocean covers ~165 million km²; larger than all landmasses combined."
+  },
+  {
+    "id": "cbse_g6_ss_003",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Social Science",
+    "topic": "Civics",
+    "difficulty": "easy",
+    "question": "Number of Fundamental Rights in the Indian Constitution:",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "correct": "B",
+    "explanation": "Six Fundamental Rights: Equality, Freedom, Against Exploitation, Religion, Cultural/Educational, Constitutional Remedies."
+  },
+  {
+    "id": "cbse_g6_ss_004",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "medium",
+    "question": "The ancient Indus River civilization is known as:",
+    "options": {
+      "A": "Vedic Civilization",
+      "B": "Harappan/Indus Valley Civilization",
+      "C": "Mauryan Empire",
+      "D": "Gupta Empire"
+    },
+    "correct": "B",
+    "explanation": "Harappan Civilization (3300–1300 BCE) was one of the world's earliest urban civilizations."
+  },
+  {
+    "id": "cbse_g6_ss_005",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Social Science",
+    "topic": "Geography",
+    "difficulty": "medium",
+    "question": "What imaginary line divides Earth into Northern and Southern hemispheres?",
+    "options": {
+      "A": "Prime Meridian",
+      "B": "Tropic of Cancer",
+      "C": "Equator",
+      "D": "Arctic Circle"
+    },
+    "correct": "C",
+    "explanation": "The Equator is 0° latitude and divides Earth into two hemispheres."
+  },
+  {
+    "id": "cbse_g7_ss_001",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "medium",
+    "question": "The Mughal Empire was founded by:",
+    "options": {
+      "A": "Babur",
+      "B": "Akbar",
+      "C": "Humayun",
+      "D": "Shah Jahan"
+    },
+    "correct": "A",
+    "explanation": "Babur founded the Mughal Empire after defeating Ibrahim Lodi at Panipat (1526)."
+  },
+  {
+    "id": "cbse_g7_ss_002",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Social Science",
+    "topic": "Geography",
+    "difficulty": "easy",
+    "question": "Which soil is most suitable for cotton cultivation in India?",
+    "options": {
+      "A": "Red soil",
+      "B": "Black soil (Regur)",
+      "C": "Alluvial soil",
+      "D": "Laterite soil"
+    },
+    "correct": "B",
+    "explanation": "Black soil retains moisture well and is rich in calcium carbonate — ideal for cotton."
+  },
+  {
+    "id": "cbse_g7_ss_003",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Social Science",
+    "topic": "Civics",
+    "difficulty": "medium",
+    "question": "Indian Parliament consists of:",
+    "options": {
+      "A": "Lok Sabha only",
+      "B": "Rajya Sabha only",
+      "C": "Lok Sabha and Rajya Sabha",
+      "D": "Lok Sabha, Rajya Sabha, and President"
+    },
+    "correct": "D",
+    "explanation": "Parliament = President + Lok Sabha + Rajya Sabha."
+  },
+  {
+    "id": "cbse_g7_ss_004",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Social Science",
+    "topic": "Economics",
+    "difficulty": "easy",
+    "question": "A natural resource is:",
+    "options": {
+      "A": "Something made in a factory",
+      "B": "Something found in nature that humans use",
+      "C": "Money in a bank",
+      "D": "A type of market"
+    },
+    "correct": "B",
+    "explanation": "Natural resources: water, minerals, forests, land — found in nature."
+  },
+  {
+    "id": "cbse_g7_ss_005",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Social Science",
+    "topic": "Civics",
+    "difficulty": "medium",
+    "question": "Which is NOT a characteristic of democracy?",
+    "options": {
+      "A": "Free and fair elections",
+      "B": "Protection of fundamental rights",
+      "C": "Rule by unchecked single leader",
+      "D": "Independent judiciary"
+    },
+    "correct": "C",
+    "explanation": "Single unchecked ruler = dictatorship, opposite of democracy."
+  },
+  {
+    "id": "cbse_g8_ss_001",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "medium",
+    "question": "The 1857 uprising is also called:",
+    "options": {
+      "A": "Indian National Movement",
+      "B": "Sepoy Mutiny / First War of Independence",
+      "C": "Non-Cooperation Movement",
+      "D": "Quit India Movement"
+    },
+    "correct": "B",
+    "explanation": "1857 uprising started with sepoys and spread as the first major revolt against British rule."
+  },
+  {
+    "id": "cbse_g8_ss_002",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Social Science",
+    "topic": "Geography",
+    "difficulty": "medium",
+    "question": "India's longest river is:",
+    "options": {
+      "A": "Godavari",
+      "B": "Yamuna",
+      "C": "Ganga (Ganges)",
+      "D": "Krishna"
+    },
+    "correct": "C",
+    "explanation": "Ganga (~2525 km) flows through UP, Bihar, West Bengal into Bay of Bengal."
+  },
+  {
+    "id": "cbse_g8_ss_003",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Social Science",
+    "topic": "Civics",
+    "difficulty": "medium",
+    "question": "Right to Education was added as a fundamental right in:",
+    "options": {
+      "A": "1950",
+      "B": "1976",
+      "C": "2002",
+      "D": "2009"
+    },
+    "correct": "C",
+    "explanation": "86th Amendment (2002) added Article 21A: free education for children 6–14 years."
+  },
+  {
+    "id": "cbse_g8_ss_004",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Social Science",
+    "topic": "Economics",
+    "difficulty": "medium",
+    "question": "Agriculture, fishing, and mining belong to the ___ sector:",
+    "options": {
+      "A": "Primary",
+      "B": "Secondary",
+      "C": "Tertiary",
+      "D": "Quaternary"
+    },
+    "correct": "A",
+    "explanation": "Primary sector = direct use of natural resources."
+  },
+  {
+    "id": "cbse_g8_ss_005",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "medium",
+    "question": "The Jallianwala Bagh massacre occurred in:",
+    "options": {
+      "A": "1905",
+      "B": "1915",
+      "C": "1919",
+      "D": "1930"
+    },
+    "correct": "C",
+    "explanation": "April 13, 1919: General Dyer ordered firing on peaceful gathering at Amritsar."
+  },
+  {
+    "id": "cbse_g9_ss_001",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "medium",
+    "question": "The French Revolution began in:",
+    "options": {
+      "A": "1776",
+      "B": "1789",
+      "C": "1815",
+      "D": "1848"
+    },
+    "correct": "B",
+    "explanation": "French Revolution began in 1789 with the storming of the Bastille (July 14)."
+  },
+  {
+    "id": "cbse_g9_ss_002",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Social Science",
+    "topic": "Geography",
+    "difficulty": "medium",
+    "question": "The 'Ring of Fire' refers to:",
+    "options": {
+      "A": "High rainfall areas",
+      "B": "Volcanic/earthquake activity around the Pacific",
+      "C": "Desert regions",
+      "D": "Tropical forest areas"
+    },
+    "correct": "B",
+    "explanation": "~90% of earthquakes and 75% of volcanoes occur around the Pacific Ring of Fire."
+  },
+  {
+    "id": "cbse_g9_ss_003",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Social Science",
+    "topic": "Civics",
+    "difficulty": "medium",
+    "question": "Separation of powers means:",
+    "options": {
+      "A": "Dividing the country into states",
+      "B": "Separating executive, legislative, and judicial branches",
+      "C": "Having multiple political parties",
+      "D": "Separating urban/rural administration"
+    },
+    "correct": "B",
+    "explanation": "Prevents power concentration by dividing government into three branches."
+  },
+  {
+    "id": "cbse_g9_ss_004",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Social Science",
+    "topic": "Economics",
+    "difficulty": "medium",
+    "question": "GDP (Gross Domestic Product) is:",
+    "options": {
+      "A": "Total debt of a country",
+      "B": "Total value of goods and services produced in a country per year",
+      "C": "Government's annual budget",
+      "D": "Total exports minus imports"
+    },
+    "correct": "B",
+    "explanation": "GDP measures economic output and size of an economy."
+  },
+  {
+    "id": "cbse_g9_ss_005",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "hard",
+    "question": "Gandhi withdrew the Non-Cooperation Movement (1920-22) because of:",
+    "options": {
+      "A": "British pressure",
+      "B": "Chauri Chaura violence",
+      "C": "Lack of support",
+      "D": "World War I ending"
+    },
+    "correct": "B",
+    "explanation": "February 1922: protesters at Chauri Chaura burned a police station. Gandhi suspended the movement."
+  },
+  {
+    "id": "cbse_g10_ss_001",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Social Science",
+    "topic": "Geography",
+    "difficulty": "medium",
+    "question": "Which is a renewable resource?",
+    "options": {
+      "A": "Coal",
+      "B": "Petroleum",
+      "C": "Natural gas",
+      "D": "Solar energy"
+    },
+    "correct": "D",
+    "explanation": "Solar energy is replenished naturally and will not run out."
+  },
+  {
+    "id": "cbse_g10_ss_002",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Social Science",
+    "topic": "Economics",
+    "difficulty": "medium",
+    "question": "Globalization refers to:",
+    "options": {
+      "A": "Expansion of local trade only",
+      "B": "Growing interconnection of world economies, cultures, and peoples",
+      "C": "Government control of all industries",
+      "D": "Elimination of trade"
+    },
+    "correct": "B",
+    "explanation": "Globalization = integration through trade, investment, technology, and culture."
+  },
+  {
+    "id": "cbse_g10_ss_003",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Social Science",
+    "topic": "Civics",
+    "difficulty": "medium",
+    "question": "Federal vs unitary government: key difference is:",
+    "options": {
+      "A": "Federal is more democratic",
+      "B": "Federal = power divided between central and state; unitary = centralized power",
+      "C": "Unitary has more states",
+      "D": "Federal has no constitution"
+    },
+    "correct": "B",
+    "explanation": "Federal (India, USA): shared powers. Unitary (UK, France): central authority dominates."
+  },
+  {
+    "id": "cbse_g10_ss_004",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "hard",
+    "question": "The United Nations was founded in:",
+    "options": {
+      "A": "1919",
+      "B": "1939",
+      "C": "1945",
+      "D": "1947"
+    },
+    "correct": "C",
+    "explanation": "UN founded October 24, 1945, after WWII to maintain international peace."
+  },
+  {
+    "id": "cbse_g10_ss_005",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Social Science",
+    "topic": "Economics",
+    "difficulty": "medium",
+    "question": "Inflation is:",
+    "options": {
+      "A": "Decrease in prices",
+      "B": "General increase in prices and fall in purchasing power",
+      "C": "Increase in government spending",
+      "D": "Rise in stock prices"
+    },
+    "correct": "B",
+    "explanation": "Inflation reduces purchasing power. Measured by Consumer Price Index (CPI)."
+  },
+  {
+    "id": "cbse_g6_math_006",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Knowing Our Numbers",
+    "difficulty": "easy",
+    "question": "Place value of 7 in 475,392 is:",
+    "options": {
+      "A": "7",
+      "B": "70",
+      "C": "70,000",
+      "D": "7,000"
+    },
+    "correct": "C",
+    "explanation": "Positions: 2(units),9(tens),3(hundreds),5(thousands),7(ten-thousands)=70,000."
+  },
+  {
+    "id": "cbse_g6_math_007",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Whole Numbers",
+    "difficulty": "easy",
+    "question": "Smallest whole number is:",
+    "options": {
+      "A": "-1",
+      "B": "0",
+      "C": "1",
+      "D": "None exists"
+    },
+    "correct": "B",
+    "explanation": "Whole numbers start from 0 (unlike natural numbers which start from 1)."
+  },
+  {
+    "id": "cbse_g6_math_008",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Playing with Numbers",
+    "difficulty": "medium",
+    "question": "LCM of 12 and 18 is:",
+    "options": {
+      "A": "6",
+      "B": "36",
+      "C": "72",
+      "D": "216"
+    },
+    "correct": "B",
+    "explanation": "12=2²×3, 18=2×3². LCM=2²×3²=36."
+  },
+  {
+    "id": "cbse_g6_math_009",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "easy",
+    "question": "Fraction equivalent to 2/3:",
+    "options": {
+      "A": "4/6",
+      "B": "3/4",
+      "C": "1/3",
+      "D": "6/8"
+    },
+    "correct": "A",
+    "explanation": "2×2/3×2 = 4/6. So 4/6 = 2/3."
+  },
+  {
+    "id": "cbse_g6_math_010",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Basic Geometrical Ideas",
+    "difficulty": "easy",
+    "question": "A point has:",
+    "options": {
+      "A": "Length only",
+      "B": "Length and width",
+      "C": "No dimension",
+      "D": "Volume"
+    },
+    "correct": "C",
+    "explanation": "A point has no dimension — only a location in space."
+  },
+  {
+    "id": "cbse_g7_math_006",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Integers",
+    "difficulty": "easy",
+    "question": "(-8) + 5 = ?",
+    "options": {
+      "A": "13",
+      "B": "-13",
+      "C": "-3",
+      "D": "3"
+    },
+    "correct": "C",
+    "explanation": "-8+5 = -(8-5) = -3."
+  },
+  {
+    "id": "cbse_g7_math_007",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Fractions and Decimals",
+    "difficulty": "medium",
+    "question": "3/8 as a decimal is:",
+    "options": {
+      "A": "0.25",
+      "B": "0.375",
+      "C": "0.38",
+      "D": "0.3"
+    },
+    "correct": "B",
+    "explanation": "3÷8 = 0.375."
+  },
+  {
+    "id": "cbse_g7_math_008",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Simple Equations",
+    "difficulty": "easy",
+    "question": "7x − 3 = 18. Find x.",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "correct": "B",
+    "explanation": "7x=21, x=3."
+  },
+  {
+    "id": "cbse_g7_math_009",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Lines and Angles",
+    "difficulty": "medium",
+    "question": "Perpendicular lines meet at:",
+    "options": {
+      "A": "45°",
+      "B": "180°",
+      "C": "90°",
+      "D": "60°"
+    },
+    "correct": "C",
+    "explanation": "Perpendicular lines form right angles (90°)."
+  },
+  {
+    "id": "cbse_g7_math_010",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Data Handling",
+    "difficulty": "easy",
+    "question": "Total angle at centre of a pie chart =",
+    "options": {
+      "A": "180°",
+      "B": "90°",
+      "C": "270°",
+      "D": "360°"
+    },
+    "correct": "D",
+    "explanation": "Complete circle = 360°."
+  },
+  {
+    "id": "cbse_g8_math_006",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Rational Numbers",
+    "difficulty": "medium",
+    "question": "(-3/5) × (-10/9) = ?",
+    "options": {
+      "A": "2/3",
+      "B": "-2/3",
+      "C": "2/9",
+      "D": "-6/15"
+    },
+    "correct": "A",
+    "explanation": "Neg × Neg = Pos. 30/45 = 2/3."
+  },
+  {
+    "id": "cbse_g8_math_007",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Algebraic Expressions",
+    "difficulty": "medium",
+    "question": "Simplify: 3x² + 2x − x² + 4x − 5",
+    "options": {
+      "A": "2x² + 6x − 5",
+      "B": "4x² + 6x − 5",
+      "C": "2x² − 6x − 5",
+      "D": "3x² + 6x"
+    },
+    "correct": "A",
+    "explanation": "(3-1)x²+(2+4)x-5 = 2x²+6x-5."
+  },
+  {
+    "id": "cbse_g8_math_008",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Mensuration",
+    "difficulty": "medium",
+    "question": "Area of trapezoid: parallel sides 8 cm and 12 cm, height 5 cm =",
+    "options": {
+      "A": "50 cm²",
+      "B": "60 cm²",
+      "C": "100 cm²",
+      "D": "40 cm²"
+    },
+    "correct": "A",
+    "explanation": "½×(8+12)×5 = ½×20×5 = 50 cm²."
+  },
+  {
+    "id": "cbse_g8_math_009",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Exponents and Powers",
+    "difficulty": "easy",
+    "question": "(2³)² = ?",
+    "options": {
+      "A": "2^5",
+      "B": "2^6",
+      "C": "4^6",
+      "D": "2^9"
+    },
+    "correct": "B",
+    "explanation": "Power of a power: multiply exponents. (2³)² = 2^6 = 64."
+  },
+  {
+    "id": "cbse_g8_math_010",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Direct and Inverse Proportion",
+    "difficulty": "medium",
+    "question": "5 workers complete a job in 12 days. 10 workers take:",
+    "options": {
+      "A": "24 days",
+      "B": "6 days",
+      "C": "10 days",
+      "D": "60 days"
+    },
+    "correct": "B",
+    "explanation": "Inverse proportion: 5×12=10×d, d=6 days."
+  },
+  {
+    "id": "cbse_g9_math_006",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Number Systems",
+    "difficulty": "medium",
+    "question": "Which is an irrational number?",
+    "options": {
+      "A": "4/5",
+      "B": "√9",
+      "C": "√7",
+      "D": "0.75"
+    },
+    "correct": "C",
+    "explanation": "√7≈2.6457... is non-terminating non-repeating. √9=3 is rational."
+  },
+  {
+    "id": "cbse_g9_math_007",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Linear Equations in Two Variables",
+    "difficulty": "medium",
+    "question": "Does point (2,3) lie on y = 2x − 1?",
+    "options": {
+      "A": "Yes",
+      "B": "No",
+      "C": "Cannot determine",
+      "D": "Only if x=0"
+    },
+    "correct": "A",
+    "explanation": "y=2(2)-1=3. (2,3) satisfies the equation. ✓"
+  },
+  {
+    "id": "cbse_g9_math_008",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Triangles",
+    "difficulty": "medium",
+    "question": "Similar triangles have corresponding sides that are:",
+    "options": {
+      "A": "Equal",
+      "B": "In proportion",
+      "C": "Perpendicular",
+      "D": "Parallel"
+    },
+    "correct": "B",
+    "explanation": "Similar triangles: equal angles, proportional (not necessarily equal) sides."
+  },
+  {
+    "id": "cbse_g9_math_009",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Surface Areas and Volumes",
+    "difficulty": "medium",
+    "question": "Lateral surface area of cylinder r=7 cm, h=10 cm (π=22/7) =",
+    "options": {
+      "A": "220 cm²",
+      "B": "440 cm²",
+      "C": "154 cm²",
+      "D": "308 cm²"
+    },
+    "correct": "B",
+    "explanation": "2πrh = 2×(22/7)×7×10 = 440 cm²."
+  },
+  {
+    "id": "cbse_g9_math_010",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "difficulty": "easy",
+    "question": "Range of {15, 8, 23, 4, 11} =",
+    "options": {
+      "A": "15",
+      "B": "19",
+      "C": "23",
+      "D": "27"
+    },
+    "correct": "B",
+    "explanation": "Range = Max - Min = 23-4 = 19."
+  },
+  {
+    "id": "cbse_g10_math_006",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Quadratic Equations",
+    "difficulty": "medium",
+    "question": "If discriminant b²-4ac = 0, the equation has:",
+    "options": {
+      "A": "Two distinct real roots",
+      "B": "No real roots",
+      "C": "Two equal real roots",
+      "D": "Infinite roots"
+    },
+    "correct": "C",
+    "explanation": "Discriminant=0 → repeated root: x = -b/2a."
+  },
+  {
+    "id": "cbse_g10_math_007",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Circles",
+    "difficulty": "medium",
+    "question": "A tangent to a circle:",
+    "options": {
+      "A": "Is a chord through the center",
+      "B": "Touches at exactly one point",
+      "C": "Is inside the circle",
+      "D": "Cuts the circle at two points"
+    },
+    "correct": "B",
+    "explanation": "Tangent touches circle at one point and is perpendicular to the radius there."
+  },
+  {
+    "id": "cbse_g10_math_008",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "question": "Die thrown once: P(number < 3) =",
+    "options": {
+      "A": "1/6",
+      "B": "1/3",
+      "C": "1/2",
+      "D": "2/3"
+    },
+    "correct": "B",
+    "explanation": "Numbers < 3: {1,2} = 2 outcomes. P = 2/6 = 1/3."
+  },
+  {
+    "id": "cbse_g10_math_009",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Arithmetic Progressions",
+    "difficulty": "medium",
+    "question": "10th term of AP 3, 7, 11, 15 … =",
+    "options": {
+      "A": "39",
+      "B": "41",
+      "C": "43",
+      "D": "37"
+    },
+    "correct": "A",
+    "explanation": "aₙ=a+(n-1)d=3+(9)×4=3+36=39."
+  },
+  {
+    "id": "cbse_g10_math_010",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Coordinate Geometry",
+    "difficulty": "medium",
+    "question": "Distance between (1,2) and (4,6) =",
+    "options": {
+      "A": "7",
+      "B": "5",
+      "C": "3",
+      "D": "25"
+    },
+    "correct": "B",
+    "explanation": "√[(4-1)²+(6-2)²] = √(9+16) = √25 = 5."
+  },
+  {
+    "id": "cbse_g6_sci_006",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Food",
+    "difficulty": "easy",
+    "question": "Main source of energy for the body:",
+    "options": {
+      "A": "Proteins",
+      "B": "Vitamins",
+      "C": "Carbohydrates",
+      "D": "Minerals"
+    },
+    "correct": "C",
+    "explanation": "Carbohydrates are broken down into glucose — the body's primary fuel."
+  },
+  {
+    "id": "cbse_g6_sci_007",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Fibre to Fabric",
+    "difficulty": "easy",
+    "question": "Natural fibres come from:",
+    "options": {
+      "A": "Petroleum",
+      "B": "Nylon factories",
+      "C": "Plants and animals",
+      "D": "Chemical reactions"
+    },
+    "correct": "C",
+    "explanation": "Cotton (plant), wool (sheep), silk (silkworm) are all natural fibres."
+  },
+  {
+    "id": "cbse_g6_sci_008",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Separation of Substances",
+    "difficulty": "easy",
+    "question": "Wheat grain from husk is separated by:",
+    "options": {
+      "A": "Filtration",
+      "B": "Winnowing",
+      "C": "Sedimentation",
+      "D": "Distillation"
+    },
+    "correct": "B",
+    "explanation": "Winnowing uses wind to blow lighter husk away from heavier grains."
+  },
+  {
+    "id": "cbse_g6_sci_009",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Changes around Us",
+    "difficulty": "medium",
+    "question": "Which is a reversible change?",
+    "options": {
+      "A": "Burning of wood",
+      "B": "Rusting of iron",
+      "C": "Melting of ice",
+      "D": "Cooking of food"
+    },
+    "correct": "C",
+    "explanation": "Melted ice can be refrozen. Burning, rusting, and cooking are irreversible."
+  },
+  {
+    "id": "cbse_g6_sci_010",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "The Living World",
+    "difficulty": "easy",
+    "question": "Basic unit of life is:",
+    "options": {
+      "A": "Organ",
+      "B": "Tissue",
+      "C": "Cell",
+      "D": "Organism"
+    },
+    "correct": "C",
+    "explanation": "Cell theory: the cell is the basic structural and functional unit of all life."
+  },
+  {
+    "id": "cbse_g7_sci_006",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Nutrition in Plants",
+    "difficulty": "easy",
+    "question": "Plants that trap and digest insects are called:",
+    "options": {
+      "A": "Saprophytes",
+      "B": "Parasites",
+      "C": "Insectivorous plants",
+      "D": "Symbionts"
+    },
+    "correct": "C",
+    "explanation": "Venus flytrap, pitcher plant — capture insects to get nitrogen from poor soil."
+  },
+  {
+    "id": "cbse_g7_sci_007",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Heat",
+    "difficulty": "medium",
+    "question": "Boiling point of water at standard pressure (Celsius) =",
+    "options": {
+      "A": "0°C",
+      "B": "100°C",
+      "C": "37°C",
+      "D": "212°C"
+    },
+    "correct": "B",
+    "explanation": "Water boils at 100°C (212°F) at sea level."
+  },
+  {
+    "id": "cbse_g7_sci_008",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Acids Bases and Salts",
+    "difficulty": "easy",
+    "question": "Lemon juice is:",
+    "options": {
+      "A": "Acidic",
+      "B": "Basic",
+      "C": "Neutral",
+      "D": "Neither"
+    },
+    "correct": "A",
+    "explanation": "Lemon juice contains citric acid, pH ≈ 2–3. Acids taste sour."
+  },
+  {
+    "id": "cbse_g7_sci_009",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Respiration in Organisms",
+    "difficulty": "medium",
+    "question": "Aerobic respiration requires:",
+    "options": {
+      "A": "Carbon dioxide",
+      "B": "Nitrogen",
+      "C": "Oxygen",
+      "D": "Hydrogen"
+    },
+    "correct": "C",
+    "explanation": "Aerobic: glucose + O₂ → CO₂ + H₂O + energy."
+  },
+  {
+    "id": "cbse_g7_sci_010",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Weather Climate and Adaptations",
+    "difficulty": "easy",
+    "question": "Animal with thick fur for cold climates:",
+    "options": {
+      "A": "Camel",
+      "B": "Polar bear",
+      "C": "Lizard",
+      "D": "Fish"
+    },
+    "correct": "B",
+    "explanation": "Polar bears have thick white fur for insulation and camouflage in the Arctic."
+  },
+  {
+    "id": "cbse_g8_sci_006",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Crop Production",
+    "difficulty": "easy",
+    "question": "Growing different crops alternately on the same land is:",
+    "options": {
+      "A": "Irrigation",
+      "B": "Crop rotation",
+      "C": "Mixed farming",
+      "D": "Horticulture"
+    },
+    "correct": "B",
+    "explanation": "Crop rotation maintains soil fertility and reduces pests."
+  },
+  {
+    "id": "cbse_g8_sci_007",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Synthetic Fibres and Plastics",
+    "difficulty": "easy",
+    "question": "Nylon is an example of:",
+    "options": {
+      "A": "Natural fibre",
+      "B": "Synthetic fibre",
+      "C": "Animal fibre",
+      "D": "Plant fibre"
+    },
+    "correct": "B",
+    "explanation": "Nylon is a synthetic polyamide made from petrochemicals."
+  },
+  {
+    "id": "cbse_g8_sci_008",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Stars and Solar System",
+    "difficulty": "medium",
+    "question": "Planet closest to the Sun:",
+    "options": {
+      "A": "Venus",
+      "B": "Earth",
+      "C": "Mercury",
+      "D": "Mars"
+    },
+    "correct": "C",
+    "explanation": "Mercury is 57.9 million km from Sun (average)."
+  },
+  {
+    "id": "cbse_g8_sci_009",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Light",
+    "difficulty": "medium",
+    "question": "A rainbow forms due to:",
+    "options": {
+      "A": "Reflection",
+      "B": "Refraction and dispersion",
+      "C": "Diffraction",
+      "D": "Total internal reflection"
+    },
+    "correct": "B",
+    "explanation": "Sunlight refracts and disperses into colors as it passes through water droplets."
+  },
+  {
+    "id": "cbse_g8_sci_010",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Friction",
+    "difficulty": "medium",
+    "question": "Resistance a boat experiences moving through water:",
+    "options": {
+      "A": "Static friction",
+      "B": "Rolling friction",
+      "C": "Sliding friction",
+      "D": "Fluid friction"
+    },
+    "correct": "D",
+    "explanation": "Fluid friction (drag) = resistance when moving through liquid or gas."
+  },
+  {
+    "id": "cbse_g9_sci_006",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Is Matter Pure?",
+    "difficulty": "medium",
+    "question": "A pure substance consists of:",
+    "options": {
+      "A": "Only one type of particle",
+      "B": "A mixture of elements",
+      "C": "Multiple compounds",
+      "D": "Any combination"
+    },
+    "correct": "A",
+    "explanation": "Pure substance = single type of particle (element or compound)."
+  },
+  {
+    "id": "cbse_g9_sci_007",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Atoms and Molecules",
+    "difficulty": "medium",
+    "question": "Atoms in one molecule of water (H₂O) =",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "1"
+    },
+    "correct": "B",
+    "explanation": "2 hydrogen + 1 oxygen = 3 atoms per water molecule."
+  },
+  {
+    "id": "cbse_g9_sci_008",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Diversity in Living Organisms",
+    "difficulty": "medium",
+    "question": "Fungi belong to kingdom:",
+    "options": {
+      "A": "Monera",
+      "B": "Protista",
+      "C": "Fungi",
+      "D": "Plantae"
+    },
+    "correct": "C",
+    "explanation": "Fungi are eukaryotic, heterotrophic, cell walls of chitin."
+  },
+  {
+    "id": "cbse_g9_sci_009",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Work Power and Energy",
+    "difficulty": "medium",
+    "question": "Work done by 50 N force moving object 3 m in force direction =",
+    "options": {
+      "A": "150 J",
+      "B": "53 J",
+      "C": "17 J",
+      "D": "15 J"
+    },
+    "correct": "A",
+    "explanation": "Work = F×d = 50×3 = 150 J."
+  },
+  {
+    "id": "cbse_g9_sci_010",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Sound",
+    "difficulty": "medium",
+    "question": "Sound CANNOT travel through:",
+    "options": {
+      "A": "Water",
+      "B": "Air",
+      "C": "Steel",
+      "D": "Vacuum"
+    },
+    "correct": "D",
+    "explanation": "Sound needs matter to travel. No particles in vacuum → no sound."
+  },
+  {
+    "id": "cbse_g10_sci_006",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Chemical Reactions",
+    "difficulty": "easy",
+    "question": "Which is a double displacement reaction?",
+    "options": {
+      "A": "2H₂+O₂→2H₂O",
+      "B": "AgNO₃+NaCl→AgCl+NaNO₃",
+      "C": "CaCO₃→CaO+CO₂",
+      "D": "Fe+CuSO₄→FeSO₄+Cu"
+    },
+    "correct": "B",
+    "explanation": "Ag⁺ and Na⁺ swap partners — both compounds exchange ions."
+  },
+  {
+    "id": "cbse_g10_sci_007",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Electricity",
+    "difficulty": "medium",
+    "question": "Joule's Law: heat produced by resistor is proportional to:",
+    "options": {
+      "A": "Resistance only",
+      "B": "I²Rt",
+      "C": "Voltage only",
+      "D": "I×t"
+    },
+    "correct": "B",
+    "explanation": "H = I²Rt. Heat increases with square of current."
+  },
+  {
+    "id": "cbse_g10_sci_008",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Magnetic Effects of Current",
+    "difficulty": "medium",
+    "question": "An electromagnet is:",
+    "options": {
+      "A": "A permanent magnet",
+      "B": "Temporary magnet created by passing current through a coil",
+      "C": "A naturally occurring magnetic rock",
+      "D": "Works only at high temperatures"
+    },
+    "correct": "B",
+    "explanation": "Electromagnetic: coil + iron core + current. Magnetism switches on/off."
+  },
+  {
+    "id": "cbse_g10_sci_009",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Light",
+    "difficulty": "easy",
+    "question": "Vehicle rear-view mirrors use:",
+    "options": {
+      "A": "Plane mirror",
+      "B": "Concave mirror",
+      "C": "Convex mirror",
+      "D": "Parabolic mirror"
+    },
+    "correct": "C",
+    "explanation": "Convex mirrors give wider field of view with smaller upright images."
+  },
+  {
+    "id": "cbse_g10_sci_010",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Our Environment",
+    "difficulty": "medium",
+    "question": "Which is a biodegradable waste?",
+    "options": {
+      "A": "Polythene bags",
+      "B": "Aluminium cans",
+      "C": "Vegetable peels",
+      "D": "Glass bottles"
+    },
+    "correct": "C",
+    "explanation": "Vegetable peels are broken down by microorganisms. Plastic, glass, metal are not."
+  },
+  {
+    "id": "diag_g5_math_002",
+    "board": "ALL",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "What is 25% of 80?",
+    "options": {
+      "A": "20",
+      "B": "25",
+      "C": "40",
+      "D": "60"
+    },
+    "correct": "A",
+    "explanation": "25% = 1/4. 80/4 = 20."
+  },
+  {
+    "id": "diag_g5_sci_002",
+    "board": "ALL",
+    "grade": 5,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "Which organ pumps blood through the body?",
+    "options": {
+      "A": "Lungs",
+      "B": "Brain",
+      "C": "Heart",
+      "D": "Liver"
+    },
+    "correct": "C",
+    "explanation": "The heart is the muscular pump of the circulatory system."
+  },
+  {
+    "id": "diag_g5_math_003",
+    "board": "ALL",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "A shape with 3 sides is called:",
+    "options": {
+      "A": "Rectangle",
+      "B": "Triangle",
+      "C": "Pentagon",
+      "D": "Hexagon"
+    },
+    "correct": "B",
+    "explanation": "Triangle: 3 sides, 3 angles."
+  },
+  {
+    "id": "diag_g5_sci_003",
+    "board": "ALL",
+    "grade": 5,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "Plants make their food using:",
+    "options": {
+      "A": "Water and soil only",
+      "B": "Sunlight, water, and CO₂",
+      "C": "Oxygen and minerals",
+      "D": "Insects and air"
+    },
+    "correct": "B",
+    "explanation": "Photosynthesis: sunlight + water + CO₂ → glucose + O₂."
+  },
+  {
+    "id": "diag_g5_math_004",
+    "board": "ALL",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "Next in sequence: 2, 4, 8, 16, __?",
+    "options": {
+      "A": "18",
+      "B": "20",
+      "C": "32",
+      "D": "24"
+    },
+    "correct": "C",
+    "explanation": "Pattern: multiply by 2 each time. 16×2=32."
+  },
+  {
+    "id": "diag_g6_math_002",
+    "board": "ALL",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "HCF of 12 and 18 is:",
+    "options": {
+      "A": "3",
+      "B": "6",
+      "C": "12",
+      "D": "36"
+    },
+    "correct": "B",
+    "explanation": "Factors of 12: 1,2,3,4,6,12. Of 18: 1,2,3,6,9,18. HCF=6."
+  },
+  {
+    "id": "diag_g6_sci_002",
+    "board": "ALL",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "Chemical formula of common salt is:",
+    "options": {
+      "A": "Na₂O",
+      "B": "NaCl",
+      "C": "KCl",
+      "D": "CaCO₃"
+    },
+    "correct": "B",
+    "explanation": "Common salt = sodium chloride = NaCl."
+  },
+  {
+    "id": "diag_g6_math_003",
+    "board": "ALL",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "Car travels 120 km in 2 hours. Speed =",
+    "options": {
+      "A": "240 km/h",
+      "B": "60 km/h",
+      "C": "122 km/h",
+      "D": "60 m/s"
+    },
+    "correct": "B",
+    "explanation": "Speed = 120/2 = 60 km/h."
+  },
+  {
+    "id": "diag_g6_sci_003",
+    "board": "ALL",
+    "grade": 6,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "The Red Planet is:",
+    "options": {
+      "A": "Jupiter",
+      "B": "Saturn",
+      "C": "Mars",
+      "D": "Venus"
+    },
+    "correct": "C",
+    "explanation": "Mars appears red due to iron oxide on its surface."
+  },
+  {
+    "id": "diag_g6_math_004",
+    "board": "ALL",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "Area of rectangle: length 9 cm, width 4 cm =",
+    "options": {
+      "A": "13 cm²",
+      "B": "26 cm²",
+      "C": "36 cm²",
+      "D": "32 cm²"
+    },
+    "correct": "C",
+    "explanation": "Area = l×w = 9×4 = 36 cm²."
+  },
+  {
+    "id": "diag_g7_math_002",
+    "board": "ALL",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "-15 + 8 = ?",
+    "options": {
+      "A": "7",
+      "B": "-7",
+      "C": "23",
+      "D": "-23"
+    },
+    "correct": "B",
+    "explanation": "-15+8 = -(15-8) = -7."
+  },
+  {
+    "id": "diag_g7_sci_002",
+    "board": "ALL",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "Gas released during photosynthesis:",
+    "options": {
+      "A": "Carbon dioxide",
+      "B": "Nitrogen",
+      "C": "Oxygen",
+      "D": "Hydrogen"
+    },
+    "correct": "C",
+    "explanation": "Photosynthesis produces O₂ as a byproduct of splitting water."
+  },
+  {
+    "id": "diag_g7_math_003",
+    "board": "ALL",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "Simplify ratio 48:36:",
+    "options": {
+      "A": "4:3",
+      "B": "3:4",
+      "C": "12:9",
+      "D": "2:1"
+    },
+    "correct": "A",
+    "explanation": "HCF=12. 48÷12:36÷12 = 4:3."
+  },
+  {
+    "id": "diag_g7_sci_003",
+    "board": "ALL",
+    "grade": 7,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "Force that attracts objects toward Earth:",
+    "options": {
+      "A": "Magnetism",
+      "B": "Friction",
+      "C": "Gravity",
+      "D": "Tension"
+    },
+    "correct": "C",
+    "explanation": "Gravity is the attractive force between all objects with mass."
+  },
+  {
+    "id": "diag_g7_math_004",
+    "board": "ALL",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "3 pens cost Rs 24. Cost of 7 pens =",
+    "options": {
+      "A": "Rs 48",
+      "B": "Rs 56",
+      "C": "Rs 42",
+      "D": "Rs 70"
+    },
+    "correct": "B",
+    "explanation": "Per pen = Rs 8. 7 pens = Rs 56."
+  },
+  {
+    "id": "diag_g8_math_002",
+    "board": "ALL",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "15% of 240 =",
+    "options": {
+      "A": "24",
+      "B": "36",
+      "C": "48",
+      "D": "60"
+    },
+    "correct": "B",
+    "explanation": "0.15×240=36."
+  },
+  {
+    "id": "diag_g8_sci_002",
+    "board": "ALL",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "Part of atom with positive charge:",
+    "options": {
+      "A": "Electron",
+      "B": "Neutron",
+      "C": "Proton",
+      "D": "Nucleus itself"
+    },
+    "correct": "C",
+    "explanation": "Protons carry +1 charge. Electrons: -1. Neutrons: 0."
+  },
+  {
+    "id": "diag_g8_math_003",
+    "board": "ALL",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "Simple interest on Rs 5000 at 8% p.a. for 2 years =",
+    "options": {
+      "A": "Rs 400",
+      "B": "Rs 800",
+      "C": "Rs 1000",
+      "D": "Rs 600"
+    },
+    "correct": "B",
+    "explanation": "SI = (5000×8×2)/100 = Rs 800."
+  },
+  {
+    "id": "diag_g8_sci_003",
+    "board": "ALL",
+    "grade": 8,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "Image produced by plane mirror is:",
+    "options": {
+      "A": "Real and inverted",
+      "B": "Virtual and erect",
+      "C": "Real and magnified",
+      "D": "Virtual and inverted"
+    },
+    "correct": "B",
+    "explanation": "Plane mirror: virtual, erect, same size, laterally inverted."
+  },
+  {
+    "id": "diag_g8_math_004",
+    "board": "ALL",
+    "grade": 8,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "2x + 3 = 15. x² = ?",
+    "options": {
+      "A": "6",
+      "B": "36",
+      "C": "9",
+      "D": "144"
+    },
+    "correct": "B",
+    "explanation": "2x=12, x=6. x²=36."
+  },
+  {
+    "id": "diag_g9_math_002",
+    "board": "ALL",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "x² = 144. Solution is:",
+    "options": {
+      "A": "12 only",
+      "B": "±12",
+      "C": "±72",
+      "D": "14.4"
+    },
+    "correct": "B",
+    "explanation": "Both +12 and -12 satisfy x²=144."
+  },
+  {
+    "id": "diag_g9_sci_002",
+    "board": "ALL",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "Newton's First Law (Law of Inertia) states:",
+    "options": {
+      "A": "F=ma",
+      "B": "Object continues at rest/constant velocity unless external force acts",
+      "C": "Every action has equal opposite reaction",
+      "D": "Energy is conserved"
+    },
+    "correct": "B",
+    "explanation": "Inertia: objects resist changes to their state of motion."
+  },
+  {
+    "id": "diag_g9_math_003",
+    "board": "ALL",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "medium",
+    "question": "sin 45° =",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "1/√2 ≈ 0.707",
+      "D": "√3/2"
+    },
+    "correct": "C",
+    "explanation": "In a 45-45-90 triangle, sin 45° = cos 45° = 1/√2."
+  },
+  {
+    "id": "diag_g9_sci_003",
+    "board": "ALL",
+    "grade": 9,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "easy",
+    "question": "pH of a neutral solution =",
+    "options": {
+      "A": "0",
+      "B": "7",
+      "C": "14",
+      "D": "10"
+    },
+    "correct": "B",
+    "explanation": "pH 7 = neutral. <7 = acidic. >7 = basic."
+  },
+  {
+    "id": "diag_g9_math_004",
+    "board": "ALL",
+    "grade": 9,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "Factorize: x² − 5x + 6",
+    "options": {
+      "A": "(x+2)(x+3)",
+      "B": "(x-2)(x-3)",
+      "C": "(x+1)(x-6)",
+      "D": "(x-6)(x+1)"
+    },
+    "correct": "B",
+    "explanation": "Numbers that multiply to 6 and add to -5: -2 and -3."
+  },
+  {
+    "id": "diag_g10_math_002",
+    "board": "ALL",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "log₂ 8 = ?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "16"
+    },
+    "correct": "B",
+    "explanation": "2^x=8=2³, so x=3."
+  },
+  {
+    "id": "diag_g10_sci_002",
+    "board": "ALL",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "DNA → RNA process is called:",
+    "options": {
+      "A": "Translation",
+      "B": "Replication",
+      "C": "Transcription",
+      "D": "Transduction"
+    },
+    "correct": "C",
+    "explanation": "Transcription copies DNA into mRNA. Translation converts mRNA into protein."
+  },
+  {
+    "id": "diag_g10_math_003",
+    "board": "ALL",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "Sum of first n natural numbers =",
+    "options": {
+      "A": "n²",
+      "B": "n(n+1)",
+      "C": "n(n+1)/2",
+      "D": "(n+1)/2"
+    },
+    "correct": "C",
+    "explanation": "1+2+…+n = n(n+1)/2. For n=4: 10 = 4×5/2=10 ✓"
+  },
+  {
+    "id": "diag_g10_sci_003",
+    "board": "ALL",
+    "grade": 10,
+    "subject": "Science",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "During electrolysis of water, hydrogen is produced at the:",
+    "options": {
+      "A": "Anode",
+      "B": "Cathode",
+      "C": "Both electrodes",
+      "D": "Neither electrode"
+    },
+    "correct": "B",
+    "explanation": "Cathode (−): 2H⁺+2e⁻→H₂. Anode (+): 4OH⁻→2H₂O+O₂+4e⁻."
+  },
+  {
+    "id": "diag_g10_math_004",
+    "board": "ALL",
+    "grade": 10,
+    "subject": "Mathematics",
+    "topic": "Diagnostic",
+    "difficulty": "hard",
+    "question": "10 m tower, 10 m shadow. Angle of elevation =",
+    "options": {
+      "A": "30°",
+      "B": "60°",
+      "C": "45°",
+      "D": "90°"
+    },
+    "correct": "C",
+    "explanation": "tan θ = 10/10 = 1 = tan 45°."
+  },
+  {
+    "id": "cbse_g5_math_001",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Large Numbers",
+    "difficulty": "medium",
+    "question": "Round 47,836 to the nearest thousand.",
+    "options": {
+      "A": "47,000",
+      "B": "48,000",
+      "C": "50,000",
+      "D": "40,000"
+    },
+    "correct": "B",
+    "explanation": "Look at the hundreds digit (8 ≥ 5), so round up: 47,836 → 48,000."
+  },
+  {
+    "id": "cbse_g5_math_002",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "medium",
+    "question": "1/3 + 1/4 = ?",
+    "options": {
+      "A": "2/7",
+      "B": "7/12",
+      "C": "1/2",
+      "D": "5/12"
+    },
+    "correct": "B",
+    "explanation": "LCM(3,4)=12. So 4/12 + 3/12 = 7/12."
+  },
+  {
+    "id": "cbse_g5_math_003",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Decimals",
+    "difficulty": "medium",
+    "question": "Which decimal is the largest? 0.7, 0.07, 0.72, 0.702",
+    "options": {
+      "A": "0.7",
+      "B": "0.07",
+      "C": "0.72",
+      "D": "0.702"
+    },
+    "correct": "C",
+    "explanation": "Comparing: 0.72 = 0.720, which is greater than 0.702, 0.700, and 0.070."
+  },
+  {
+    "id": "cbse_g5_math_004",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Measurement",
+    "difficulty": "medium",
+    "question": "Area of a rectangle 12 cm long and 7 cm wide is:",
+    "options": {
+      "A": "19 cm²",
+      "B": "84 cm²",
+      "C": "38 cm²",
+      "D": "72 cm²"
+    },
+    "correct": "B",
+    "explanation": "Area = length × width = 12 × 7 = 84 cm²."
+  },
+  {
+    "id": "cbse_g5_math_005",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Factors and Multiples",
+    "difficulty": "medium",
+    "question": "HCF of 24 and 36 is:",
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "12"
+    },
+    "correct": "D",
+    "explanation": "24 = 2³×3, 36 = 2²×3². HCF = 2²×3 = 12."
+  },
+  {
+    "id": "cbse_g5_math_006",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Large Numbers",
+    "difficulty": "hard",
+    "question": "A school has 1,25,348 books. After donating 23,756, how many remain?",
+    "options": {
+      "A": "1,01,592",
+      "B": "1,02,592",
+      "C": "1,01,692",
+      "D": "1,00,592"
+    },
+    "correct": "A",
+    "explanation": "1,25,348 − 23,756 = 1,01,592."
+  },
+  {
+    "id": "cbse_g5_math_007",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "hard",
+    "question": "3/4 of a 48-metre ribbon is used. How many metres remain?",
+    "options": {
+      "A": "12 m",
+      "B": "36 m",
+      "C": "16 m",
+      "D": "24 m"
+    },
+    "correct": "A",
+    "explanation": "Used = 3/4 × 48 = 36 m. Remaining = 48 − 36 = 12 m."
+  },
+  {
+    "id": "cbse_g5_math_008",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Decimals",
+    "difficulty": "hard",
+    "question": "Ravi bought 3.5 kg of apples at ₹80 per kg and 2.5 kg of mangoes at ₹120 per kg. Total cost =",
+    "options": {
+      "A": "₹520",
+      "B": "₹580",
+      "C": "₹560",
+      "D": "₹600"
+    },
+    "correct": "B",
+    "explanation": "Apples: 3.5×80=₹280. Mangoes: 2.5×120=₹300. Total=₹580."
+  },
+  {
+    "id": "cbse_g5_math_009",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Measurement",
+    "difficulty": "hard",
+    "question": "A square garden has perimeter 64 m. What is its area?",
+    "options": {
+      "A": "64 m²",
+      "B": "128 m²",
+      "C": "256 m²",
+      "D": "16 m²"
+    },
+    "correct": "C",
+    "explanation": "Side = 64÷4 = 16 m. Area = 16² = 256 m²."
+  },
+  {
+    "id": "cbse_g5_math_010",
+    "board": "CBSE",
+    "grade": 5,
+    "subject": "Mathematics",
+    "topic": "Data Handling",
+    "difficulty": "hard",
+    "question": "Marks of 5 students: 72, 85, 68, 91, 54. What is the average (mean)?",
+    "options": {
+      "A": "72",
+      "B": "74",
+      "C": "75",
+      "D": "76"
+    },
+    "correct": "B",
+    "explanation": "Sum = 72+85+68+91+54 = 370. Mean = 370÷5 = 74."
+  },
+  {
+    "id": "cbse_g6_math_011",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "difficulty": "hard",
+    "question": "If 3x + 7 = 22, what is 2x − 1?",
+    "options": {
+      "A": "7",
+      "B": "9",
+      "C": "11",
+      "D": "5"
+    },
+    "correct": "B",
+    "explanation": "3x=15, x=5. So 2(5)−1=9."
+  },
+  {
+    "id": "cbse_g6_math_012",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Ratio and Proportion",
+    "difficulty": "hard",
+    "question": "₹900 is shared between A and B in ratio 4:5. How much does B get?",
+    "options": {
+      "A": "₹400",
+      "B": "₹450",
+      "C": "₹500",
+      "D": "₹360"
+    },
+    "correct": "C",
+    "explanation": "Total parts=9. B's share = 5/9 × 900 = ₹500."
+  },
+  {
+    "id": "cbse_g6_math_013",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Mensuration",
+    "difficulty": "hard",
+    "question": "An L-shaped figure is made of two rectangles: 6×4 cm and 3×2 cm. Total area =",
+    "options": {
+      "A": "24 cm²",
+      "B": "30 cm²",
+      "C": "32 cm²",
+      "D": "36 cm²"
+    },
+    "correct": "B",
+    "explanation": "Area1 = 6×4=24, Area2 = 3×2=6. Total = 24+6=30 cm²."
+  },
+  {
+    "id": "cbse_g6_math_014",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Integers",
+    "difficulty": "hard",
+    "question": "Evaluate: (−12) ÷ (−3) + (−5) × 2",
+    "options": {
+      "A": "−6",
+      "B": "14",
+      "C": "−6",
+      "D": "2"
+    },
+    "correct": "A",
+    "explanation": "(−12)÷(−3)=4; (−5)×2=−10. Total = 4+(−10) = −6."
+  },
+  {
+    "id": "cbse_g6_math_015",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "hard",
+    "question": "A tank is 2/3 full. After using 1/4 of its capacity, what fraction remains?",
+    "options": {
+      "A": "5/12",
+      "B": "7/12",
+      "C": "1/2",
+      "D": "1/3"
+    },
+    "correct": "A",
+    "explanation": "Used = 1/4. Remaining = 2/3 − 1/4 = 8/12 − 3/12 = 5/12."
+  },
+  {
+    "id": "cbse_g7_math_011",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Algebraic Expressions",
+    "difficulty": "hard",
+    "question": "Simplify: (3x² + 2x − 5) − (x² − 4x + 3)",
+    "options": {
+      "A": "2x² + 6x − 8",
+      "B": "2x² − 2x − 2",
+      "C": "4x² + 6x − 8",
+      "D": "2x² + 6x + 8"
+    },
+    "correct": "A",
+    "explanation": "3x²−x²=2x², 2x−(−4x)=6x, −5−3=−8. Result: 2x²+6x−8."
+  },
+  {
+    "id": "cbse_g7_math_012",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Comparing Quantities",
+    "difficulty": "hard",
+    "question": "A shopkeeper buys a TV for ₹15,000 and sells it at 20% profit. Selling price =",
+    "options": {
+      "A": "₹17,500",
+      "B": "₹18,000",
+      "C": "₹16,500",
+      "D": "₹20,000"
+    },
+    "correct": "B",
+    "explanation": "Profit = 20% of 15,000 = ₹3,000. SP = 15,000+3,000 = ₹18,000."
+  },
+  {
+    "id": "cbse_g7_math_013",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Exponents and Powers",
+    "difficulty": "hard",
+    "question": "Simplify: (2³ × 3²) ÷ (2² × 3)",
+    "options": {
+      "A": "6",
+      "B": "12",
+      "C": "18",
+      "D": "9"
+    },
+    "correct": "A",
+    "explanation": "= 2^(3-2) × 3^(2-1) = 2¹ × 3¹ = 2 × 3 = 6."
+  },
+  {
+    "id": "cbse_g7_math_014",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "The Triangle and Its Properties",
+    "difficulty": "hard",
+    "question": "An exterior angle of a triangle is 110°. One non-adjacent interior angle is 65°. The other non-adjacent interior angle =",
+    "options": {
+      "A": "35°",
+      "B": "45°",
+      "C": "55°",
+      "D": "70°"
+    },
+    "correct": "B",
+    "explanation": "Exterior angle = sum of the two non-adjacent interior angles. 110° = 65° + x. x = 45°."
+  },
+  {
+    "id": "cbse_g7_math_015",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Rational Numbers",
+    "difficulty": "hard",
+    "question": "Which is greater: −3/7 or −5/9?",
+    "options": {
+      "A": "−3/7",
+      "B": "−5/9",
+      "C": "Both are equal",
+      "D": "Cannot be determined"
+    },
+    "correct": "A",
+    "explanation": "Common denominator 63: −3/7=−27/63, −5/9=−35/63. Since −27>−35, −3/7 is greater."
+  },
+  {
+    "id": "cbse_g6_ss_h001",
+    "board": "CBSE",
+    "grade": 6,
+    "subject": "Social Science",
+    "topic": "Geography",
+    "difficulty": "hard",
+    "question": "Which statement correctly describes the International Date Line?",
+    "options": {
+      "A": "It follows 0 degrees longitude in a straight line",
+      "B": "It lies at 180 degrees longitude and deviates around land masses",
+      "C": "It runs through Greenwich, London",
+      "D": "It coincides with the Equator"
+    },
+    "correct": "B",
+    "explanation": "The IDL lies at 180 degrees longitude but bends to avoid splitting countries and island groups."
+  },
+  {
+    "id": "cbse_g7_ss_h001",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "hard",
+    "question": "The Ain-i-Akbari was authored by Abul Fazl primarily to:",
+    "options": {
+      "A": "Record Mughal military campaigns",
+      "B": "Provide a detailed administrative and statistical account of Akbar's empire",
+      "C": "Compile Sufi poetry of the period",
+      "D": "Describe trade routes between India and Central Asia"
+    },
+    "correct": "B",
+    "explanation": "Ain-i-Akbari is the third volume of Akbarnama and documents the administration, revenues and geography of the Mughal Empire under Akbar."
+  },
+  {
+    "id": "cbse_g7_ss_h002",
+    "board": "CBSE",
+    "grade": 7,
+    "subject": "Social Science",
+    "topic": "Civics",
+    "difficulty": "hard",
+    "question": "A Money Bill in India can be introduced only in:",
+    "options": {
+      "A": "Rajya Sabha",
+      "B": "Lok Sabha",
+      "C": "Either House",
+      "D": "A joint session of Parliament"
+    },
+    "correct": "B",
+    "explanation": "Under Article 110 of the Indian Constitution, a Money Bill can be introduced only in the Lok Sabha."
+  },
+  {
+    "id": "cbse_g8_ss_h001",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "hard",
+    "question": "The Doctrine of Lapse was applied by Lord Dalhousie when a princely state had:",
+    "options": {
+      "A": "A corrupt ruler",
+      "B": "No natural male heir recognised by the British",
+      "C": "Refused to pay tribute",
+      "D": "A ruler who converted religion"
+    },
+    "correct": "B",
+    "explanation": "Under the Doctrine of Lapse, if a ruler died without a natural heir, the British refused adopted heirs and annexed the state."
+  },
+  {
+    "id": "cbse_g8_ss_h002",
+    "board": "CBSE",
+    "grade": 8,
+    "subject": "Social Science",
+    "topic": "Geography",
+    "difficulty": "hard",
+    "question": "Closely spaced contour lines on a topographic map indicate:",
+    "options": {
+      "A": "A flat plain",
+      "B": "A gentle slope",
+      "C": "A steep slope",
+      "D": "A river valley"
+    },
+    "correct": "C",
+    "explanation": "Closely spaced contours mean large elevation change over a short horizontal distance, indicating a steep slope."
+  },
+  {
+    "id": "cbse_g9_ss_h001",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Social Science",
+    "topic": "Economics",
+    "difficulty": "hard",
+    "question": "Which of the following is NOT counted in a country's GDP?",
+    "options": {
+      "A": "Government spending on roads",
+      "B": "A parent cooking meals for their own family",
+      "C": "Factory sales to consumers",
+      "D": "Wages paid to public school teachers"
+    },
+    "correct": "B",
+    "explanation": "GDP counts only market transactions. Household production like cooking at home has no market price and is excluded."
+  },
+  {
+    "id": "cbse_g9_ss_h002",
+    "board": "CBSE",
+    "grade": 9,
+    "subject": "Social Science",
+    "topic": "History",
+    "difficulty": "hard",
+    "question": "The Zollverein of 1834 was significant in German history because it:",
+    "options": {
+      "A": "Unified German states militarily under Prussia",
+      "B": "Created a customs union reducing trade barriers between German states",
+      "C": "Established a common currency for all German states",
+      "D": "Formed the first elected German parliament"
+    },
+    "correct": "B",
+    "explanation": "The Zollverein was a customs union that abolished tariffs between German states, promoting economic integration decades before political unification in 1871."
+  },
+  {
+    "id": "cbse_g10_ss_h001",
+    "board": "CBSE",
+    "grade": 10,
+    "subject": "Social Science",
+    "topic": "Political Science",
+    "difficulty": "hard",
+    "question": "In 'coming together' federalism, which statement is most accurate?",
+    "options": {
+      "A": "A strong central government grants limited powers to states",
+      "B": "Independent states voluntarily pool sovereignty to form a larger unit",
+      "C": "One dominant state absorbs smaller territories",
+      "D": "The judiciary allocates powers between centre and states"
+    },
+    "correct": "B",
+    "explanation": "In coming-together federations like USA and Switzerland, previously sovereign units voluntarily unite, unlike holding-together federations like India."
+  },
+  {
+    "id": "icse_g7_math_001",
+    "board": "ICSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Integers",
+    "difficulty": "easy",
+    "question": "What is (-15) + (-8)?",
+    "options": {
+      "A": "-23",
+      "B": "23",
+      "C": "-7",
+      "D": "7"
+    },
+    "correct": "A",
+    "explanation": "Adding two negative integers: (-15) + (-8) = -(15+8) = -23."
+  },
+  {
+    "id": "icse_g7_math_002",
+    "board": "ICSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "easy",
+    "question": "Simplify: 3/4 + 5/6",
+    "options": {
+      "A": "8/10",
+      "B": "19/12",
+      "C": "4/5",
+      "D": "7/12"
+    },
+    "correct": "B",
+    "explanation": "LCM of 4 and 6 is 12. 3/4 = 9/12 and 5/6 = 10/12. Sum = 19/12."
+  },
+  {
+    "id": "icse_g7_math_003",
+    "board": "ICSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "difficulty": "medium",
+    "question": "If 3x minus 7 = 14, what is x?",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "7",
+      "D": "9"
+    },
+    "correct": "C",
+    "explanation": "3x = 14 + 7 = 21; x = 21 divided by 3 = 7."
+  },
+  {
+    "id": "icse_g7_math_004",
+    "board": "ICSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "difficulty": "medium",
+    "question": "The sum of interior angles of a hexagon is:",
+    "options": {
+      "A": "540 degrees",
+      "B": "720 degrees",
+      "C": "900 degrees",
+      "D": "360 degrees"
+    },
+    "correct": "B",
+    "explanation": "Sum of interior angles = (n-2) x 180. For n=6: (6-2) x 180 = 720 degrees."
+  },
+  {
+    "id": "icse_g7_math_005",
+    "board": "ICSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Ratio and Proportion",
+    "difficulty": "hard",
+    "question": "A sum of 1260 rupees is divided among A, B and C in the ratio 2:3:4. How much does B receive?",
+    "options": {
+      "A": "280 rupees",
+      "B": "360 rupees",
+      "C": "420 rupees",
+      "D": "480 rupees"
+    },
+    "correct": "C",
+    "explanation": "Total parts = 2+3+4 = 9. B gets 3 parts = (3/9) x 1260 = 420 rupees."
+  },
+  {
+    "id": "icse_g7_math_006",
+    "board": "ICSE",
+    "grade": 7,
+    "subject": "Mathematics",
+    "topic": "Percentage",
+    "difficulty": "hard",
+    "question": "A shopkeeper marks a shirt at 800 rupees and gives a 15% discount. What is the selling price?",
+    "options": {
+      "A": "640 rupees",
+      "B": "680 rupees",
+      "C": "700 rupees",
+      "D": "720 rupees"
+    },
+    "correct": "B",
+    "explanation": "Discount = 15% of 800 = 120. Selling price = 800 - 120 = 680 rupees."
+  }
+]

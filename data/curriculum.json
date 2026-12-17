@@ -1,0 +1,673 @@
+{
+  "CBSE": {
+    "6": {
+      "Mathematics": [
+        "Knowing Our Numbers",
+        "Whole Numbers",
+        "Playing with Numbers",
+        "Basic Geometrical Ideas",
+        "Understanding Elementary Shapes",
+        "Integers",
+        "Fractions",
+        "Decimals",
+        "Data Handling",
+        "Mensuration",
+        "Algebra",
+        "Ratio and Proportion",
+        "Symmetry",
+        "Practical Geometry"
+      ],
+      "Science": [
+        "Food: Where Does It Come From?",
+        "Components of Food",
+        "Fibre to Fabric",
+        "Sorting Materials into Groups",
+        "Separation of Substances",
+        "Changes Around Us",
+        "Getting to Know Plants",
+        "Body Movements",
+        "The Living Organisms",
+        "Motion and Measurement",
+        "Light, Shadows and Reflections",
+        "Electricity and Circuits",
+        "Fun with Magnets",
+        "Water",
+        "Air Around Us",
+        "Garbage In Garbage Out"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Parts of Speech",
+        "Tenses - Present",
+        "Tenses - Past",
+        "Vocabulary Building",
+        "Paragraph Writing",
+        "Letter Writing",
+        "Punctuation"
+      ],
+      "Social Science": [
+        "What, Where, How and When?",
+        "On the Trail of the Earliest People",
+        "From Gathering to Growing Food",
+        "In the Earliest Cities",
+        "What Books and Burials Tell Us",
+        "Kingdoms, Kings and an Early Republic",
+        "New Questions and Ideas",
+        "Ashoka the Emperor",
+        "Vital Villages, Thriving Towns",
+        "Traders, Kings and Pilgrims"
+      ]
+    },
+    "7": {
+      "Mathematics": [
+        "Integers",
+        "Fractions and Decimals",
+        "Data Handling",
+        "Simple Equations",
+        "Lines and Angles",
+        "The Triangle and Its Properties",
+        "Congruence of Triangles",
+        "Comparing Quantities",
+        "Rational Numbers",
+        "Practical Geometry",
+        "Perimeter and Area",
+        "Algebraic Expressions",
+        "Exponents and Powers",
+        "Symmetry",
+        "Visualising Solid Shapes"
+      ],
+      "Science": [
+        "Nutrition in Plants",
+        "Nutrition in Animals",
+        "Fibre to Fabric",
+        "Heat",
+        "Acids, Bases and Salts",
+        "Physical and Chemical Changes",
+        "Weather, Climate and Adaptations",
+        "Winds, Storms and Cyclones",
+        "Soil",
+        "Respiration in Organisms",
+        "Transportation in Animals and Plants",
+        "Reproduction in Plants",
+        "Motion and Time",
+        "Electric Current and Its Effects",
+        "Light",
+        "Water: A Precious Resource",
+        "Forests: Our Lifeline",
+        "Wastewater Story"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Active and Passive Voice",
+        "Direct and Indirect Speech",
+        "Tenses - Future",
+        "Adjectives and Adverbs",
+        "Essay Writing",
+        "Story Writing",
+        "Formal Letter Writing"
+      ],
+      "Social Science": [
+        "Tracing Changes Through a Thousand Years",
+        "New Kings and Kingdoms",
+        "The Delhi Sultans",
+        "The Mughal Empire",
+        "Rulers and Buildings",
+        "Towns, Traders and Craftspersons",
+        "Tribes, Nomads and Settled Communities",
+        "Devotional Paths to the Divine",
+        "The Making of Regional Cultures",
+        "Eighteenth-Century Political Formations"
+      ]
+    },
+    "8": {
+      "Mathematics": [
+        "Rational Numbers",
+        "Linear Equations in One Variable",
+        "Understanding Quadrilaterals",
+        "Practical Geometry",
+        "Data Handling",
+        "Squares and Square Roots",
+        "Cubes and Cube Roots",
+        "Comparing Quantities",
+        "Algebraic Expressions and Identities",
+        "Visualising Solid Shapes",
+        "Mensuration",
+        "Exponents and Powers",
+        "Direct and Inverse Proportions",
+        "Factorisation",
+        "Introduction to Graphs",
+        "Playing with Numbers"
+      ],
+      "Science": [
+        "Crop Production and Management",
+        "Microorganisms: Friend and Foe",
+        "Synthetic Fibres and Plastics",
+        "Materials: Metals and Non-Metals",
+        "Coal and Petroleum",
+        "Combustion and Flame",
+        "Conservation of Plants and Animals",
+        "Cell — Structure and Functions",
+        "Reproduction in Animals",
+        "Reaching the Age of Adolescence",
+        "Force and Pressure",
+        "Friction",
+        "Sound",
+        "Chemical Effects of Electric Current",
+        "Some Natural Phenomena",
+        "Light",
+        "Stars and the Solar System",
+        "Pollution of Air and Water"
+      ],
+      "English": [
+        "Reading Comprehension - Advanced",
+        "Clauses and Phrases",
+        "Conditionals",
+        "Modals",
+        "Reported Speech",
+        "Precis Writing",
+        "Article Writing",
+        "Debate Writing"
+      ],
+      "Social Science": [
+        "How, When and Where",
+        "From Trade to Territory",
+        "Ruling the Countryside",
+        "Tribals, Dikus and the Vision of a Golden Age",
+        "When People Rebel",
+        "Weavers, Iron Smelters and Factory Owners",
+        "Civilising the Native, Educating the Nation",
+        "Women, Caste and Reform",
+        "The Making of the National Movement",
+        "India After Independence"
+      ]
+    },
+    "9": {
+      "Mathematics": [
+        "Number Systems",
+        "Polynomials",
+        "Coordinate Geometry",
+        "Linear Equations in Two Variables",
+        "Introduction to Euclid's Geometry",
+        "Lines and Angles",
+        "Triangles",
+        "Quadrilaterals",
+        "Areas of Parallelograms and Triangles",
+        "Circles",
+        "Constructions",
+        "Heron's Formula",
+        "Surface Areas and Volumes",
+        "Statistics",
+        "Probability"
+      ],
+      "Science": [
+        "Matter in Our Surroundings",
+        "Is Matter Around Us Pure?",
+        "Atoms and Molecules",
+        "Structure of the Atom",
+        "The Fundamental Unit of Life",
+        "Tissues",
+        "Diversity in Living Organisms",
+        "Motion",
+        "Force and Laws of Motion",
+        "Gravitation",
+        "Work and Energy",
+        "Sound",
+        "Why Do We Fall Ill?",
+        "Natural Resources",
+        "Improvement in Food Resources"
+      ],
+      "English": [
+        "Reading Comprehension - Unseen Passages",
+        "Grammar - Advanced Tenses",
+        "Transformation of Sentences",
+        "Figures of Speech",
+        "Letter Writing - Formal",
+        "Essay Writing - Argumentative",
+        "Report Writing",
+        "Notice Writing"
+      ],
+      "Social Science": [
+        "The French Revolution",
+        "Socialism in Europe and the Russian Revolution",
+        "Nazism and the Rise of Hitler",
+        "Forest Society and Colonialism",
+        "Pastoralists in the Modern World",
+        "Peasants and Farmers",
+        "History and Sport: The Story of Cricket",
+        "Clothing: A Social History",
+        "What is Democracy? Why Democracy?",
+        "Constitutional Design"
+      ]
+    },
+    "10": {
+      "Mathematics": [
+        "Real Numbers",
+        "Polynomials",
+        "Pair of Linear Equations in Two Variables",
+        "Quadratic Equations",
+        "Arithmetic Progressions",
+        "Triangles",
+        "Coordinate Geometry",
+        "Introduction to Trigonometry",
+        "Some Applications of Trigonometry",
+        "Circles",
+        "Constructions",
+        "Areas Related to Circles",
+        "Surface Areas and Volumes",
+        "Statistics",
+        "Probability"
+      ],
+      "Science": [
+        "Chemical Reactions and Equations",
+        "Acids, Bases and Salts",
+        "Metals and Non-metals",
+        "Carbon and Its Compounds",
+        "Periodic Classification of Elements",
+        "Life Processes",
+        "Control and Coordination",
+        "How Do Organisms Reproduce?",
+        "Heredity and Evolution",
+        "Light — Reflection and Refraction",
+        "Human Eye and Colourful World",
+        "Electricity",
+        "Magnetic Effects of Electric Current",
+        "Sources of Energy",
+        "Our Environment",
+        "Sustainable Management of Natural Resources"
+      ],
+      "English": [
+        "Reading Comprehension - Long Passages",
+        "Grammar - All Tenses Revision",
+        "Active and Passive Voice - Advanced",
+        "Reported Speech - Advanced",
+        "Letter Writing - Official",
+        "Essay Writing - Descriptive",
+        "Story Writing - Advanced",
+        "Poster Making"
+      ],
+      "Social Science": [
+        "The Rise of Nationalism in Europe",
+        "Nationalism in India",
+        "The Making of a Global World",
+        "The Age of Industrialisation",
+        "Print Culture and the Modern World",
+        "Development",
+        "Sectors of the Indian Economy",
+        "Money and Credit",
+        "Globalisation and the Indian Economy",
+        "Consumer Rights"
+      ]
+    }
+  },
+  "ICSE": {
+    "8": {
+      "Mathematics": [
+        "Rational Numbers",
+        "Exponents",
+        "Squares and Square Roots",
+        "Cubes and Cube Roots",
+        "Playing with Numbers",
+        "Sets",
+        "Percent and Percentage",
+        "Profit, Loss and Discount",
+        "Simple and Compound Interest",
+        "Direct and Inverse Variation",
+        "Time and Work",
+        "Algebraic Expressions",
+        "Linear Equations",
+        "Understanding Quadrilaterals",
+        "Constructions",
+        "Perimeter and Area",
+        "Volume and Surface Area",
+        "Data Handling",
+        "Probability"
+      ],
+      "Science": [
+        "Matter",
+        "Physical and Chemical Changes",
+        "Elements, Compounds and Mixtures",
+        "Atomic Structure",
+        "Language of Chemistry",
+        "Chemical Reactions",
+        "Electricity",
+        "Light",
+        "Sound",
+        "Human Body - Endocrine System",
+        "Reproduction in Plants",
+        "Ecosystems"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Grammar - Parts of Speech",
+        "Tenses Revision",
+        "Essay Writing",
+        "Letter Writing",
+        "Precis Writing"
+      ]
+    },
+    "9": {
+      "Mathematics": [
+        "Pure Arithmetic - Rational Numbers",
+        "Commercial Mathematics",
+        "Algebra - Expansions",
+        "Algebra - Factorisation",
+        "Simultaneous Linear Equations",
+        "Indices and Logarithms",
+        "Triangles",
+        "Rectilinear Figures",
+        "Statistics - Introduction",
+        "Mensuration"
+      ],
+      "Science": [
+        "Measurements and Experimentation",
+        "Motion",
+        "Laws of Motion",
+        "Pressure in Fluids and Atmospheric Pressure",
+        "Upthrust in Fluids",
+        "Heat and Energy",
+        "Light",
+        "Sound",
+        "Electricity and Magnetism",
+        "Atomic Structure",
+        "The Language of Chemistry",
+        "Chemical Changes and Reactions"
+      ],
+      "English": [
+        "Reading Comprehension - Unseen",
+        "Grammar - Advanced",
+        "Composition - Essays",
+        "Letter and Application Writing"
+      ]
+    },
+    "10": {
+      "Mathematics": [
+        "Commercial Mathematics - GST, Banking",
+        "Algebra - Quadratic Equations",
+        "Ratio and Proportion",
+        "Factorisation of Polynomials",
+        "Matrices",
+        "Arithmetic Progression",
+        "Geometric Progression",
+        "Reflection",
+        "Section and Midpoint Formula",
+        "Equation of a Line",
+        "Similarity",
+        "Loci",
+        "Circles",
+        "Constructions",
+        "Mensuration",
+        "Trigonometry",
+        "Statistics",
+        "Probability"
+      ],
+      "Science": [
+        "Force",
+        "Work, Energy and Power",
+        "Machines",
+        "Refraction of Light",
+        "Spectrum",
+        "Sound",
+        "Electrical Resistance",
+        "Current Electricity",
+        "Electromagnetism",
+        "Calorimetry",
+        "Radioactivity",
+        "Periodic Table",
+        "Chemical Bonding",
+        "Acids, Bases and Salts",
+        "Analytical Chemistry"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Formal Letter Writing",
+        "Essay Writing",
+        "Grammar - Comprehensive"
+      ]
+    }
+  },
+  "IB": {
+    "6": {
+      "Mathematics": [
+        "Number and Algebra",
+        "Geometry and Measurement",
+        "Statistics and Probability",
+        "Mathematical Thinking"
+      ],
+      "Science": [
+        "Scientific Method",
+        "Living Things",
+        "Earth and Space",
+        "Physical Science"
+      ],
+      "English": [
+        "Reading Literary Texts",
+        "Reading Non-Literary Texts",
+        "Writing",
+        "Language in Context"
+      ]
+    },
+    "7": {
+      "Mathematics": [
+        "Number Systems",
+        "Algebraic Thinking",
+        "Geometric Relationships",
+        "Data and Probability"
+      ],
+      "Science": [
+        "Systems and Interactions",
+        "Change",
+        "Relationships",
+        "Scientific Thinking"
+      ],
+      "English": [
+        "Analysing Text",
+        "Creating Text",
+        "Language and Literature",
+        "Research Skills"
+      ]
+    },
+    "8": {
+      "Mathematics": [
+        "Algebra and Functions",
+        "Geometry and Trigonometry",
+        "Statistics and Probability",
+        "Discrete Mathematics"
+      ],
+      "Science": [
+        "Matter",
+        "Energy",
+        "Life and Living Systems",
+        "Earth and Space Science"
+      ],
+      "English": [
+        "Literary Analysis",
+        "Creative Writing",
+        "Media Literacy",
+        "Oral Communication"
+      ]
+    },
+    "9": {
+      "Mathematics": [
+        "Number and Algebra - Extended",
+        "Functions and Equations",
+        "Circular Functions and Trigonometry",
+        "Vectors",
+        "Statistics and Probability"
+      ],
+      "Science": [
+        "Chemistry - Stoichiometry",
+        "Physics - Mechanics",
+        "Biology - Cells",
+        "Environmental Science"
+      ],
+      "English": [
+        "Higher Level Reading",
+        "Written Task",
+        "Individual Oral Commentary",
+        "Further Oral Activity"
+      ]
+    },
+    "10": {
+      "Mathematics": [
+        "Algebra - HL",
+        "Functions - HL",
+        "Circular Functions - HL",
+        "Vectors - HL",
+        "Statistics and Probability - HL",
+        "Calculus Introduction"
+      ],
+      "Science": [
+        "Chemistry - HL Topics",
+        "Physics - HL Topics",
+        "Biology - HL Topics",
+        "Internal Assessment"
+      ],
+      "English": [
+        "Paper 1 Preparation",
+        "Paper 2 Preparation",
+        "Internal Assessment - IOC",
+        "World Literature"
+      ]
+    }
+  },
+  "MOE UAE": {
+    "6": {
+      "Mathematics": [
+        "Numbers and Operations",
+        "Fractions and Decimals",
+        "Ratios and Proportions",
+        "Algebraic Thinking",
+        "Geometry",
+        "Measurement",
+        "Data and Statistics"
+      ],
+      "Science": [
+        "Living Things and Ecosystems",
+        "Matter and Its Properties",
+        "Energy and Forces",
+        "Earth and Space"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Grammar and Vocabulary",
+        "Writing Skills",
+        "Speaking and Listening"
+      ],
+      "Arabic": [
+        "Reading",
+        "Writing",
+        "Grammar",
+        "Literature"
+      ],
+      "Islamic Studies": [
+        "Quran",
+        "Hadith",
+        "Fiqh",
+        "Seerah"
+      ]
+    },
+    "7": {
+      "Mathematics": [
+        "Algebra",
+        "Percentages",
+        "Geometry",
+        "Statistics",
+        "Ratios",
+        "Fractions"
+      ],
+      "Science": [
+        "Nutrition",
+        "Electricity",
+        "Mixtures",
+        "Light",
+        "Ecosystems"
+      ],
+      "English": [
+        "Reading Comprehension",
+        "Writing",
+        "Grammar",
+        "Vocabulary"
+      ],
+      "Arabic": [
+        "Reading",
+        "Writing",
+        "Grammar"
+      ]
+    },
+    "8": {
+      "Mathematics": [
+        "Algebra",
+        "Pythagoras Theorem",
+        "Volume",
+        "Inequalities",
+        "Geometry"
+      ],
+      "Science": [
+        "Chemical Reactions",
+        "Motion",
+        "Human Body",
+        "Ecosystems"
+      ],
+      "English": [
+        "Grammar",
+        "Literary Analysis",
+        "Reading",
+        "Writing"
+      ],
+      "Arabic": [
+        "Reading",
+        "Writing",
+        "Grammar"
+      ]
+    },
+    "9": {
+      "Mathematics": [
+        "Algebra and Functions",
+        "Geometry and Measurement",
+        "Statistics and Probability",
+        "Number Theory"
+      ],
+      "Science": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Environmental Science"
+      ],
+      "English": [
+        "Academic Reading",
+        "Academic Writing",
+        "Grammar",
+        "EmSAT Preparation"
+      ],
+      "Arabic": [
+        "Literature",
+        "Grammar",
+        "Writing",
+        "Rhetoric"
+      ]
+    },
+    "10": {
+      "Mathematics": [
+        "Advanced Algebra",
+        "Trigonometry",
+        "Calculus Introduction",
+        "Statistics"
+      ],
+      "Science": [
+        "Biology - Advanced",
+        "Chemistry - Advanced",
+        "Physics - Advanced"
+      ],
+      "English": [
+        "EmSAT English Preparation",
+        "Academic Writing",
+        "Critical Reading"
+      ],
+      "Arabic": [
+        "Classical Literature",
+        "Modern Literature",
+        "Composition"
+      ]
+    }
+  }
+}
